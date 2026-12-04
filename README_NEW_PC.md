@@ -26,7 +26,8 @@ Add `-Media` to also build `Downloads\EnglishChannel_media.zip`, then drag it in
    git clone https://github.com/<your-username>/english-channel.git "C:\English Channel"
    ```
 3. (skip)
-4. Download `EnglishChannel_media.zip` from Google Drive into `Downloads`.
+4. Download `EnglishChannel_media.zip` from the Google Drive folder "Maxed Out what if"
+   (https://drive.google.com/drive/folders/1XwF9wuHx9ErjDXEtFtHCJOlwc5nwTYbq) into `Downloads`.
 5. Run:
    ```powershell
    powershell -ExecutionPolicy Bypass -File "C:\English Channel\tools\setup_new_pc.ps1"
