@@ -4,4 +4,5 @@
 - [Max character](max-character.md) — Max (19) is the fixed lead in every video; design files in characters/max-sheet
 - [Channel growth management](channel-growth-management.md) — 2 long (Tue+Fri) + 5 Shorts/week routine Claude manages; Growth_Plan.md audit/topics
 - [Always use yt-script](always-use-yt-script.md) — every future script goes through /yt-script (hookscore, voice.md, top-2 hooks, VO file)
+- [Backup: GitHub + Drive](backup-github-drive.md) — repo at C:\English Channel, tools\backup.ps1 after each task, media zip in Drive
 - [Calendar Google Sheet](calendar-google-sheet.md) — update "Maxed Out What If: Calendar" sheet after every channel task
