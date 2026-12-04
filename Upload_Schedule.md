@@ -1,0 +1,129 @@
+# Upload Schedule — Maxed Out What If
+
+**Niyom (3 Dec 2026 theke notun):** protti shoptahe **2 ta long video (Tuesday + Friday)**, baki **5 din (Sat · Sun · Mon · Wed · Thu) e 1 ta kore Short**. Protita long video theke 3 ta Short kata hobe.
+**Shuru:** Week 2 (11 Dec) theke. Week 1 er shob kichu agei Studio te scheduled, tai oita bodlano hoyni.
+**Somoy:** **5:00 PM ET** (US er bikel/sondhya, Bangladesh e porer din bhor 4:00 AM). Channel er nijer analytics ashle 2–3 shoptah pore somoy bodlabo.
+
+## Week 1 (4–10 Dec 2026)
+| Din | Ki | File | Status |
+|---|---|---|---|
+| Fri 4 Dec | **LONG:** What If You Went Back 10 Years With All Your Memories? | `video02\renders\Video02_FINAL_captions_music_sfx.mp4` + thumbnail + srt | ready |
+| Sat 5 Dec | Short: least useful (Video 03) | `studio\episodes\shorts\v03_s1_least_useful.mp4` | ready |
+| Mon 7 Dec | Short: Game 7 (Video 02) | `studio\episodes\shorts\v02_s1_game7.mp4` | ready |
+| Tue 8 Dec | **LONG (extra, added 4 Dec):** Video 09: What If You Were Reborn as Your Own Grandchild With Every Memory? (vidIQ title score 99) | script ✅ 4 Dec (`Video09_Script_Reborn_As_Your_Grandchild.md`, 1,193 words ≈ 8.3 min) · VO file ✅ (`Video09_ElevenLabs_Voiceover.md`) · script + Grandpa approved ✅ · VO ✅ (8:03) · FINAL ✅ 4 Dec (`studio\episodes\video09\renders\Video09_FINAL.mp4`, QA pass -14 LUFS / -1.5 dBTP) · thumbnail ✅ (`Video09_Thumbnail.jpg`) · SRT ✅ (`Video09_EN.srt`) · SEO ✅ (`Video09_SEO_YouTube.md`) · **SCHEDULED ✅ 4 Dec** → Tue 8 Dec 5:00 PM ET (https://youtu.be/BJMweva3dLA), subtitles + end screen + playlist done · pinned comment ⏳ publish er pore |
+| Wed 9 Dec | Short: Bitcoin (Video 02) | `studio\episodes\shorts\v02_s2_bitcoin.mp4` | ready |
+
+## Week 2 (11–17 Dec 2026): notun rhythm shuru
+| Din | Ki | Status |
+|---|---|---|
+| Fri 11 Dec | **LONG:** What If You Had Infinite IQ… for Only 24 Hours? (Video 04) | ✅ scheduled (Xqa0sPywxgg) |
+| Sat 12 Dec | Short: berries (Video 03) | ✅ scheduled |
+| Sun 13 Dec | Short: professor (Video 04) `studio\episodes\shorts\v04_s1_professor.mp4` | ✅ scheduled |
+| Mon 14 Dec | Short: fourth grade (Video 02) | ✅ scheduled |
+| Tue 15 Dec | **LONG:** Video 05: What If You Could See Everyone's Lies for 24 Hours? | ✅ scheduled (A58p-qW-rYU): title, description + chapters, 13 tags, "MOM LIED?" thumbnail, EN subtitles, playlist |
+| Wed 16 Dec | Short: saber-tooth (Video 03) | ✅ scheduled |
+| Thu 17 Dec | Short: lonely / chess (Video 04) `studio\episodes\shorts\v04_s2_lonely.mp4` | ✅ scheduled |
+
+## Week 3 (18–24 Dec 2026)
+| Din | Ki | Status |
+|---|---|---|
+| Fri 18 Dec | **LONG:** Video 06: What If Your Crush Could Feel Everything You Do? (vidIQ #1 topic, ~10 min long) | script ✅ approved 3 Dec (`Video06_Script_Crush_Feels_Everything.md`), VO ✅ 3 Dec via API (5 parts, 10:01, `studio\episodes\video06\audio\`) · FINAL ✅ 4 Dec (`Video06_FINAL.mp4`, 10:06, QA pass) · thumbnail ✅ · SRT ✅ · SEO ✅ (`Video06_SEO_YouTube.md`) · **SCHEDULED ✅ 4 Dec** → Fri 18 Dec 5:00 PM ET (https://youtu.be/QTXE2cEWXow), subtitles + end screen + playlist done · pinned comment ⏳ publish er pore |
+| Sat 19 Dec | Short: bank (Video 04) `studio\episodes\shorts\v04_s3_bank.mp4` | ✅ scheduled |
+| Sun 20 Dec | Short: Video 05 er Short #1 | Video 05 er por |
+| Mon 21 Dec | Short: Video 05 er Short #2 | Video 05 er por |
+| Tue 22 Dec | 🎄 **LONG (Christmas):** Video 07: What If You Could See What Everyone Secretly Wants for Christmas? (Dec 24 er Dad meeting, `Christmas_Video_Ideas.md`) | ✅ approved · script ~13 Dec, VO ~15 Dec |
+| Wed 23 Dec | Short: Video 05 er Short #3 | Video 05 er por |
+| Thu 24 Dec | 🎄 Short: Video 07 (Christmas) er Short #1, Christmas Eve | Video 07 er por |
+
+## Week 4 (25–31 Dec 2026)
+| Din | Ki | Status |
+|---|---|---|
+| Fri 25 Dec | **LONG:** Video 08: halka topic (Christmas er din manush family r sathe) | script ~16 Dec, VO ~18 Dec |
+| Sat 26 · Sun 27 · Mon 28 | Shorts: Video 06 (toe · lecture · library) `studio\episodes\shorts\v06_s1_toe.mp4`, `v06_s2_lecture.mp4`, `v06_s3_library.mp4` | ✅ scheduled 4 Dec, 5:00 PM ET (toe https://youtube.com/shorts/o7FJYzDK-Ho · lecture https://youtube.com/shorts/SVAwhmJzNWE · library 28 Dec) · Related video = V06, 18 Dec er por |
+| Wed 30 · Thu 31 | Shorts: Video 07 theke | Video 07 er por |
+
+**Kaj er chap:** shoptahe 2 ta script + 2 ta VO + 2 ta render + 5 ta Short. Protita long video er VO publish er **~1 shoptah age** lagbe, jate render, QA ar thumbnail er somoy thake.
+
+---
+
+## Shorts metadata (copy-paste)
+
+### v03_s1_least_useful (23 s)
+**Title:** You Went Back 20,000 Years and Were the Least Useful Person Alive
+**Description:** You came from the future with the internet and all of science, and an 8-year-old still makes fire faster than you. Full story: "What If You Woke Up 20,000 Years Ago?" on the channel. #whatif #iceage #shorts
+
+### v03_s2_berries (21 s)
+**Title:** Why an 8-Year-Old Slapped the Food Out of His Hand 20,000 Years Ago
+**Description:** One handful of bright red berries in the Ice Age, and a little girl's very dramatic warning. Full story on the channel. #whatif #iceage #shorts
+
+### v03_s3_sabertooth (50 s)
+**Title:** A Phone at 9% vs a Saber-Toothed Cat
+**Description:** No weapon, no plan, just a flashlight on strobe and the loudest alarm on your phone. Full story: "What If You Woke Up 20,000 Years Ago?" #whatif #sabertooth #shorts
+
+### v02_s1_game7 (48 s)
+**Title:** He Called the Final Score of Game 7 Before It Started
+**Description:** Extra innings. A rain delay. Cubs win, 8 to 7. A 9-year-old told his dad exactly how Game 7 of the 2016 World Series would end. Full story on the channel. #whatif #timetravel #shorts
+
+### v02_s2_bitcoin (35 s)
+**Title:** A 9-Year-Old Begged His Dad to Buy Bitcoin in 2016
+**Description:** About $700 a coin. Dad laughed and handed him a hammer. Full story: "What If You Went Back 10 Years With All Your Memories?" #whatif #bitcoin #shorts
+
+### v02_s3_fourth_grade (38 s)
+**Title:** Never Tell a 4th Grade Class What You Want to Be
+**Description:** A 19-year-old brain in a 9-year-old body finishes the quiz in 40 seconds, then says the wrong thing out loud. Full story on the channel. #whatif #timetravel #shorts
+
+### v04_s1_professor (21 s) · Sun 13 Dec
+**Title:** He Solved His Professor's 30-Year Problem in 9 Seconds
+**Description:** Infinite IQ for 24 hours. The problem in the corner of the whiteboard had been there for thirty years. Full story: "What If You Had Infinite IQ… for Only 24 Hours?" on the channel. #whatif #genius #shorts
+
+### v04_s2_lonely (32 s) · Thu 17 Dec
+**Title:** The Worst Part of Having Infinite IQ
+**Description:** You know the punchline before the joke. You know everyone's order before they reach the counter. And a chess hustler who's won for 20 years loses in 11 moves. Full story on the channel. #whatif #genius #shorts
+
+### v04_s3_bank (30 s) · Sat 19 Dec
+**Title:** The Bank Charged His Mom Twice. He Found It on Page 31.
+**Description:** A 46-page loan contract, read in four minutes, with infinite IQ that lasts one day. Full story: "What If You Had Infinite IQ… for Only 24 Hours?" #whatif #genius #shorts
+
+### v06_s1_toe (26 s) · Sat 26 Dec
+**Title:** You Stubbed Your Toe. Five Miles Away, Your Crush Screamed.
+**Description:** For 24 hours your crush feels everything you do: the toe, the hot coffee, all of it. She has no idea why. Full story: "What If Your Crush Could Feel Everything You Do?" on the channel. #whatif #crush #shorts
+
+### v06_s2_lecture (39 s) · Sun 27 Dec
+**Title:** You Blushed in Class. Your Crush Turned Red Instead.
+**Description:** The professor calls on you, you say "photosynthesis" in a history class, and the girl two rows ahead feels every second of it. Full story on the channel. #whatif #crush #shorts
+
+### v06_s3_library (34 s) · Mon 28 Dec
+**Title:** She Figured Out It Was You. She Had Timestamps.
+**Description:** The toe at 7:02. The coffee at 7:15. The ice cube at 12:40. She'd been drawing everything you felt all day. Full story: "What If Your Crush Could Feel Everything You Do?" #whatif #crush #shorts
+
+**Protita Short e:** "Related video" hishebe oi long video ta link korbe (Studio → Short → Related video).
+
+---
+
+## ✅ Studio status (3 Dec 2026)
+Shob gulo Studio te **Scheduled**, 5:00 PM ET e (= 22:00 GMT, Bangladesh e porer din bhor 4:00 AM).
+
+| Date | Video | Studio ID | Related video |
+|---|---|---|---|
+| Fri 4 Dec | LONG: What If You Went Back 10 Years to Stop Your Dad From Leaving? (title, description, 15 tags, thumbnail, EN subtitles) | 7eN5lywFT3k | — |
+| Sat 5 Dec | You Went Back 20,000 Years and Were the Least Useful Person Alive | V7dl4HhARH0 | ✅ Video 03 |
+| Mon 7 Dec | He Called the Final Score of Game 7 Before It Started | rCxeTD5RFZ4 | ⏳ Video 02 (public hole, 5 Dec) |
+| Wed 9 Dec | A 9-Year-Old Begged His Dad to Buy Bitcoin in 2016 | lXDKUfn97iY | ⏳ Video 02 |
+| Sat 12 Dec | Why an 8-Year-Old Slapped the Food Out of His Hand 20,000 Years Ago | RAgtc--Z_nc | ✅ Video 03 |
+| Mon 14 Dec | Never Tell a 4th Grade Class What You Want to Be | 09s20FqqHs8 | ⏳ Video 02 |
+| Wed 16 Dec | A Phone at 9% vs a Saber-Toothed Cat | SIZJGrnCa24 | ✅ Video 03 |
+| Sun 13 Dec | He Solved His Professor's 30-Year Problem in 9 Seconds | z8Tru13cX-I | ⏳ Video 04 (public hole, 11 Dec) |
+| Thu 17 Dec | The Worst Part of Having Infinite IQ | m74FiR-D_CQ | ⏳ Video 04 |
+| Sat 19 Dec | The Bank Charged His Mom Twice. He Found It on Page 31. | LcrMyVlBoJg | ⏳ Video 04 |
+| Fri 11 Dec | LONG: What If You Had Infinite IQ… for Only 24 Hours? (title, description + chapters, 13 tags, notun thumbnail "GONE AT MIDNIGHT", EN subtitles, playlist) | Xqa0sPywxgg | — |
+| Tue 15 Dec | LONG: What If You Could See Everyone's Lies for 24 Hours? (title, description + chapters, 13 tags, thumbnail "MOM LIED?", EN subtitles, playlist) | A58p-qW-rYU | — |
+
+**Baki kaj:**
+- Video 02 public hole Studio shudhu public video-i "Related video" hishebe dite dey. Tai 5 Dec e V02 er 3 ta Short e V02 link kora hobe.
+- ✅ Video 02 end screen: Subscribe + Video 03 (last 20 s).
+- ✅ Playlist "Max's Story (Watch in Order)" (Public, oldest first): Video 03 → Video 02.
+- ⏳ Pinned comment "What's the first thing you'd change? 👇": video public na hole comment kora jay na, tai 5 Dec e korte hobe.
+- ✅ Shorts cover: 9 ta Short e notun cover (boro white + yellow text, Max er chobi, red circle). Files: `studio\episodes\shorts\covers\`.
+- ✅ Long thumbnail redesign (3 Dec): Video 04 → "GONE AT / MIDNIGHT" (`video04\renders\Video04_Thumbnail.jpg`, purono ta `_old.jpg`), Video 03 → "SABER-TOOTH / BEHIND YOU" (`video03\renders\Video03_Thumbnail_v2.jpg`). Video 02 er "HE LEAVES TONIGHT" rakha hoyeche.
+- ⏳ 15 Dec er por: V05 er pinned comment "You can see every lie for 24 hours. Who are you scared to ask? 👇" + end screen.
+- ⏳ 11 Dec er por: V04 er 3 ta Short e "Related video" = Video 04. Pinned comment o tokhon.

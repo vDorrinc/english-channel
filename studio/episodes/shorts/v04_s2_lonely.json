@@ -1,0 +1,18 @@
+{
+ "video": "C:/English Channel/studio/episodes/video04/renders/v04_clean_nosubs.mp4",
+ "audio": "C:/English Channel/studio/episodes/video04/audio/mix_full.wav",
+ "words": "C:/English Channel/studio/public/episodes/video04/words.json",
+ "endcard": "FULL STORY ON THE CHANNEL",
+ "caps_to_end": true,
+ "start": 82.21,
+ "end": 114.2,
+ "hook": "Why is infinite IQ the loneliest thing that could happen to you at 19?",
+ "keywords": [
+  "lonely",
+  "punchline",
+  "eleven",
+  "scariest"
+ ],
+ "out": "episodes/shorts/v04_s2_lonely.mp4",
+ "fade_in": 0.02
+}

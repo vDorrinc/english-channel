@@ -1,0 +1,16 @@
+{
+ "video": "C:/English Channel/video03/renders/chunks/_video_only.mp4",
+ "audio": "C:/English Channel/video03/audio_in/mix_full.wav",
+ "words": "C:/English Channel/video03/captions/groups.json",
+ "start": 285.4,
+ "end": 306.9,
+ "hook": "Why did an 8-year-old slap the food out of your hand 20,000 years ago?",
+ "keywords": [
+  "berries",
+  "killed",
+  "Shiny",
+  "Hands"
+ ],
+ "out": "episodes/shorts/v03_s2_berries.mp4",
+ "endcard": "FULL STORY ON THE CHANNEL"
+}

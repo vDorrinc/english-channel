@@ -1,0 +1,15 @@
+{
+ "video": "C:/English Channel/video02/renders/Video02_What_If_You_Went_Back_10_Years.mp4",
+ "audio": "C:/English Channel/video02/audio/mix_full.wav",
+ "words": "C:/English Channel/video02/assets/words.json",
+ "start": 96.48,
+ "end": 134.1,
+ "hook": "Never tell a fourth grade class what you want to be when you grow up.",
+ "keywords": [
+  "forty",
+  "saber-toothed",
+  "cat"
+ ],
+ "out": "episodes/shorts/v02_s3_fourth_grade.mp4",
+ "endcard": "FULL STORY ON THE CHANNEL"
+}

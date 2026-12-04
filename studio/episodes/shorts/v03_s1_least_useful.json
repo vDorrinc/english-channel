@@ -1,0 +1,15 @@
+{
+ "video": "C:/English Channel/video03/renders/chunks/_video_only.mp4",
+ "audio": "C:/English Channel/video03/audio_in/mix_full.wav",
+ "words": "C:/English Channel/video03/captions/groups.json",
+ "start": 261.7,
+ "end": 285.3,
+ "hook": "Why would a 20,000-year-old tribe think you are the least useful person they ever met?",
+ "keywords": [
+  "useful",
+  "charge",
+  "phone"
+ ],
+ "out": "episodes/shorts/v03_s1_least_useful.mp4",
+ "endcard": "FULL STORY ON THE CHANNEL"
+}

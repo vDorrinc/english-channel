@@ -1,0 +1,26 @@
+{
+  "episode": {
+    "id": "ep-xx",
+    "title": "What If …?",
+    "fps": 30, "width": 1920, "height": 1080,
+    "vo": [{ "file": "audio/vo/ep-xx.wav", "words": "audio/vo/ep-xx.words.json", "duration_s": 0 }],
+    "music": [{ "file": "audio/music/<track>.wav", "source": "YouTube Audio Library", "license": "attribution not required" }]
+  },
+  "shots": [
+    {
+      "id": "s001",
+      "start_s": 0.0, "end_s": 4.6,
+      "narration": "You wake up shivering in a pine forest.",
+      "purpose": "establish MAX alone in an unfamiliar cold place",
+      "subject": "MAX",
+      "action": [{ "clip": "walk", "start": 0.3, "end": 4.7, "loop": true }, { "clip": "faceWorried", "start": 1.0, "loop": true }],
+      "mover": { "type": "walkPath", "points": [[-2.2, -4.8], [0, 0]], "start": 0.3 },
+      "environment": { "kit": ["ground", "pineForest", "heroPine", "rocks", "mountainRing", "snowfall", "footprints"], "preset": "snow-forest" },
+      "camera": { "preset": "track", "offset": [1.7, 1.35, 2.9], "local": true, "lag": 0.35, "handheld": 0.012 },
+      "lighting": { "preset": "snowDay", "dim": 0 },
+      "audio": [{ "src": "audio/sfx/step_snow.wav", "every_s": 0.5, "db": -15 }],
+      "subtitles": { "keywords": ["shivering"] },
+      "transition_in": "cut"
+    }
+  ]
+}

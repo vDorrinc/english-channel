@@ -1,0 +1,19 @@
+{
+ "video": "C:/English Channel/studio/episodes/video06/renders/v06_clean_nosubs.mp4",
+ "audio": "C:/English Channel/studio/episodes/video06/audio/mix_full.wav",
+ "words": "C:/English Channel/studio/public/episodes/video06/words.json",
+ "endcard": "FULL STORY ON THE CHANNEL",
+ "caps_to_end": true,
+ "fade_in": 0.02,
+ "start": 49.2,
+ "end": 74.9,
+ "hook": "What if your crush felt your stubbed toe from 5 miles away?",
+ "keywords": [
+  "toe",
+  "screams",
+  "Nora",
+  "tongue",
+  "nothing."
+ ],
+ "out": "episodes/shorts/v06_s1_toe.mp4"
+}

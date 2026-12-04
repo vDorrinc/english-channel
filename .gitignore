@@ -1,0 +1,20 @@
+# Heavy media lives in Google Drive (EnglishChannel_media.zip), not in git
+*.mp4
+*.mkv
+*.mov
+*.wav
+*.mp3
+*.m4a
+*.zip
+
+# Rebuildable / caches
+node_modules/
+.hyperframes/
+**/chunks/
+**/parts_*/
+*.log
+
+# Local-only Claude settings and secrets
+.claude/settings.local.json
+.env
+.env.*

@@ -1,0 +1,508 @@
+﻿{
+  "ok": true,
+  "strict": false,
+  "browserSkipped": false,
+  "lint": {
+    "ok": true,
+    "errorCount": 0,
+    "warningCount": 5,
+    "infoCount": 0,
+    "findings": [
+      {
+        "code": "overlapping_gsap_tweens",
+        "severity": "warning",
+        "message": "GSAP tweens overlap on \"#h-s4-puffs\" for opacity, x, y, scale between 15.61s and 16.06s.",
+        "selector": "#h-s4-puffs",
+        "dataAttributes": {},
+        "sourceFile": "C:\\English Channel\\video03\\compositions\\hook.html",
+        "bbox": {
+          "x": 0,
+          "y": 0,
+          "width": 0,
+          "height": 0
+        },
+        "time": 0,
+        "fixHint": "Shorten the earlier tween, move the later tween, or add `overwrite: \"auto\"`."
+      },
+      {
+        "code": "overlapping_gsap_tweens",
+        "severity": "warning",
+        "message": "GSAP tweens overlap on \"#h-s4-puffs\" for opacity between 16.10s and 16.50s.",
+        "selector": "#h-s4-puffs",
+        "dataAttributes": {},
+        "sourceFile": "C:\\English Channel\\video03\\compositions\\hook.html",
+        "bbox": {
+          "x": 0,
+          "y": 0,
+          "width": 0,
+          "height": 0
+        },
+        "time": 0,
+        "fixHint": "Shorten the earlier tween, move the later tween, or add `overwrite: \"auto\"`."
+      },
+      {
+        "code": "overlapping_gsap_tweens",
+        "severity": "warning",
+        "message": "GSAP tweens overlap on \"#h-s4-hair\" for rotation between 15.95s and 16.35s.",
+        "selector": "#h-s4-hair",
+        "dataAttributes": {},
+        "sourceFile": "C:\\English Channel\\video03\\compositions\\hook.html",
+        "bbox": {
+          "x": 0,
+          "y": 0,
+          "width": 0,
+          "height": 0
+        },
+        "time": 0,
+        "fixHint": "Shorten the earlier tween, move the later tween, or add `overwrite: \"auto\"`."
+      },
+      {
+        "code": "composition_file_too_large",
+        "severity": "warning",
+        "message": "This HTML composition file has 331 lines. Smaller sub-compositions are easier to read, iterate on, and diff.",
+        "selector": "[data-composition-id]",
+        "dataAttributes": {},
+        "sourceFile": "C:\\English Channel\\video03\\compositions\\hook.html",
+        "bbox": {
+          "x": 0,
+          "y": 0,
+          "width": 0,
+          "height": 0
+        },
+        "time": 0,
+        "fixHint": "Split this sub-composition further into smaller .html files, then mount them from the parent with data-composition-src so each file stays small enough to inspect, revise, and validate independently."
+      },
+      {
+        "code": "timeline_track_too_dense",
+        "severity": "warning",
+        "message": "Track 2 has 6 timed elements in this HTML file. Smaller sub-compositions keep timelines easier to read, iterate on, and diff.",
+        "selector": "[data-composition-id]",
+        "dataAttributes": {},
+        "sourceFile": "C:\\English Channel\\video03\\compositions\\hook.html",
+        "bbox": {
+          "x": 0,
+          "y": 0,
+          "width": 0,
+          "height": 0
+        },
+        "time": 0,
+        "fixHint": "Move coherent scene groups into smaller .html files and mount them from the parent with data-composition-src so the timeline stays easier to inspect, revise, and validate."
+      }
+    ],
+    "filesScanned": 2
+  },
+  "runtime": {
+    "ok": true,
+    "errorCount": 0,
+    "warningCount": 0,
+    "infoCount": 0,
+    "findings": []
+  },
+  "layout": {
+    "ok": true,
+    "errorCount": 0,
+    "warningCount": 2,
+    "infoCount": 1,
+    "findings": [
+      {
+        "code": "container_overflow",
+        "severity": "warning",
+        "time": 5.667,
+        "selector": "#h-forest > svg:nth-of-type(1) > g:nth-of-type(1)",
+        "message": "Element extends outside a clipping layout container.",
+        "rect": {
+          "left": -55,
+          "top": 425,
+          "right": 1985,
+          "bottom": 840,
+          "width": 2040,
+          "height": 415
+        },
+        "containerSelector": "#h-forest > svg:nth-of-type(1)",
+        "fixHint": "Resize/reposition the child or container, or mark intentional overflow with data-layout-allow-overflow.",
+        "containerRect": {
+          "left": 0,
+          "top": 0,
+          "right": 1920,
+          "bottom": 1080,
+          "width": 1920,
+          "height": 1080
+        },
+        "overflow": {
+          "left": 55,
+          "right": 65
+        },
+        "dataAttributes": {},
+        "sourceFile": "compositions/hook.html",
+        "bbox": {
+          "x": -55,
+          "y": 425,
+          "width": 2040,
+          "height": 415
+        },
+        "firstSeen": 5.667,
+        "lastSeen": 28.333,
+        "occurrences": 7,
+        "heldMs": 0,
+        "times": [
+          5.667,
+          9.444,
+          13.222,
+          17,
+          20.778,
+          24.556,
+          28.333
+        ]
+      },
+      {
+        "code": "container_overflow",
+        "severity": "warning",
+        "time": 5.667,
+        "selector": "svg.fill.bgink > g:nth-of-type(2)",
+        "message": "Element extends outside a clipping layout container.",
+        "rect": {
+          "left": -151.22,
+          "top": 391.54,
+          "right": 2051.54,
+          "bottom": 1080,
+          "width": 2202.76,
+          "height": 688.46
+        },
+        "containerSelector": "#h-forest > svg:nth-of-type(1)",
+        "fixHint": "Resize/reposition the child or container, or mark intentional overflow with data-layout-allow-overflow.",
+        "containerRect": {
+          "left": 0,
+          "top": 0,
+          "right": 1920,
+          "bottom": 1080,
+          "width": 1920,
+          "height": 1080
+        },
+        "overflow": {
+          "left": 151.22,
+          "right": 131.54
+        },
+        "dataAttributes": {},
+        "sourceFile": "compositions/hook.html",
+        "bbox": {
+          "x": -151.22,
+          "y": 391.54,
+          "width": 2202.76,
+          "height": 688.46
+        },
+        "firstSeen": 5.667,
+        "lastSeen": 28.333,
+        "occurrences": 7,
+        "heldMs": 0,
+        "times": [
+          5.667,
+          9.444,
+          13.222,
+          17,
+          20.778,
+          24.556,
+          28.333
+        ]
+      },
+      {
+        "code": "container_overflow",
+        "severity": "info",
+        "time": 32.111,
+        "selector": "svg.fill > ellipse:nth-of-type(2)",
+        "message": "Element extends outside a clipping layout container.",
+        "rect": {
+          "left": 21.2,
+          "top": 1005.06,
+          "right": 1695.6,
+          "bottom": 1339.94,
+          "width": 1674.4,
+          "height": 334.88
+        },
+        "containerSelector": "#h-s7-cam > svg:nth-of-type(1)",
+        "fixHint": "Resize/reposition the child or container, or mark intentional overflow with data-layout-allow-overflow.",
+        "containerRect": {
+          "left": -289.76,
+          "top": -95.26,
+          "right": 2006.56,
+          "bottom": 1196.42,
+          "width": 2296.32,
+          "height": 1291.68
+        },
+        "overflow": {
+          "bottom": 143.52
+        },
+        "dataAttributes": {},
+        "sourceFile": "compositions/hook.html",
+        "bbox": {
+          "x": 21.2,
+          "y": 1005.06,
+          "width": 1674.4,
+          "height": 334.88
+        },
+        "firstSeen": 32.111,
+        "lastSeen": 32.111,
+        "occurrences": 1,
+        "heldMs": 0,
+        "times": [
+          32.111
+        ]
+      }
+    ],
+    "duration": 34,
+    "samples": [
+      1.889,
+      5.667,
+      9.444,
+      13.222,
+      17,
+      20.778,
+      24.556,
+      28.333,
+      32.111
+    ],
+    "transitionSamples": [],
+    "transitionSamplesDropped": 0,
+    "tolerance": 2,
+    "totalIssueCount": 3,
+    "truncated": false
+  },
+  "motion": {
+    "ok": true,
+    "errorCount": 0,
+    "warningCount": 0,
+    "infoCount": 0,
+    "findings": [],
+    "enabled": false,
+    "samples": 0
+  },
+  "contrast": {
+    "ok": true,
+    "errorCount": 0,
+    "warningCount": 2,
+    "infoCount": 0,
+    "findings": [
+      {
+        "code": "contrast_aa_failure",
+        "severity": "warning",
+        "message": "Contrast is 1.1:1; WCAG AA requires 3:1.",
+        "text": "20,000",
+        "fg": "rgb(255,122,47)",
+        "bg": "rgb(128,157,169)",
+        "ratio": 1.1,
+        "requiredRatio": 3,
+        "suggestedColor": "rgb(121,58,22)",
+        "large": true,
+        "selector": "#h-t1",
+        "dataAttributes": {},
+        "sourceFile": "compositions/hook.html",
+        "bbox": {
+          "x": 160,
+          "y": 300,
+          "width": 917,
+          "height": 237.5
+        },
+        "time": 24.556,
+        "times": [
+          24.556
+        ]
+      },
+      {
+        "code": "contrast_aa_failure",
+        "severity": "warning",
+        "message": "Contrast is 2.65:1; WCAG AA requires 3:1.",
+        "text": "YEARS AGO",
+        "fg": "rgb(255,255,255)",
+        "bg": "rgb(147,161,169)",
+        "ratio": 2.65,
+        "requiredRatio": 3,
+        "suggestedColor": "rgb(80,80,80)",
+        "large": true,
+        "selector": "#h-t2",
+        "dataAttributes": {},
+        "sourceFile": "compositions/hook.html",
+        "bbox": {
+          "x": 160,
+          "y": 537.5,
+          "width": 917,
+          "height": 123.5
+        },
+        "time": 24.556,
+        "times": [
+          24.556
+        ]
+      }
+    ],
+    "enabled": true,
+    "samples": [
+      1.889,
+      9.444,
+      17,
+      24.556,
+      32.111
+    ],
+    "checked": 3,
+    "passed": 1
+  },
+  "craft": {
+    "ok": true,
+    "errorCount": 0,
+    "warningCount": 2,
+    "infoCount": 0,
+    "findings": [
+      {
+        "code": "film_silent",
+        "severity": "warning",
+        "message": "This 34 s film has no sound source (no <audio>, no <video> with sound): add a music bed and sounds on the visible actions unless the person asked for silence; see references/sound.md.",
+        "selector": "[data-composition-id]",
+        "dataAttributes": {},
+        "sourceFile": "index.html",
+        "bbox": {
+          "x": 0,
+          "y": 0,
+          "width": 0,
+          "height": 0
+        },
+        "time": 0
+      },
+      {
+        "code": "line_unread",
+        "severity": "warning",
+        "message": "The film's last line \"AMERICA\" (1 word) is on screen 1.53 s (±0.01 s), under the 2.00 s a closing line needs: hold it about 0.5 s + 0.3 s a word and at least 2 s before the film ends; see references/motion.md.",
+        "text": "AMERICA",
+        "selector": "#h-c3 > div:nth-of-type(1)",
+        "dataAttributes": {},
+        "sourceFile": "compositions/hook.html",
+        "bbox": {
+          "x": 1352.05,
+          "y": 548.93,
+          "width": 491.6299999999999,
+          "height": 127.85000000000002
+        },
+        "time": 27.469,
+        "words": 1,
+        "seconds": 1.531,
+        "floorSeconds": 2,
+        "measured": [
+          {
+            "time": 27.125,
+            "opacity": null,
+            "heightPx": null
+          },
+          {
+            "time": 27.25,
+            "opacity": null,
+            "heightPx": null
+          },
+          {
+            "time": 27.375,
+            "opacity": null,
+            "heightPx": null
+          },
+          {
+            "time": 27.5,
+            "opacity": 0.97,
+            "heightPx": 128
+          },
+          {
+            "time": 27.625,
+            "opacity": 1,
+            "heightPx": 133
+          },
+          {
+            "time": 27.75,
+            "opacity": 1,
+            "heightPx": 129
+          },
+          {
+            "time": 27.875,
+            "opacity": 1,
+            "heightPx": 129
+          },
+          {
+            "time": 28.5,
+            "opacity": 1,
+            "heightPx": 129
+          },
+          {
+            "time": 28.625,
+            "opacity": 1,
+            "heightPx": 129
+          },
+          {
+            "time": 28.75,
+            "opacity": 1,
+            "heightPx": 129
+          },
+          {
+            "time": 28.875,
+            "opacity": 1,
+            "heightPx": 129
+          },
+          {
+            "time": 29,
+            "opacity": null,
+            "heightPx": null
+          },
+          {
+            "time": 29.125,
+            "opacity": null,
+            "heightPx": null
+          },
+          {
+            "time": 29.25,
+            "opacity": null,
+            "heightPx": null
+          }
+        ]
+      }
+    ],
+    "enabled": true,
+    "step": 0.125,
+    "samples": 272
+  },
+  "audio": {
+    "ok": true,
+    "errorCount": 0,
+    "warningCount": 0,
+    "infoCount": 1,
+    "findings": [
+      {
+        "code": "audio_none",
+        "severity": "info",
+        "message": "The film has no sound: no clip in it plays audio.",
+        "selector": "[data-composition-id]",
+        "dataAttributes": {},
+        "sourceFile": "index.html",
+        "bbox": {
+          "x": 0,
+          "y": 0,
+          "width": 0,
+          "height": 0
+        },
+        "time": 0
+      }
+    ]
+  },
+  "hdr": {
+    "autoPromotion": null,
+    "inspection": "available"
+  },
+  "snapshots": {
+    "enabled": false,
+    "files": [],
+    "times": [],
+    "findingFiles": []
+  },
+  "saved": {
+    "id": "f9f0845c-14ab-4a9f-998d-cd7a62fb9c42",
+    "revision": null,
+    "report": "C:\\English Channel\\video03\\.hyperframes\\artifacts\\checks\\f9f0845c-14ab-4a9f-998d-cd7a62fb9c42.json",
+    "attribution": "inputs-changed"
+  },
+  "_meta": {
+    "version": "0.9.20",
+    "latestVersion": "0.9.41",
+    "updateAvailable": true,
+    "checkedAt": "2026-11-13T16:45:19.047Z"
+  }
+}

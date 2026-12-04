@@ -1,0 +1,18 @@
+{
+ "video": "C:/English Channel/studio/episodes/video04/renders/v04_clean_nosubs.mp4",
+ "audio": "C:/English Channel/studio/episodes/video04/audio/mix_full.wav",
+ "words": "C:/English Channel/studio/public/episodes/video04/words.json",
+ "endcard": "FULL STORY ON THE CHANNEL",
+ "caps_to_end": true,
+ "start": 114.31,
+ "end": 144.0,
+ "hook": "What if the bank charged your mom twice for 2 years and only you noticed?",
+ "keywords": [
+  "house",
+  "twice",
+  "fixed",
+  "glasses"
+ ],
+ "out": "episodes/shorts/v04_s3_bank.mp4",
+ "fade_in": 0.02
+}

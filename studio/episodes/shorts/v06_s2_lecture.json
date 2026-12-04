@@ -1,0 +1,20 @@
+{
+ "video": "C:/English Channel/studio/episodes/video06/renders/v06_clean_nosubs.mp4",
+ "audio": "C:/English Channel/studio/episodes/video06/audio/mix_full.wav",
+ "words": "C:/English Channel/studio/public/episodes/video06/words.json",
+ "endcard": "FULL STORY ON THE CHANNEL",
+ "caps_to_end": true,
+ "fade_in": 0.02,
+ "start": 166.8,
+ "end": 206.1,
+ "hook": "What if you blushed in class and your crush turned red instead?",
+ "keywords": [
+  "red",
+  "photosynthesis.",
+  "history",
+  "ticklish.",
+  "Nora",
+  "hundred"
+ ],
+ "out": "episodes/shorts/v06_s2_lecture.mp4"
+}

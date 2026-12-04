@@ -1,0 +1,7 @@
+- [What If channel](what-if-channel.md) — user's English animated "What If" YouTube channel: audience, production route, style guide
+- [YouTube agent skills](yt-agent-skills.md) — yt-* skill pack installed in project; voice.md profile; score hooks/titles with it
+- [Studio production system](studio-production-system.md) — Remotion+three.js+FFmpeg system in studio/, MAX locked builder, render/QA commands
+- [Max character](max-character.md) — Max (19) is the fixed lead in every video; design files in characters/max-sheet
+- [Channel growth management](channel-growth-management.md) — 2 long (Tue+Fri) + 5 Shorts/week routine Claude manages; Growth_Plan.md audit/topics
+- [Always use yt-script](always-use-yt-script.md) — every future script goes through /yt-script (hookscore, voice.md, top-2 hooks, VO file)
+- [Calendar Google Sheet](calendar-google-sheet.md) — update "Maxed Out What If: Calendar" sheet after every channel task

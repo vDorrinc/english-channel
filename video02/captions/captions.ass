@@ -1,0 +1,1400 @@
+[Script Info]
+ScriptType: v4.00+
+PlayResX: 1920
+PlayResY: 1080
+WrapStyle: 2
+ScaledBorderAndShadow: yes
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: Cap,Segoe UI Black,70,&H00E7F1F6,&H00E7F1F6,&H005E2F1F,&H001F1A1B,0,0,0,0,100,100,1,0,1,7,4,2,60,60,96,1
+
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Dialogue: 0,0:00:00.20,0:00:01.00,Cap,,0,0,96,,{\c&HE7F1F6&}You {\c&H4AB0E8&}blink,
+Dialogue: 0,0:00:00.60,0:00:00.68,Cap,,0,0,96,,{\fscx92\fscy92\t(0,120,\fscx100\fscy100)}{\c&H4AB0E8&}and {\c&HE7F1F6&}it's {\c&HE7F1F6&}November {\c&HE7F1F6&}second,
+Dialogue: 0,0:00:00.68,0:00:01.07,Cap,,0,0,96,,{\c&HE7F1F6&}and {\c&H4AB0E8&}it's {\c&HE7F1F6&}November {\c&HE7F1F6&}second,
+Dialogue: 0,0:00:01.07,0:00:01.49,Cap,,0,0,96,,{\c&HE7F1F6&}and {\c&HE7F1F6&}it's {\c&H4AB0E8&}November {\c&HE7F1F6&}second,
+Dialogue: 0,0:00:01.49,0:00:01.77,Cap,,0,0,96,,{\c&HE7F1F6&}and {\c&HE7F1F6&}it's {\c&HE7F1F6&}November {\c&H4AB0E8&}second,
+Dialogue: 0,0:00:01.77,0:00:02.15,Cap,,0,0,96,,{\fscx92\fscy92\t(0,120,\fscx100\fscy100)}{\c&H4AB0E8&}twenty {\c&HE7F1F6&}sixteen.
+Dialogue: 0,0:00:02.15,0:00:02.47,Cap,,0,0,96,,{\c&HE7F1F6&}twenty {\c&H4AB0E8&}sixteen.
+Dialogue: 0,0:00:02.47,0:00:02.67,Cap,,0,0,96,,{\fscx92\fscy92\t(0,120,\fscx100\fscy100)}{\c&H4AB0E8&}In {\c&HE7F1F6&}sixteen {\c&HE7F1F6&}hours,
+Dialogue: 0,0:00:02.67,0:00:03.61,Cap,,0,0,96,,{\c&HE7F1F6&}In {\c&H4AB0E8&}sixteen {\c&HE7F1F6&}hours,
+Dialogue: 0,0:00:03.61,0:00:03.85,Cap,,0,0,96,,{\c&HE7F1F6&}In {\c&HE7F1F6&}sixteen {\c&H4AB0E8&}hours,
+Dialogue: 0,0:00:03.85,0:00:04.14,Cap,,0,0,96,,{\fscx92\fscy92\t(0,120,\fscx100\fscy100)}{\c&H4AB0E8&}your {\c&HE7F1F6&}dad {\c&HE7F1F6&}leaves {\c&HE7F1F6&}forever,
+Dialogue: 0,0:00:04.14,0:00:04.33,Cap,,0,0,96,,{\c&HE7F1F6&}your {\c&H4AB0E8&}dad {\c&HE7F1F6&}leaves {\c&HE7F1F6&}forever,
+Dialogue: 0,0:00:04.33,0:00:04.81,Cap,,0,0,96,,{\c&HE7F1F6&}your {\c&HE7F1F6&}dad {\c&H4AB0E8&}leaves {\c&HE7F1F6&}forever,
+Dialogue: 0,0:00:04.81,0:00:05.13,Cap,,0,0,96,,{\c&HE7F1F6&}your {\c&HE7F1F6&}dad {\c&HE7F1F6&}leaves {\c&H4AB0E8&}forever,
+Dialogue: 0,0:00:05.13,0:00:05.38,Cap,,0,0,96,,{\fscx92\fscy92\t(0,120,\fscx100\fscy100)}{\c&H4AB0E8&}and {\c&HE7F1F6&}nobody {\c&HE7F1F6&}ever
+Dialogue: 0,0:00:05.38,0:00:05.71,Cap,,0,0,96,,{\c&HE7F1F6&}and {\c&H4AB0E8&}nobody {\c&HE7F1F6&}ever
+Dialogue: 0,0:00:05.71,0:00:05.90,Cap,,0,0,96,,{\c&HE7F1F6&}and {\c&HE7F1F6&}nobody {\c&H4AB0E8&}ever
+Dialogue: 0,0:00:05.90,0:00:06.60,Cap,,0,0,96,,{\fscx92\fscy92\t(0,120,\fscx100\fscy100)}{\c&H4AB0E8&}finds {\c&HE7F1F6&}out {\c&HE7F1F6&}why.
+Dialogue: 0,0:00:06.60,0:00:06.79,Cap,,0,0,96,,{\c&HE7F1F6&}finds {\c&H4AB0E8&}out {\c&HE7F1F6&}why.
+Dialogue: 0,0:00:06.79,0:00:06.94,Cap,,0,0,96,,{\c&HE7F1F6&}finds {\c&HE7F1F6&}out {\c&H4AB0E8&}why.
+Dialogue: 0,0:00:06.94,0:00:07.32,Cap,,0,0,96,,{\fscx92\fscy92\t(0,120,\fscx100\fscy100)}{\c&H4AB0E8&}Except {\c&HE7F1F6&}you.
+Dialogue: 0,0:00:07.32,0:00:07.47,Cap,,0,0,96,,{\c&HE7F1F6&}Except {\c&H4AB0E8&}you.
+Dialogue: 0,0:00:07.47,0:00:07.71,Cap,,0,0,96,,{\fscx92\fscy92\t(0,120,\fscx100\fscy100)}{\c&H4AB0E8&}You {\c&HE7F1F6&}fell {\c&HE7F1F6&}asleep {\c&HE7F1F6&}holding
+Dialogue: 0,0:00:07.71,0:00:08.53,Cap,,0,0,96,,{\c&HE7F1F6&}You {\c&H4AB0E8&}fell {\c&HE7F1F6&}asleep {\c&HE7F1F6&}holding
+Dialogue: 0,0:00:08.53,0:00:08.86,Cap,,0,0,96,,{\c&HE7F1F6&}You {\c&HE7F1F6&}fell {\c&H4AB0E8&}asleep {\c&HE7F1F6&}holding
+Dialogue: 0,0:00:08.86,0:00:09.64,Cap,,0,0,96,,{\c&HE7F1F6&}You {\c&HE7F1F6&}fell {\c&HE7F1F6&}asleep {\c&H4AB0E8&}holding
+Dialogue: 0,0:00:09.64,0:00:09.89,Cap,,0,0,96,,{\fscx92\fscy92\t(0,120,\fscx100\fscy100)}{\c&H4AB0E8&}the {\c&HE7F1F6&}spiral {\c&HE7F1F6&}stone,
+Dialogue: 0,0:00:09.89,0:00:10.22,Cap,,0,0,96,,{\c&HE7F1F6&}the {\c&H4AB0E8&}spiral {\c&HE7F1F6&}stone,
+Dialogue: 0,0:00:10.22,0:00:10.45,Cap,,0,0,96,,{\c&HE7F1F6&}the {\c&HE7F1F6&}spiral {\c&H4AB0E8&}stone,
+Dialogue: 0,0:00:10.45,0:00:10.70,Cap,,0,0,96,,{\fscx92\fscy92\t(0,120,\fscx100\fscy100)}{\c&H4AB0E8&}the {\c&HE7F1F6&}one {\c&HE7F1F6&}you
+Dialogue: 0,0:00:10.70,0:00:10.90,Cap,,0,0,96,,{\c&HE7F1F6&}the {\c&H4AB0E8&}one {\c&HE7F1F6&}you
+Dialogue: 0,0:00:10.90,0:00:11.04,Cap,,0,0,96,,{\c&HE7F1F6&}the {\c&HE7F1F6&}one {\c&H4AB0E8&}you
+Dialogue: 0,0:00:11.04,0:00:11.47,Cap,,0,0,96,,{\fscx92\fscy92\t(0,120,\fscx100\fscy100)}{\c&H4AB0E8&}brought {\c&HE7F1F6&}back {\c&HE7F1F6&}from
+Dialogue: 0,0:00:11.47,0:00:12.07,Cap,,0,0,96,,{\c&HE7F1F6&}brought {\c&H4AB0E8&}back {\c&HE7F1F6&}from
+Dialogue: 0,0:00:12.07,0:00:12.26,Cap,,0,0,96,,{\c&HE7F1F6&}brought {\c&HE7F1F6&}back {\c&H4AB0E8&}from
+Dialogue: 0,0:00:12.26,0:00:12.51,Cap,,0,0,96,,{\fscx92\fscy92\t(0,120,\fscx100\fscy100)}{\c&H4AB0E8&}the {\c&HE7F1F6&}Ice {\c&HE7F1F6&}Age.
+Dialogue: 0,0:00:12.51,0:00:12.71,Cap,,0,0,96,,{\c&HE7F1F6&}the {\c&H4AB0E8&}Ice {\c&HE7F1F6&}Age.
+Dialogue: 0,0:00:12.71,0:00:12.85,Cap,,0,0,96,,{\c&HE7F1F6&}the {\c&HE7F1F6&}Ice {\c&H4AB0E8&}Age.
+Dialogue: 0,0:00:12.85,0:00:13.10,Cap,,0,0,96,,{\fscx92\fscy92\t(0,120,\fscx100\fscy100)}{\c&H4AB0E8&}Now {\c&HE7F1F6&}the {\c&HE7F1F6&}ceiling
+Dialogue: 0,0:00:13.10,0:00:13.30,Cap,,0,0,96,,{\c&HE7F1F6&}Now {\c&H4AB0E8&}the {\c&HE7F1F6&}ceiling
+Dialogue: 0,0:00:13.30,0:00:14.14,Cap,,0,0,96,,{\c&HE7F1F6&}Now {\c&HE7F1F6&}the {\c&H4AB0E8&}ceiling
+Dialogue: 0,0:00:14.14,0:00:14.35,Cap,,0,0,96,,{\fscx92\fscy92\t(0,120,\fscx100\fscy100)}{\c&H4AB0E8&}is {\c&HE7F1F6&}closer {\c&HE7F1F6&}than
+Dialogue: 0,0:00:14.35,0:00:14.68,Cap,,0,0,96,,{\c&HE7F1F6&}is {\c&H4AB0E8&}closer {\c&HE7F1F6&}than
+Dialogue: 0,0:00:14.68,0:00:14.86,Cap,,0,0,96,,{\c&HE7F1F6&}is {\c&HE7F1F6&}closer {\c&H4AB0E8&}than
+Dialogue: 0,0:00:14.86,0:00:15.07,Cap,,0,0,96,,{\fscx92\fscy92\t(0,120,\fscx100\fscy100)}{\c&H4AB0E8&}it {\c&HE7F1F6&}should {\c&HE7F1F6&}be.
+Dialogue: 0,0:00:15.07,0:00:15.40,Cap,,0,0,96,,{\c&HE7F1F6&}it {\c&H4AB0E8&}should {\c&HE7F1F6&}be.
+Dialogue: 0,0:00:15.40,0:00:15.50,Cap,,0,0,96,,{\c&HE7F1F6&}it {\c&HE7F1F6&}should {\c&H4AB0E8&}be.
+Dialogue: 0,0:00:15.50,0:00:15.79,Cap,,0,0,96,,{\fscx92\fscy92\t(0,120,\fscx100\fscy100)}{\c&H4AB0E8&}Your {\c&HE7F1F6&}feet {\c&HE7F1F6&}don't
+Dialogue: 0,0:00:15.79,0:00:16.44,Cap,,0,0,96,,{\c&HE7F1F6&}Your {\c&H4AB0E8&}feet {\c&HE7F1F6&}don't
+Dialogue: 0,0:00:16.44,0:00:16.63,Cap,,0,0,96,,{\c&HE7F1F6&}Your {\c&HE7F1F6&}feet {\c&H4AB0E8&}don't
+Dialogue: 0,0:00:16.63,0:00:16.96,Cap,,0,0,96,,{\fscx92\fscy92\t(0,120,\fscx100\fscy100)}{\c&H4AB0E8&}reach {\c&HE7F1F6&}the {\c&HE7F1F6&}end
+Dialogue: 0,0:00:16.96,0:00:17.16,Cap,,0,0,96,,{\c&HE7F1F6&}reach {\c&H4AB0E8&}the {\c&HE7F1F6&}end
+Dialogue: 0,0:00:17.16,0:00:17.31,Cap,,0,0,96,,{\c&HE7F1F6&}reach {\c&HE7F1F6&}the {\c&H4AB0E8&}end
+Dialogue: 0,0:00:17.31,0:00:17.51,Cap,,0,0,96,,{\fscx92\fscy92\t(0,120,\fscx100\fscy100)}{\c&H4AB0E8&}of {\c&HE7F1F6&}the {\c&HE7F1F6&}bed.
+Dialogue: 0,0:00:17.51,0:00:17.71,Cap,,0,0,96,,{\c&HE7F1F6&}of {\c&H4AB0E8&}the {\c&HE7F1F6&}bed.
+Dialogue: 0,0:00:17.71,0:00:17.85,Cap,,0,0,96,,{\c&HE7F1F6&}of {\c&HE7F1F6&}the {\c&H4AB0E8&}bed.
+Dialogue: 0,0:00:17.85,0:00:18.53,Cap,,0,0,96,,{\fscx92\fscy92\t(0,120,\fscx100\fscy100)}{\c&H4AB0E8&}Your {\c&HE7F1F6&}hands {\c&HE7F1F6&}are {\c&HE7F1F6&}tiny.
+Dialogue: 0,0:00:18.53,0:00:18.81,Cap,,0,0,96,,{\c&HE7F1F6&}Your {\c&H4AB0E8&}hands {\c&HE7F1F6&}are {\c&HE7F1F6&}tiny.
+Dialogue: 0,0:00:18.81,0:00:19.01,Cap,,0,0,96,,{\c&HE7F1F6&}Your {\c&HE7F1F6&}hands {\c&H4AB0E8&}are {\c&HE7F1F6&}tiny.
+Dialogue: 0,0:00:19.01,0:00:19.20,Cap,,0,0,96,,{\c&HE7F1F6&}Your {\c&HE7F1F6&}hands {\c&HE7F1F6&}are {\c&H4AB0E8&}tiny.
+Dialogue: 0,0:00:19.20,0:00:19.95,Cap,,0,0,96,,{\fscx92\fscy92\t(0,120,\fscx100\fscy100)}{\c&H4AB0E8&}There's {\c&HE7F1F6&}a {\c&HE7F1F6&}dinosaur {\c&HE7F1F6&}poster
+Dialogue: 0,0:00:19.95,0:00:20.06,Cap,,0,0,96,,{\c&HE7F1F6&}There's {\c&H4AB0E8&}a {\c&HE7F1F6&}dinosaur {\c&HE7F1F6&}poster
+Dialogue: 0,0:00:20.06,0:00:20.47,Cap,,0,0,96,,{\c&HE7F1F6&}There's {\c&HE7F1F6&}a {\c&H4AB0E8&}dinosaur {\c&HE7F1F6&}poster
+Dialogue: 0,0:00:20.47,0:00:20.75,Cap,,0,0,96,,{\c&HE7F1F6&}There's {\c&HE7F1F6&}a {\c&HE7F1F6&}dinosaur {\c&H4AB0E8&}poster
+Dialogue: 0,0:00:20.75,0:00:20.95,Cap,,0,0,96,,{\fscx92\fscy92\t(0,120,\fscx100\fscy100)}{\c&H4AB0E8&}on {\c&HE7F1F6&}the {\c&HE7F1F6&}wall {\c&HE7F1F6&}you
+Dialogue: 0,0:00:20.95,0:00:21.15,Cap,,0,0,96,,{\c&HE7F1F6&}on {\c&H4AB0E8&}the {\c&HE7F1F6&}wall {\c&HE7F1F6&}you
+Dialogue: 0,0:00:21.15,0:00:21.39,Cap,,0,0,96,,{\c&HE7F1F6&}on {\c&HE7F1F6&}the {\c&H4AB0E8&}wall {\c&HE7F1F6&}you
+Dialogue: 0,0:00:21.39,0:00:21.54,Cap,,0,0,96,,{\c&HE7F1F6&}on {\c&HE7F1F6&}the {\c&HE7F1F6&}wall {\c&H4AB0E8&}you
+Dialogue: 0,0:00:21.54,0:00:21.87,Cap,,0,0,96,,{\fscx92\fscy92\t(0,120,\fscx100\fscy100)}{\c&H4AB0E8&}threw {\c&HE7F1F6&}away {\c&HE7F1F6&}years {\c&HE7F1F6&}ago.
+Dialogue: 0,0:00:21.87,0:00:22.11,Cap,,0,0,96,,{\c&HE7F1F6&}threw {\c&H4AB0E8&}away {\c&HE7F1F6&}years {\c&HE7F1F6&}ago.
+Dialogue: 0,0:00:22.11,0:00:22.40,Cap,,0,0,96,,{\c&HE7F1F6&}threw {\c&HE7F1F6&}away {\c&H4AB0E8&}years {\c&HE7F1F6&}ago.
+Dialogue: 0,0:00:22.40,0:00:22.55,Cap,,0,0,96,,{\c&HE7F1F6&}threw {\c&HE7F1F6&}away {\c&HE7F1F6&}years {\c&H4AB0E8&}ago.
+Dialogue: 0,0:00:22.55,0:00:22.88,Cap,,0,0,96,,{\fscx92\fscy92\t(0,120,\fscx100\fscy100)}{\c&H4AB0E8&}You're {\c&HE7F1F6&}nine {\c&HE7F1F6&}years
+Dialogue: 0,0:00:22.88,0:00:23.58,Cap,,0,0,96,,{\c&HE7F1F6&}You're {\c&H4AB0E8&}nine {\c&HE7F1F6&}years
+Dialogue: 0,0:00:23.58,0:00:23.81,Cap,,0,0,96,,{\c&HE7F1F6&}You're {\c&HE7F1F6&}nine {\c&H4AB0E8&}years
+Dialogue: 0,0:00:23.81,0:00:24.06,Cap,,0,0,96,,{\fscx92\fscy92\t(0,120,\fscx100\fscy100)}{\c&H4AB0E8&}old {\c&HE7F1F6&}again.
+Dialogue: 0,0:00:24.06,0:00:24.29,Cap,,0,0,96,,{\c&HE7F1F6&}old {\c&H4AB0E8&}again.
+Dialogue: 0,0:00:24.29,0:00:24.54,Cap,,0,0,96,,{\fscx92\fscy92\t(0,120,\fscx100\fscy100)}{\c&H4AB0E8&}And {\c&HE7F1F6&}you {\c&HE7F1F6&}remember {\c&HE7F1F6&}everything.
+Dialogue: 0,0:00:24.54,0:00:25.23,Cap,,0,0,96,,{\c&HE7F1F6&}And {\c&H4AB0E8&}you {\c&HE7F1F6&}remember {\c&HE7F1F6&}everything.
+Dialogue: 0,0:00:25.23,0:00:25.64,Cap,,0,0,96,,{\c&HE7F1F6&}And {\c&HE7F1F6&}you {\c&H4AB0E8&}remember {\c&HE7F1F6&}everything.
+Dialogue: 0,0:00:25.64,0:00:26.22,Cap,,0,0,96,,{\c&HE7F1F6&}And {\c&HE7F1F6&}you {\c&HE7F1F6&}remember {\c&H4AB0E8&}everything.
+Dialogue: 0,0:00:26.22,0:00:27.13,Cap,,0,0,96,,{\fscx92\fscy92\t(0,120,\fscx100\fscy100)}{\c&H4AB0E8&}Including {\c&HE7F1F6&}the {\c&HE7F1F6&}note
+Dialogue: 0,0:00:27.13,0:00:27.33,Cap,,0,0,96,,{\c&HE7F1F6&}Including {\c&H4AB0E8&}the {\c&HE7F1F6&}note
+Dialogue: 0,0:00:27.33,0:00:27.52,Cap,,0,0,96,,{\c&HE7F1F6&}Including {\c&HE7F1F6&}the {\c&H4AB0E8&}note
+Dialogue: 0,0:00:27.52,0:00:27.72,Cap,,0,0,96,,{\fscx92\fscy92\t(0,120,\fscx100\fscy100)}{\c&H4AB0E8&}he {\c&HE7F1F6&}leaves {\c&HE7F1F6&}tonight,
+Dialogue: 0,0:00:27.72,0:00:28.05,Cap,,0,0,96,,{\c&HE7F1F6&}he {\c&H4AB0E8&}leaves {\c&HE7F1F6&}tonight,
+Dialogue: 0,0:00:28.05,0:00:28.37,Cap,,0,0,96,,{\c&HE7F1F6&}he {\c&HE7F1F6&}leaves {\c&H4AB0E8&}tonight,
+Dialogue: 0,0:00:28.37,0:00:28.92,Cap,,0,0,96,,{\fscx92\fscy92\t(0,120,\fscx100\fscy100)}{\c&H4AB0E8&}with {\c&HE7F1F6&}one {\c&HE7F1F6&}line {\c&HE7F1F6&}nobody
+Dialogue: 0,0:00:28.92,0:00:29.12,Cap,,0,0,96,,{\c&HE7F1F6&}with {\c&H4AB0E8&}one {\c&HE7F1F6&}line {\c&HE7F1F6&}nobody
+Dialogue: 0,0:00:29.12,0:00:29.36,Cap,,0,0,96,,{\c&HE7F1F6&}with {\c&HE7F1F6&}one {\c&H4AB0E8&}line {\c&HE7F1F6&}nobody
+Dialogue: 0,0:00:29.36,0:00:29.64,Cap,,0,0,96,,{\c&HE7F1F6&}with {\c&HE7F1F6&}one {\c&HE7F1F6&}line {\c&H4AB0E8&}nobody
+Dialogue: 0,0:00:29.64,0:00:29.84,Cap,,0,0,96,,{\fscx92\fscy92\t(0,120,\fscx100\fscy100)}{\c&H4AB0E8&}in {\c&HE7F1F6&}your {\c&HE7F1F6&}family
+Dialogue: 0,0:00:29.84,0:00:30.08,Cap,,0,0,96,,{\c&HE7F1F6&}in {\c&H4AB0E8&}your {\c&HE7F1F6&}family
+Dialogue: 0,0:00:30.08,0:00:30.36,Cap,,0,0,96,,{\c&HE7F1F6&}in {\c&HE7F1F6&}your {\c&H4AB0E8&}family
+Dialogue: 0,0:00:30.36,0:00:30.70,Cap,,0,0,96,,{\fscx92\fscy92\t(0,120,\fscx100\fscy100)}{\c&H4AB0E8&}could {\c&HE7F1F6&}ever {\c&HE7F1F6&}explain.
+Dialogue: 0,0:00:30.70,0:00:30.94,Cap,,0,0,96,,{\c&HE7F1F6&}could {\c&H4AB0E8&}ever {\c&HE7F1F6&}explain.
+Dialogue: 0,0:00:30.94,0:00:31.26,Cap,,0,0,96,,{\c&HE7F1F6&}could {\c&HE7F1F6&}ever {\c&H4AB0E8&}explain.
+Dialogue: 0,0:00:31.26,0:00:31.51,Cap,,0,0,96,,{\fscx92\fscy92\t(0,120,\fscx100\fscy100)}{\c&H4AB0E8&}You {\c&HE7F1F6&}have {\c&HE7F1F6&}until {\c&HE7F1F6&}midnight
+Dialogue: 0,0:00:31.51,0:00:32.12,Cap,,0,0,96,,{\c&HE7F1F6&}You {\c&H4AB0E8&}have {\c&HE7F1F6&}until {\c&HE7F1F6&}midnight
+Dialogue: 0,0:00:32.12,0:00:32.41,Cap,,0,0,96,,{\c&HE7F1F6&}You {\c&HE7F1F6&}have {\c&H4AB0E8&}until {\c&HE7F1F6&}midnight
+Dialogue: 0,0:00:32.41,0:00:32.78,Cap,,0,0,96,,{\c&HE7F1F6&}You {\c&HE7F1F6&}have {\c&HE7F1F6&}until {\c&H4AB0E8&}midnight
+Dialogue: 0,0:00:32.78,0:00:32.98,Cap,,0,0,96,,{\fscx92\fscy92\t(0,120,\fscx100\fscy100)}{\c&H4AB0E8&}to {\c&HE7F1F6&}stop {\c&HE7F1F6&}him.
+Dialogue: 0,0:00:32.98,0:00:33.22,Cap,,0,0,96,,{\c&HE7F1F6&}to {\c&H4AB0E8&}stop {\c&HE7F1F6&}him.
+Dialogue: 0,0:00:33.22,0:00:33.37,Cap,,0,0,96,,{\c&HE7F1F6&}to {\c&HE7F1F6&}stop {\c&H4AB0E8&}him.
+Dialogue: 0,0:00:33.37,0:00:33.70,Cap,,0,0,300,,{\fscx92\fscy92\t(0,120,\fscx100\fscy100)}{\c&H4AB0E8&}You're {\c&HE7F1F6&}Max.
+Dialogue: 0,0:00:33.70,0:00:34.42,Cap,,0,0,300,,{\c&HE7F1F6&}You're {\c&H4AB0E8&}Max.
+Dialogue: 0,0:00:34.42,0:00:34.84,Cap,,0,0,300,,{\fscx92\fscy92\t(0,120,\fscx100\fscy100)}{\c&H4AB0E8&}Nineteen,
+Dialogue: 0,0:00:34.84,0:00:35.37,Cap,,0,0,300,,{\fscx92\fscy92\t(0,120,\fscx100\fscy100)}{\c&H4AB0E8&}at {\c&HE7F1F6&}least {\c&HE7F1F6&}on
+Dialogue: 0,0:00:35.37,0:00:35.66,Cap,,0,0,300,,{\c&HE7F1F6&}at {\c&H4AB0E8&}least {\c&HE7F1F6&}on
+Dialogue: 0,0:00:35.66,0:00:35.76,Cap,,0,0,300,,{\c&HE7F1F6&}at {\c&HE7F1F6&}least {\c&H4AB0E8&}on
+Dialogue: 0,0:00:35.76,0:00:36.34,Cap,,0,0,300,,{\fscx92\fscy92\t(0,120,\fscx100\fscy100)}{\c&H4AB0E8&}the {\c&HE7F1F6&}inside.
+Dialogue: 0,0:00:36.34,0:00:36.62,Cap,,0,0,300,,{\c&HE7F1F6&}the {\c&H4AB0E8&}inside.
+Dialogue: 0,0:00:36.62,0:00:36.82,Cap,,0,0,300,,{\fscx92\fscy92\t(0,120,\fscx100\fscy100)}{\c&H4AB0E8&}On {\c&HE7F1F6&}the {\c&HE7F1F6&}outside,
+Dialogue: 0,0:00:36.82,0:00:37.02,Cap,,0,0,300,,{\c&HE7F1F6&}On {\c&H4AB0E8&}the {\c&HE7F1F6&}outside,
+Dialogue: 0,0:00:37.02,0:00:37.76,Cap,,0,0,300,,{\c&HE7F1F6&}On {\c&HE7F1F6&}the {\c&H4AB0E8&}outside,
+Dialogue: 0,0:00:37.76,0:00:38.09,Cap,,0,0,300,,{\fscx92\fscy92\t(0,120,\fscx100\fscy100)}{\c&H4AB0E8&}you're {\c&HE7F1F6&}four {\c&HE7F1F6&}feet {\c&HE7F1F6&}tall,
+Dialogue: 0,0:00:38.09,0:00:38.33,Cap,,0,0,300,,{\c&HE7F1F6&}you're {\c&H4AB0E8&}four {\c&HE7F1F6&}feet {\c&HE7F1F6&}tall,
+Dialogue: 0,0:00:38.33,0:00:38.57,Cap,,0,0,300,,{\c&HE7F1F6&}you're {\c&HE7F1F6&}four {\c&H4AB0E8&}feet {\c&HE7F1F6&}tall,
+Dialogue: 0,0:00:38.57,0:00:38.76,Cap,,0,0,300,,{\c&HE7F1F6&}you're {\c&HE7F1F6&}four {\c&HE7F1F6&}feet {\c&H4AB0E8&}tall,
+Dialogue: 0,0:00:38.76,0:00:39.05,Cap,,0,0,300,,{\fscx92\fscy92\t(0,120,\fscx100\fscy100)}{\c&H4AB0E8&}your {\c&HE7F1F6&}glasses {\c&HE7F1F6&}are {\c&HE7F1F6&}too
+Dialogue: 0,0:00:39.05,0:00:39.43,Cap,,0,0,300,,{\c&HE7F1F6&}your {\c&H4AB0E8&}glasses {\c&HE7F1F6&}are {\c&HE7F1F6&}too
+Dialogue: 0,0:00:39.43,0:00:39.82,Cap,,0,0,300,,{\c&HE7F1F6&}your {\c&HE7F1F6&}glasses {\c&H4AB0E8&}are {\c&HE7F1F6&}too
+Dialogue: 0,0:00:39.82,0:00:39.97,Cap,,0,0,300,,{\c&HE7F1F6&}your {\c&HE7F1F6&}glasses {\c&HE7F1F6&}are {\c&H4AB0E8&}too
+Dialogue: 0,0:00:39.97,0:00:40.21,Cap,,0,0,300,,{\fscx92\fscy92\t(0,120,\fscx100\fscy100)}{\c&H4AB0E8&}big {\c&HE7F1F6&}for {\c&HE7F1F6&}your {\c&HE7F1F6&}face,
+Dialogue: 0,0:00:40.21,0:00:40.41,Cap,,0,0,300,,{\c&HE7F1F6&}big {\c&H4AB0E8&}for {\c&HE7F1F6&}your {\c&HE7F1F6&}face,
+Dialogue: 0,0:00:40.41,0:00:40.65,Cap,,0,0,300,,{\c&HE7F1F6&}big {\c&HE7F1F6&}for {\c&H4AB0E8&}your {\c&HE7F1F6&}face,
+Dialogue: 0,0:00:40.65,0:00:40.84,Cap,,0,0,300,,{\c&HE7F1F6&}big {\c&HE7F1F6&}for {\c&HE7F1F6&}your {\c&H4AB0E8&}face,
+Dialogue: 0,0:00:40.84,0:00:41.09,Cap,,0,0,96,,{\fscx92\fscy92\t(0,120,\fscx100\fscy100)}{\c&H4AB0E8&}and {\c&HE7F1F6&}you {\c&HE7F1F6&}have {\c&HE7F1F6&}a
+Dialogue: 0,0:00:41.09,0:00:41.28,Cap,,0,0,96,,{\c&HE7F1F6&}and {\c&H4AB0E8&}you {\c&HE7F1F6&}have {\c&HE7F1F6&}a
+Dialogue: 0,0:00:41.28,0:00:41.81,Cap,,0,0,96,,{\c&HE7F1F6&}and {\c&HE7F1F6&}you {\c&H4AB0E8&}have {\c&HE7F1F6&}a
+Dialogue: 0,0:00:41.81,0:00:41.87,Cap,,0,0,96,,{\c&HE7F1F6&}and {\c&HE7F1F6&}you {\c&HE7F1F6&}have {\c&H4AB0E8&}a
+Dialogue: 0,0:00:41.87,0:00:42.29,Cap,,0,0,96,,{\fscx92\fscy92\t(0,120,\fscx100\fscy100)}{\c&H4AB0E8&}cartoon {\c&HE7F1F6&}band-aid {\c&HE7F1F6&}on
+Dialogue: 0,0:00:42.29,0:00:42.67,Cap,,0,0,96,,{\c&HE7F1F6&}cartoon {\c&H4AB0E8&}band-aid {\c&HE7F1F6&}on
+Dialogue: 0,0:00:42.67,0:00:42.77,Cap,,0,0,96,,{\c&HE7F1F6&}cartoon {\c&HE7F1F6&}band-aid {\c&H4AB0E8&}on
+Dialogue: 0,0:00:42.77,0:00:43.06,Cap,,0,0,96,,{\fscx92\fscy92\t(0,120,\fscx100\fscy100)}{\c&H4AB0E8&}your {\c&HE7F1F6&}elbow {\c&HE7F1F6&}you
+Dialogue: 0,0:00:43.06,0:00:43.34,Cap,,0,0,96,,{\c&HE7F1F6&}your {\c&H4AB0E8&}elbow {\c&HE7F1F6&}you
+Dialogue: 0,0:00:43.34,0:00:43.49,Cap,,0,0,96,,{\c&HE7F1F6&}your {\c&HE7F1F6&}elbow {\c&H4AB0E8&}you
+Dialogue: 0,0:00:43.49,0:00:43.78,Cap,,0,0,96,,{\fscx92\fscy92\t(0,120,\fscx100\fscy100)}{\c&H4AB0E8&}don't {\c&HE7F1F6&}remember {\c&HE7F1F6&}getting.
+Dialogue: 0,0:00:43.78,0:00:44.20,Cap,,0,0,96,,{\c&HE7F1F6&}don't {\c&H4AB0E8&}remember {\c&HE7F1F6&}getting.
+Dialogue: 0,0:00:44.20,0:00:44.52,Cap,,0,0,96,,{\c&HE7F1F6&}don't {\c&HE7F1F6&}remember {\c&H4AB0E8&}getting.
+Dialogue: 0,0:00:44.52,0:00:45.24,Cap,,0,0,96,,{\fscx92\fscy92\t(0,120,\fscx100\fscy100)}{\c&H4AB0E8&}You {\c&HE7F1F6&}walk {\c&HE7F1F6&}downstairs.
+Dialogue: 0,0:00:45.24,0:00:45.48,Cap,,0,0,96,,{\c&HE7F1F6&}You {\c&H4AB0E8&}walk {\c&HE7F1F6&}downstairs.
+Dialogue: 0,0:00:45.48,0:00:45.93,Cap,,0,0,96,,{\c&HE7F1F6&}You {\c&HE7F1F6&}walk {\c&H4AB0E8&}downstairs.
+Dialogue: 0,0:00:45.93,0:00:46.18,Cap,,0,0,96,,{\fscx92\fscy92\t(0,120,\fscx100\fscy100)}{\c&H4AB0E8&}The {\c&HE7F1F6&}TV {\c&HE7F1F6&}is
+Dialogue: 0,0:00:46.18,0:00:46.67,Cap,,0,0,96,,{\c&HE7F1F6&}The {\c&H4AB0E8&}TV {\c&HE7F1F6&}is
+Dialogue: 0,0:00:46.67,0:00:46.78,Cap,,0,0,96,,{\c&HE7F1F6&}The {\c&HE7F1F6&}TV {\c&H4AB0E8&}is
+Dialogue: 0,0:00:46.78,0:00:47.20,Cap,,0,0,96,,{\fscx92\fscy92\t(0,120,\fscx100\fscy100)}{\c&H4AB0E8&}playing {\c&HE7F1F6&}a {\c&HE7F1F6&}cartoon
+Dialogue: 0,0:00:47.20,0:00:47.31,Cap,,0,0,96,,{\c&HE7F1F6&}playing {\c&H4AB0E8&}a {\c&HE7F1F6&}cartoon
+Dialogue: 0,0:00:47.31,0:00:47.63,Cap,,0,0,96,,{\c&HE7F1F6&}playing {\c&HE7F1F6&}a {\c&H4AB0E8&}cartoon
+Dialogue: 0,0:00:47.63,0:00:47.88,Cap,,0,0,96,,{\fscx92\fscy92\t(0,120,\fscx100\fscy100)}{\c&H4AB0E8&}you {\c&HE7F1F6&}forgot {\c&HE7F1F6&}existed.
+Dialogue: 0,0:00:47.88,0:00:48.21,Cap,,0,0,96,,{\c&HE7F1F6&}you {\c&H4AB0E8&}forgot {\c&HE7F1F6&}existed.
+Dialogue: 0,0:00:48.21,0:00:48.53,Cap,,0,0,96,,{\c&HE7F1F6&}you {\c&HE7F1F6&}forgot {\c&H4AB0E8&}existed.
+Dialogue: 0,0:00:48.53,0:00:48.82,Cap,,0,0,96,,{\fscx92\fscy92\t(0,120,\fscx100\fscy100)}{\c&H4AB0E8&}Your {\c&HE7F1F6&}mom {\c&HE7F1F6&}is
+Dialogue: 0,0:00:48.82,0:00:49.02,Cap,,0,0,96,,{\c&HE7F1F6&}Your {\c&H4AB0E8&}mom {\c&HE7F1F6&}is
+Dialogue: 0,0:00:49.02,0:00:49.46,Cap,,0,0,96,,{\c&HE7F1F6&}Your {\c&HE7F1F6&}mom {\c&H4AB0E8&}is
+Dialogue: 0,0:00:49.46,0:00:49.71,Cap,,0,0,96,,{\fscx92\fscy92\t(0,120,\fscx100\fscy100)}{\c&H4AB0E8&}ten {\c&HE7F1F6&}years {\c&HE7F1F6&}younger,
+Dialogue: 0,0:00:49.71,0:00:49.99,Cap,,0,0,96,,{\c&HE7F1F6&}ten {\c&H4AB0E8&}years {\c&HE7F1F6&}younger,
+Dialogue: 0,0:00:49.99,0:00:50.32,Cap,,0,0,96,,{\c&HE7F1F6&}ten {\c&HE7F1F6&}years {\c&H4AB0E8&}younger,
+Dialogue: 0,0:00:50.32,0:00:50.72,Cap,,0,0,96,,{\fscx92\fscy92\t(0,120,\fscx100\fscy100)}{\c&H4AB0E8&}humming,
+Dialogue: 0,0:00:50.69,0:00:51.36,Cap,,0,0,96,,{\fscx92\fscy92\t(0,120,\fscx100\fscy100)}{\c&H4AB0E8&}wearing {\c&HE7F1F6&}the {\c&HE7F1F6&}spiral {\c&HE7F1F6&}stone
+Dialogue: 0,0:00:51.36,0:00:51.87,Cap,,0,0,96,,{\c&HE7F1F6&}wearing {\c&H4AB0E8&}the {\c&HE7F1F6&}spiral {\c&HE7F1F6&}stone
+Dialogue: 0,0:00:51.87,0:00:52.20,Cap,,0,0,96,,{\c&HE7F1F6&}wearing {\c&HE7F1F6&}the {\c&H4AB0E8&}spiral {\c&HE7F1F6&}stone
+Dialogue: 0,0:00:52.20,0:00:52.43,Cap,,0,0,96,,{\c&HE7F1F6&}wearing {\c&HE7F1F6&}the {\c&HE7F1F6&}spiral {\c&H4AB0E8&}stone
+Dialogue: 0,0:00:52.43,0:00:52.81,Cap,,0,0,96,,{\fscx92\fscy92\t(0,120,\fscx100\fscy100)}{\c&H4AB0E8&}around {\c&HE7F1F6&}her {\c&HE7F1F6&}neck.
+Dialogue: 0,0:00:52.81,0:00:53.01,Cap,,0,0,96,,{\c&HE7F1F6&}around {\c&H4AB0E8&}her {\c&HE7F1F6&}neck.
+Dialogue: 0,0:00:53.01,0:00:53.20,Cap,,0,0,96,,{\c&HE7F1F6&}around {\c&HE7F1F6&}her {\c&H4AB0E8&}neck.
+Dialogue: 0,0:00:53.20,0:00:53.44,Cap,,0,0,96,,{\fscx92\fscy92\t(0,120,\fscx100\fscy100)}{\c&H4AB0E8&}And {\c&HE7F1F6&}there,
+Dialogue: 0,0:00:53.44,0:00:54.15,Cap,,0,0,96,,{\c&HE7F1F6&}And {\c&H4AB0E8&}there,
+Dialogue: 0,0:00:54.15,0:00:54.35,Cap,,0,0,96,,{\fscx92\fscy92\t(0,120,\fscx100\fscy100)}{\c&H4AB0E8&}at {\c&HE7F1F6&}the {\c&HE7F1F6&}kitchen {\c&HE7F1F6&}table,
+Dialogue: 0,0:00:54.35,0:00:54.74,Cap,,0,0,96,,{\c&HE7F1F6&}at {\c&H4AB0E8&}the {\c&HE7F1F6&}kitchen {\c&HE7F1F6&}table,
+Dialogue: 0,0:00:54.74,0:00:55.12,Cap,,0,0,96,,{\c&HE7F1F6&}at {\c&HE7F1F6&}the {\c&H4AB0E8&}kitchen {\c&HE7F1F6&}table,
+Dialogue: 0,0:00:55.12,0:00:55.35,Cap,,0,0,96,,{\c&HE7F1F6&}at {\c&HE7F1F6&}the {\c&HE7F1F6&}kitchen {\c&H4AB0E8&}table,
+Dialogue: 0,0:00:55.35,0:00:56.02,Cap,,0,0,96,,{\fscx92\fscy92\t(0,120,\fscx100\fscy100)}{\c&H4AB0E8&}reading {\c&HE7F1F6&}the {\c&HE7F1F6&}news
+Dialogue: 0,0:00:56.02,0:00:56.22,Cap,,0,0,96,,{\c&HE7F1F6&}reading {\c&H4AB0E8&}the {\c&HE7F1F6&}news
+Dialogue: 0,0:00:56.22,0:00:56.41,Cap,,0,0,96,,{\c&HE7F1F6&}reading {\c&HE7F1F6&}the {\c&H4AB0E8&}news
+Dialogue: 0,0:00:56.41,0:00:56.61,Cap,,0,0,96,,{\fscx92\fscy92\t(0,120,\fscx100\fscy100)}{\c&H4AB0E8&}on {\c&HE7F1F6&}his {\c&HE7F1F6&}phone,
+Dialogue: 0,0:00:56.61,0:00:56.81,Cap,,0,0,96,,{\c&HE7F1F6&}on {\c&H4AB0E8&}his {\c&HE7F1F6&}phone,
+Dialogue: 0,0:00:56.81,0:00:57.04,Cap,,0,0,96,,{\c&HE7F1F6&}on {\c&HE7F1F6&}his {\c&H4AB0E8&}phone,
+Dialogue: 0,0:00:57.04,0:00:57.56,Cap,,0,0,96,,{\fscx92\fscy92\t(0,120,\fscx100\fscy100)}{\c&H4AB0E8&}is {\c&HE7F1F6&}your {\c&HE7F1F6&}dad.
+Dialogue: 0,0:00:57.56,0:00:57.80,Cap,,0,0,96,,{\c&HE7F1F6&}is {\c&H4AB0E8&}your {\c&HE7F1F6&}dad.
+Dialogue: 0,0:00:57.80,0:00:58.25,Cap,,0,0,96,,{\c&HE7F1F6&}is {\c&HE7F1F6&}your {\c&H4AB0E8&}dad.
+Dialogue: 0,0:00:58.67,0:00:58.92,Cap,,0,0,300,,{\fscx92\fscy92\t(0,120,\fscx100\fscy100)}{\c&H4AB0E8&}You {\c&HE7F1F6&}haven't {\c&HE7F1F6&}seen {\c&HE7F1F6&}him
+Dialogue: 0,0:00:58.92,0:00:59.26,Cap,,0,0,300,,{\c&HE7F1F6&}You {\c&H4AB0E8&}haven't {\c&HE7F1F6&}seen {\c&HE7F1F6&}him
+Dialogue: 0,0:00:59.26,0:00:59.50,Cap,,0,0,300,,{\c&HE7F1F6&}You {\c&HE7F1F6&}haven't {\c&H4AB0E8&}seen {\c&HE7F1F6&}him
+Dialogue: 0,0:00:59.50,0:00:59.65,Cap,,0,0,300,,{\c&HE7F1F6&}You {\c&HE7F1F6&}haven't {\c&HE7F1F6&}seen {\c&H4AB0E8&}him
+Dialogue: 0,0:00:59.65,0:00:59.86,Cap,,0,0,300,,{\fscx92\fscy92\t(0,120,\fscx100\fscy100)}{\c&H4AB0E8&}in {\c&HE7F1F6&}ten {\c&HE7F1F6&}years.
+Dialogue: 0,0:00:59.86,0:01:00.06,Cap,,0,0,300,,{\c&HE7F1F6&}in {\c&H4AB0E8&}ten {\c&HE7F1F6&}years.
+Dialogue: 0,0:01:00.06,0:01:00.30,Cap,,0,0,300,,{\c&HE7F1F6&}in {\c&HE7F1F6&}ten {\c&H4AB0E8&}years.
+Dialogue: 0,0:01:00.30,0:01:00.55,Cap,,0,0,300,,{\fscx92\fscy92\t(0,120,\fscx100\fscy100)}{\c&H4AB0E8&}You {\c&HE7F1F6&}had {\c&HE7F1F6&}a
+Dialogue: 0,0:01:00.55,0:01:01.28,Cap,,0,0,300,,{\c&HE7F1F6&}You {\c&H4AB0E8&}had {\c&HE7F1F6&}a
+Dialogue: 0,0:01:01.28,0:01:01.34,Cap,,0,0,300,,{\c&HE7F1F6&}You {\c&HE7F1F6&}had {\c&H4AB0E8&}a
+Dialogue: 0,0:01:01.34,0:01:01.68,Cap,,0,0,300,,{\fscx92\fscy92\t(0,120,\fscx100\fscy100)}{\c&H4AB0E8&}whole {\c&HE7F1F6&}speech {\c&HE7F1F6&}ready
+Dialogue: 0,0:01:01.68,0:01:02.01,Cap,,0,0,300,,{\c&HE7F1F6&}whole {\c&H4AB0E8&}speech {\c&HE7F1F6&}ready
+Dialogue: 0,0:01:02.01,0:01:02.25,Cap,,0,0,300,,{\c&HE7F1F6&}whole {\c&HE7F1F6&}speech {\c&H4AB0E8&}ready
+Dialogue: 0,0:01:02.25,0:01:02.51,Cap,,0,0,300,,{\fscx92\fscy92\t(0,120,\fscx100\fscy100)}{\c&H4AB0E8&}for {\c&HE7F1F6&}this {\c&HE7F1F6&}moment.
+Dialogue: 0,0:01:02.51,0:01:02.75,Cap,,0,0,300,,{\c&HE7F1F6&}for {\c&H4AB0E8&}this {\c&HE7F1F6&}moment.
+Dialogue: 0,0:01:02.75,0:01:03.04,Cap,,0,0,300,,{\c&HE7F1F6&}for {\c&HE7F1F6&}this {\c&H4AB0E8&}moment.
+Dialogue: 0,0:01:03.04,0:01:03.80,Cap,,0,0,300,,{\fscx92\fscy92\t(0,120,\fscx100\fscy100)}{\c&H4AB0E8&}You've {\c&HE7F1F6&}practiced {\c&HE7F1F6&}it
+Dialogue: 0,0:01:03.80,0:01:04.27,Cap,,0,0,300,,{\c&HE7F1F6&}You've {\c&H4AB0E8&}practiced {\c&HE7F1F6&}it
+Dialogue: 0,0:01:04.27,0:01:04.37,Cap,,0,0,300,,{\c&HE7F1F6&}You've {\c&HE7F1F6&}practiced {\c&H4AB0E8&}it
+Dialogue: 0,0:01:04.37,0:01:04.58,Cap,,0,0,300,,{\fscx92\fscy92\t(0,120,\fscx100\fscy100)}{\c&H4AB0E8&}in {\c&HE7F1F6&}the {\c&HE7F1F6&}shower
+Dialogue: 0,0:01:04.58,0:01:04.78,Cap,,0,0,300,,{\c&HE7F1F6&}in {\c&H4AB0E8&}the {\c&HE7F1F6&}shower
+Dialogue: 0,0:01:04.78,0:01:05.06,Cap,,0,0,300,,{\c&HE7F1F6&}in {\c&HE7F1F6&}the {\c&H4AB0E8&}shower
+Dialogue: 0,0:01:05.06,0:01:05.22,Cap,,0,0,300,,{\fscx92\fscy92\t(0,120,\fscx100\fscy100)}{\c&H4AB0E8&}a {\c&HE7F1F6&}hundred {\c&HE7F1F6&}times.
+Dialogue: 0,0:01:05.22,0:01:05.61,Cap,,0,0,300,,{\c&HE7F1F6&}a {\c&H4AB0E8&}hundred {\c&HE7F1F6&}times.
+Dialogue: 0,0:01:05.61,0:01:05.84,Cap,,0,0,300,,{\c&HE7F1F6&}a {\c&HE7F1F6&}hundred {\c&H4AB0E8&}times.
+Dialogue: 0,0:01:05.84,0:01:06.25,Cap,,0,0,300,,{\fscx92\fscy92\t(0,120,\fscx100\fscy100)}{\c&H4AB0E8&}Instead,
+Dialogue: 0,0:01:06.23,0:01:07.00,Cap,,0,0,96,,{\fscx92\fscy92\t(0,120,\fscx100\fscy100)}{\c&H4AB0E8&}you {\c&HE7F1F6&}just {\c&HE7F1F6&}stand {\c&HE7F1F6&}there.
+Dialogue: 0,0:01:07.00,0:01:07.25,Cap,,0,0,96,,{\c&HE7F1F6&}you {\c&H4AB0E8&}just {\c&HE7F1F6&}stand {\c&HE7F1F6&}there.
+Dialogue: 0,0:01:07.25,0:01:07.78,Cap,,0,0,96,,{\c&HE7F1F6&}you {\c&HE7F1F6&}just {\c&H4AB0E8&}stand {\c&HE7F1F6&}there.
+Dialogue: 0,0:01:07.78,0:01:08.02,Cap,,0,0,96,,{\c&HE7F1F6&}you {\c&HE7F1F6&}just {\c&HE7F1F6&}stand {\c&H4AB0E8&}there.
+Dialogue: 0,0:01:08.02,0:01:08.22,Cap,,0,0,96,,{\fscx92\fscy92\t(0,120,\fscx100\fscy100)}{\c&H4AB0E8&}He {\c&HE7F1F6&}looks {\c&HE7F1F6&}up.
+Dialogue: 0,0:01:08.22,0:01:08.51,Cap,,0,0,96,,{\c&HE7F1F6&}He {\c&H4AB0E8&}looks {\c&HE7F1F6&}up.
+Dialogue: 0,0:01:08.51,0:01:08.92,Cap,,0,0,96,,{\c&HE7F1F6&}He {\c&HE7F1F6&}looks {\c&H4AB0E8&}up.
+Dialogue: 0,0:01:09.32,0:01:09.77,Cap,,0,0,96,,{\fscx92\fscy92\t(0,120,\fscx100\fscy100)}{\c&HC8D6A9&}Morning,
+Dialogue: 0,0:01:09.77,0:01:10.47,Cap,,0,0,96,,{\fscx92\fscy92\t(0,120,\fscx100\fscy100)}{\c&HC8D6A9&}buddy.
+Dialogue: 0,0:01:10.47,0:01:10.76,Cap,,0,0,96,,{\fscx92\fscy92\t(0,120,\fscx100\fscy100)}{\c&HC8D6A9&}You {\c&HE7F1F6&}okay?
+Dialogue: 0,0:01:10.76,0:01:11.30,Cap,,0,0,96,,{\c&HE7F1F6&}You {\c&HC8D6A9&}okay?
+Dialogue: 0,0:01:11.64,0:01:11.90,Cap,,0,0,96,,{\fscx92\fscy92\t(0,120,\fscx100\fscy100)}{\c&H4AB0E8&}You {\c&HE7F1F6&}nod.
+Dialogue: 0,0:01:11.90,0:01:12.06,Cap,,0,0,96,,{\c&HE7F1F6&}You {\c&H4AB0E8&}nod.
+Dialogue: 0,0:01:12.06,0:01:12.72,Cap,,0,0,96,,{\fscx92\fscy92\t(0,120,\fscx100\fscy100)}{\c&H4AB0E8&}You {\c&HE7F1F6&}can't {\c&HE7F1F6&}trust
+Dialogue: 0,0:01:12.72,0:01:12.97,Cap,,0,0,96,,{\c&HE7F1F6&}You {\c&H4AB0E8&}can't {\c&HE7F1F6&}trust
+Dialogue: 0,0:01:12.97,0:01:13.23,Cap,,0,0,96,,{\c&HE7F1F6&}You {\c&HE7F1F6&}can't {\c&H4AB0E8&}trust
+Dialogue: 0,0:01:13.23,0:01:14.03,Cap,,0,0,96,,{\fscx92\fscy92\t(0,120,\fscx100\fscy100)}{\c&H4AB0E8&}your {\c&HE7F1F6&}voice.
+Dialogue: 0,0:01:14.03,0:01:14.28,Cap,,0,0,96,,{\c&HE7F1F6&}your {\c&H4AB0E8&}voice.
+Dialogue: 0,0:01:14.28,0:01:14.50,Cap,,0,0,96,,{\fscx92\fscy92\t(0,120,\fscx100\fscy100)}{\c&H4AB0E8&}He {\c&HE7F1F6&}ruffles {\c&HE7F1F6&}your {\c&HE7F1F6&}hair,
+Dialogue: 0,0:01:14.50,0:01:14.89,Cap,,0,0,96,,{\c&HE7F1F6&}He {\c&H4AB0E8&}ruffles {\c&HE7F1F6&}your {\c&HE7F1F6&}hair,
+Dialogue: 0,0:01:14.89,0:01:15.71,Cap,,0,0,96,,{\c&HE7F1F6&}He {\c&HE7F1F6&}ruffles {\c&H4AB0E8&}your {\c&HE7F1F6&}hair,
+Dialogue: 0,0:01:15.71,0:01:15.92,Cap,,0,0,96,,{\c&HE7F1F6&}He {\c&HE7F1F6&}ruffles {\c&HE7F1F6&}your {\c&H4AB0E8&}hair,
+Dialogue: 0,0:01:15.92,0:01:16.27,Cap,,0,0,96,,{\fscx92\fscy92\t(0,120,\fscx100\fscy100)}{\c&H4AB0E8&}grabs {\c&HE7F1F6&}his {\c&HE7F1F6&}keys,
+Dialogue: 0,0:01:16.27,0:01:16.48,Cap,,0,0,96,,{\c&HE7F1F6&}grabs {\c&H4AB0E8&}his {\c&HE7F1F6&}keys,
+Dialogue: 0,0:01:16.48,0:01:16.87,Cap,,0,0,96,,{\c&HE7F1F6&}grabs {\c&HE7F1F6&}his {\c&H4AB0E8&}keys,
+Dialogue: 0,0:01:16.87,0:01:17.13,Cap,,0,0,96,,{\fscx92\fscy92\t(0,120,\fscx100\fscy100)}{\c&H4AB0E8&}and {\c&HE7F1F6&}leaves {\c&HE7F1F6&}for {\c&HE7F1F6&}work.
+Dialogue: 0,0:01:17.13,0:01:17.48,Cap,,0,0,96,,{\c&HE7F1F6&}and {\c&H4AB0E8&}leaves {\c&HE7F1F6&}for {\c&HE7F1F6&}work.
+Dialogue: 0,0:01:17.48,0:01:17.69,Cap,,0,0,96,,{\c&HE7F1F6&}and {\c&HE7F1F6&}leaves {\c&H4AB0E8&}for {\c&HE7F1F6&}work.
+Dialogue: 0,0:01:17.69,0:01:17.90,Cap,,0,0,96,,{\c&HE7F1F6&}and {\c&HE7F1F6&}leaves {\c&HE7F1F6&}for {\c&H4AB0E8&}work.
+Dialogue: 0,0:01:17.90,0:01:18.21,Cap,,0,0,96,,{\fscx92\fscy92\t(0,120,\fscx100\fscy100)}{\c&H4AB0E8&}Like {\c&HE7F1F6&}it's {\c&HE7F1F6&}a
+Dialogue: 0,0:01:18.21,0:01:18.42,Cap,,0,0,96,,{\c&HE7F1F6&}Like {\c&H4AB0E8&}it's {\c&HE7F1F6&}a
+Dialogue: 0,0:01:18.42,0:01:18.49,Cap,,0,0,96,,{\c&HE7F1F6&}Like {\c&HE7F1F6&}it's {\c&H4AB0E8&}a
+Dialogue: 0,0:01:18.49,0:01:19.41,Cap,,0,0,96,,{\fscx92\fscy92\t(0,120,\fscx100\fscy100)}{\c&H4AB0E8&}normal {\c&HE7F1F6&}day.
+Dialogue: 0,0:01:19.41,0:01:19.57,Cap,,0,0,96,,{\c&HE7F1F6&}normal {\c&H4AB0E8&}day.
+Dialogue: 0,0:01:19.57,0:01:19.83,Cap,,0,0,96,,{\fscx92\fscy92\t(0,120,\fscx100\fscy100)}{\c&H4AB0E8&}For {\c&HE7F1F6&}him,
+Dialogue: 0,0:01:19.83,0:01:19.99,Cap,,0,0,96,,{\c&HE7F1F6&}For {\c&H4AB0E8&}him,
+Dialogue: 0,0:01:19.99,0:01:20.75,Cap,,0,0,96,,{\fscx92\fscy92\t(0,120,\fscx100\fscy100)}{\c&H4AB0E8&}it {\c&HE7F1F6&}is.
+Dialogue: 0,0:01:20.75,0:01:20.86,Cap,,0,0,96,,{\c&HE7F1F6&}it {\c&H4AB0E8&}is.
+Dialogue: 0,0:01:20.86,0:01:21.71,Cap,,0,0,96,,{\fscx92\fscy92\t(0,120,\fscx100\fscy100)}{\c&H4AB0E8&}Everything {\c&HE7F1F6&}is {\c&HE7F1F6&}slightly {\c&HE7F1F6&}wrong
+Dialogue: 0,0:01:21.71,0:01:21.87,Cap,,0,0,96,,{\c&HE7F1F6&}Everything {\c&H4AB0E8&}is {\c&HE7F1F6&}slightly {\c&HE7F1F6&}wrong
+Dialogue: 0,0:01:21.87,0:01:22.88,Cap,,0,0,96,,{\c&HE7F1F6&}Everything {\c&HE7F1F6&}is {\c&H4AB0E8&}slightly {\c&HE7F1F6&}wrong
+Dialogue: 0,0:01:22.88,0:01:23.14,Cap,,0,0,96,,{\c&HE7F1F6&}Everything {\c&HE7F1F6&}is {\c&HE7F1F6&}slightly {\c&H4AB0E8&}wrong
+Dialogue: 0,0:01:23.14,0:01:23.35,Cap,,0,0,96,,{\fscx92\fscy92\t(0,120,\fscx100\fscy100)}{\c&H4AB0E8&}in {\c&HE7F1F6&}a {\c&HE7F1F6&}way {\c&HE7F1F6&}only
+Dialogue: 0,0:01:23.35,0:01:23.47,Cap,,0,0,96,,{\c&HE7F1F6&}in {\c&H4AB0E8&}a {\c&HE7F1F6&}way {\c&HE7F1F6&}only
+Dialogue: 0,0:01:23.47,0:01:23.68,Cap,,0,0,96,,{\c&HE7F1F6&}in {\c&HE7F1F6&}a {\c&H4AB0E8&}way {\c&HE7F1F6&}only
+Dialogue: 0,0:01:23.68,0:01:23.89,Cap,,0,0,96,,{\c&HE7F1F6&}in {\c&HE7F1F6&}a {\c&HE7F1F6&}way {\c&H4AB0E8&}only
+Dialogue: 0,0:01:23.89,0:01:24.15,Cap,,0,0,300,,{\fscx92\fscy92\t(0,120,\fscx100\fscy100)}{\c&H4AB0E8&}you {\c&HE7F1F6&}can {\c&HE7F1F6&}see.
+Dialogue: 0,0:01:24.15,0:01:24.36,Cap,,0,0,300,,{\c&HE7F1F6&}you {\c&H4AB0E8&}can {\c&HE7F1F6&}see.
+Dialogue: 0,0:01:24.36,0:01:24.52,Cap,,0,0,300,,{\c&HE7F1F6&}you {\c&HE7F1F6&}can {\c&H4AB0E8&}see.
+Dialogue: 0,0:01:24.52,0:01:25.06,Cap,,0,0,300,,{\fscx92\fscy92\t(0,120,\fscx100\fscy100)}{\c&H4AB0E8&}Everyone's {\c&HE7F1F6&}phone {\c&HE7F1F6&}is {\c&HE7F1F6&}smaller.
+Dialogue: 0,0:01:25.06,0:01:25.37,Cap,,0,0,300,,{\c&HE7F1F6&}Everyone's {\c&H4AB0E8&}phone {\c&HE7F1F6&}is {\c&HE7F1F6&}smaller.
+Dialogue: 0,0:01:25.37,0:01:25.53,Cap,,0,0,300,,{\c&HE7F1F6&}Everyone's {\c&HE7F1F6&}phone {\c&H4AB0E8&}is {\c&HE7F1F6&}smaller.
+Dialogue: 0,0:01:25.53,0:01:26.38,Cap,,0,0,300,,{\c&HE7F1F6&}Everyone's {\c&HE7F1F6&}phone {\c&HE7F1F6&}is {\c&H4AB0E8&}smaller.
+Dialogue: 0,0:01:26.38,0:01:26.64,Cap,,0,0,300,,{\fscx92\fscy92\t(0,120,\fscx100\fscy100)}{\c&H4AB0E8&}The {\c&HE7F1F6&}songs {\c&HE7F1F6&}on {\c&HE7F1F6&}the
+Dialogue: 0,0:01:26.64,0:01:26.95,Cap,,0,0,300,,{\c&HE7F1F6&}The {\c&H4AB0E8&}songs {\c&HE7F1F6&}on {\c&HE7F1F6&}the
+Dialogue: 0,0:01:26.95,0:01:27.11,Cap,,0,0,300,,{\c&HE7F1F6&}The {\c&HE7F1F6&}songs {\c&H4AB0E8&}on {\c&HE7F1F6&}the
+Dialogue: 0,0:01:27.11,0:01:27.27,Cap,,0,0,300,,{\c&HE7F1F6&}The {\c&HE7F1F6&}songs {\c&HE7F1F6&}on {\c&H4AB0E8&}the
+Dialogue: 0,0:01:27.27,0:01:27.63,Cap,,0,0,300,,{\fscx92\fscy92\t(0,120,\fscx100\fscy100)}{\c&H4AB0E8&}radio {\c&HE7F1F6&}are {\c&HE7F1F6&}songs
+Dialogue: 0,0:01:27.63,0:01:28.25,Cap,,0,0,300,,{\c&HE7F1F6&}radio {\c&H4AB0E8&}are {\c&HE7F1F6&}songs
+Dialogue: 0,0:01:28.25,0:01:28.50,Cap,,0,0,300,,{\c&HE7F1F6&}radio {\c&HE7F1F6&}are {\c&H4AB0E8&}songs
+Dialogue: 0,0:01:28.50,0:01:28.76,Cap,,0,0,300,,{\fscx92\fscy92\t(0,120,\fscx100\fscy100)}{\c&H4AB0E8&}you {\c&HE7F1F6&}haven't {\c&HE7F1F6&}heard
+Dialogue: 0,0:01:28.76,0:01:29.11,Cap,,0,0,300,,{\c&HE7F1F6&}you {\c&H4AB0E8&}haven't {\c&HE7F1F6&}heard
+Dialogue: 0,0:01:29.11,0:01:29.37,Cap,,0,0,300,,{\c&HE7F1F6&}you {\c&HE7F1F6&}haven't {\c&H4AB0E8&}heard
+Dialogue: 0,0:01:29.37,0:01:29.72,Cap,,0,0,300,,{\fscx92\fscy92\t(0,120,\fscx100\fscy100)}{\c&H4AB0E8&}since {\c&HE7F1F6&}middle {\c&HE7F1F6&}school.
+Dialogue: 0,0:01:29.72,0:01:30.07,Cap,,0,0,300,,{\c&HE7F1F6&}since {\c&H4AB0E8&}middle {\c&HE7F1F6&}school.
+Dialogue: 0,0:01:30.07,0:01:30.38,Cap,,0,0,300,,{\c&HE7F1F6&}since {\c&HE7F1F6&}middle {\c&H4AB0E8&}school.
+Dialogue: 0,0:01:30.38,0:01:30.64,Cap,,0,0,300,,{\fscx92\fscy92\t(0,120,\fscx100\fscy100)}{\c&H4AB0E8&}And {\c&HE7F1F6&}your {\c&HE7F1F6&}mom {\c&HE7F1F6&}asks
+Dialogue: 0,0:01:30.64,0:01:30.89,Cap,,0,0,300,,{\c&HE7F1F6&}And {\c&H4AB0E8&}your {\c&HE7F1F6&}mom {\c&HE7F1F6&}asks
+Dialogue: 0,0:01:30.89,0:01:31.10,Cap,,0,0,300,,{\c&HE7F1F6&}And {\c&HE7F1F6&}your {\c&H4AB0E8&}mom {\c&HE7F1F6&}asks
+Dialogue: 0,0:01:31.10,0:01:31.67,Cap,,0,0,300,,{\c&HE7F1F6&}And {\c&HE7F1F6&}your {\c&HE7F1F6&}mom {\c&H4AB0E8&}asks
+Dialogue: 0,0:01:31.67,0:01:31.93,Cap,,0,0,300,,{\fscx92\fscy92\t(0,120,\fscx100\fscy100)}{\c&H4AB0E8&}you {\c&HE7F1F6&}to {\c&HE7F1F6&}set {\c&HE7F1F6&}a
+Dialogue: 0,0:01:31.93,0:01:32.10,Cap,,0,0,300,,{\c&HE7F1F6&}you {\c&H4AB0E8&}to {\c&HE7F1F6&}set {\c&HE7F1F6&}a
+Dialogue: 0,0:01:32.10,0:01:32.31,Cap,,0,0,300,,{\c&HE7F1F6&}you {\c&HE7F1F6&}to {\c&H4AB0E8&}set {\c&HE7F1F6&}a
+Dialogue: 0,0:01:32.31,0:01:32.38,Cap,,0,0,300,,{\c&HE7F1F6&}you {\c&HE7F1F6&}to {\c&HE7F1F6&}set {\c&H4AB0E8&}a
+Dialogue: 0,0:01:32.38,0:01:32.73,Cap,,0,0,300,,{\fscx92\fscy92\t(0,120,\fscx100\fscy100)}{\c&H4AB0E8&}timer {\c&HE7F1F6&}on {\c&HE7F1F6&}the {\c&HE7F1F6&}microwave,
+Dialogue: 0,0:01:32.73,0:01:32.89,Cap,,0,0,300,,{\c&HE7F1F6&}timer {\c&H4AB0E8&}on {\c&HE7F1F6&}the {\c&HE7F1F6&}microwave,
+Dialogue: 0,0:01:32.89,0:01:33.11,Cap,,0,0,300,,{\c&HE7F1F6&}timer {\c&HE7F1F6&}on {\c&H4AB0E8&}the {\c&HE7F1F6&}microwave,
+Dialogue: 0,0:01:33.11,0:01:33.55,Cap,,0,0,300,,{\c&HE7F1F6&}timer {\c&HE7F1F6&}on {\c&HE7F1F6&}the {\c&H4AB0E8&}microwave,
+Dialogue: 0,0:01:33.55,0:01:34.00,Cap,,0,0,300,,{\fscx92\fscy92\t(0,120,\fscx100\fscy100)}{\c&H4AB0E8&}because {\c&HE7F1F6&}that's {\c&HE7F1F6&}still
+Dialogue: 0,0:01:34.00,0:01:34.30,Cap,,0,0,300,,{\c&HE7F1F6&}because {\c&H4AB0E8&}that's {\c&HE7F1F6&}still
+Dialogue: 0,0:01:34.30,0:01:34.56,Cap,,0,0,300,,{\c&HE7F1F6&}because {\c&HE7F1F6&}that's {\c&H4AB0E8&}still
+Dialogue: 0,0:01:34.56,0:01:34.82,Cap,,0,0,300,,{\fscx92\fscy92\t(0,120,\fscx100\fscy100)}{\c&H4AB0E8&}the {\c&HE7F1F6&}fanciest {\c&HE7F1F6&}computer
+Dialogue: 0,0:01:34.82,0:01:35.26,Cap,,0,0,300,,{\c&HE7F1F6&}the {\c&H4AB0E8&}fanciest {\c&HE7F1F6&}computer
+Dialogue: 0,0:01:35.26,0:01:35.66,Cap,,0,0,300,,{\c&HE7F1F6&}the {\c&HE7F1F6&}fanciest {\c&H4AB0E8&}computer
+Dialogue: 0,0:01:35.66,0:01:35.87,Cap,,0,0,300,,{\fscx92\fscy92\t(0,120,\fscx100\fscy100)}{\c&H4AB0E8&}in {\c&HE7F1F6&}the {\c&HE7F1F6&}kitchen.
+Dialogue: 0,0:01:35.87,0:01:36.08,Cap,,0,0,300,,{\c&HE7F1F6&}in {\c&H4AB0E8&}the {\c&HE7F1F6&}kitchen.
+Dialogue: 0,0:01:36.08,0:01:36.43,Cap,,0,0,300,,{\c&HE7F1F6&}in {\c&HE7F1F6&}the {\c&H4AB0E8&}kitchen.
+Dialogue: 0,0:01:36.43,0:01:37.20,Cap,,0,0,300,,{\fscx92\fscy92\t(0,120,\fscx100\fscy100)}{\c&H4AB0E8&}You {\c&HE7F1F6&}go {\c&HE7F1F6&}to {\c&HE7F1F6&}school
+Dialogue: 0,0:01:37.20,0:01:37.36,Cap,,0,0,300,,{\c&HE7F1F6&}You {\c&H4AB0E8&}go {\c&HE7F1F6&}to {\c&HE7F1F6&}school
+Dialogue: 0,0:01:37.36,0:01:37.53,Cap,,0,0,300,,{\c&HE7F1F6&}You {\c&HE7F1F6&}go {\c&H4AB0E8&}to {\c&HE7F1F6&}school
+Dialogue: 0,0:01:37.53,0:01:37.83,Cap,,0,0,300,,{\c&HE7F1F6&}You {\c&HE7F1F6&}go {\c&HE7F1F6&}to {\c&H4AB0E8&}school
+Dialogue: 0,0:01:37.83,0:01:38.28,Cap,,0,0,300,,{\fscx92\fscy92\t(0,120,\fscx100\fscy100)}{\c&H4AB0E8&}because {\c&HE7F1F6&}a {\c&HE7F1F6&}nine-year-old {\c&HE7F1F6&}can't
+Dialogue: 0,0:01:38.28,0:01:38.39,Cap,,0,0,300,,{\c&HE7F1F6&}because {\c&H4AB0E8&}a {\c&HE7F1F6&}nine-year-old {\c&HE7F1F6&}can't
+Dialogue: 0,0:01:38.39,0:01:38.98,Cap,,0,0,300,,{\c&HE7F1F6&}because {\c&HE7F1F6&}a {\c&H4AB0E8&}nine-year-old {\c&HE7F1F6&}can't
+Dialogue: 0,0:01:38.98,0:01:39.19,Cap,,0,0,300,,{\c&HE7F1F6&}because {\c&HE7F1F6&}a {\c&HE7F1F6&}nine-year-old {\c&H4AB0E8&}can't
+Dialogue: 0,0:01:39.19,0:01:39.64,Cap,,0,0,300,,{\fscx92\fscy92\t(0,120,\fscx100\fscy100)}{\c&H4AB0E8&}exactly {\c&HE7F1F6&}skip {\c&HE7F1F6&}it.
+Dialogue: 0,0:01:39.64,0:01:39.89,Cap,,0,0,300,,{\c&HE7F1F6&}exactly {\c&H4AB0E8&}skip {\c&HE7F1F6&}it.
+Dialogue: 0,0:01:39.89,0:01:40.01,Cap,,0,0,300,,{\c&HE7F1F6&}exactly {\c&HE7F1F6&}skip {\c&H4AB0E8&}it.
+Dialogue: 0,0:01:40.01,0:01:40.93,Cap,,0,0,300,,{\fscx92\fscy92\t(0,120,\fscx100\fscy100)}{\c&H4AB0E8&}Fourth {\c&HE7F1F6&}grade.
+Dialogue: 0,0:01:40.93,0:01:41.19,Cap,,0,0,300,,{\c&HE7F1F6&}Fourth {\c&H4AB0E8&}grade.
+Dialogue: 0,0:01:41.19,0:01:41.45,Cap,,0,0,300,,{\fscx92\fscy92\t(0,120,\fscx100\fscy100)}{\c&H4AB0E8&}The {\c&HE7F1F6&}chairs {\c&HE7F1F6&}are {\c&HE7F1F6&}tiny.
+Dialogue: 0,0:01:41.45,0:01:42.23,Cap,,0,0,300,,{\c&HE7F1F6&}The {\c&H4AB0E8&}chairs {\c&HE7F1F6&}are {\c&HE7F1F6&}tiny.
+Dialogue: 0,0:01:42.23,0:01:42.44,Cap,,0,0,300,,{\c&HE7F1F6&}The {\c&HE7F1F6&}chairs {\c&H4AB0E8&}are {\c&HE7F1F6&}tiny.
+Dialogue: 0,0:01:42.44,0:01:42.65,Cap,,0,0,300,,{\c&HE7F1F6&}The {\c&HE7F1F6&}chairs {\c&HE7F1F6&}are {\c&H4AB0E8&}tiny.
+Dialogue: 0,0:01:42.65,0:01:42.96,Cap,,0,0,300,,{\fscx92\fscy92\t(0,120,\fscx100\fscy100)}{\c&H4AB0E8&}Your {\c&HE7F1F6&}knees {\c&HE7F1F6&}remember
+Dialogue: 0,0:01:42.96,0:01:43.62,Cap,,0,0,300,,{\c&HE7F1F6&}Your {\c&H4AB0E8&}knees {\c&HE7F1F6&}remember
+Dialogue: 0,0:01:43.62,0:01:44.02,Cap,,0,0,300,,{\c&HE7F1F6&}Your {\c&HE7F1F6&}knees {\c&H4AB0E8&}remember
+Dialogue: 0,0:01:44.02,0:01:44.37,Cap,,0,0,300,,{\fscx92\fscy92\t(0,120,\fscx100\fscy100)}{\c&H4AB0E8&}being {\c&HE7F1F6&}bigger.
+Dialogue: 0,0:01:44.37,0:01:44.67,Cap,,0,0,300,,{\c&HE7F1F6&}being {\c&H4AB0E8&}bigger.
+Dialogue: 0,0:01:44.67,0:01:45.08,Cap,,0,0,300,,{\fscx92\fscy92\t(0,120,\fscx100\fscy100)}{\c&H4AB0E8&}Ms.
+Dialogue: 0,0:01:44.84,0:01:45.61,Cap,,0,0,300,,{\fscx92\fscy92\t(0,120,\fscx100\fscy100)}{\c&H4AB0E8&}Lopez {\c&HE7F1F6&}hands {\c&HE7F1F6&}out
+Dialogue: 0,0:01:45.61,0:01:45.92,Cap,,0,0,300,,{\c&HE7F1F6&}Lopez {\c&H4AB0E8&}hands {\c&HE7F1F6&}out
+Dialogue: 0,0:01:45.92,0:01:46.08,Cap,,0,0,300,,{\c&HE7F1F6&}Lopez {\c&HE7F1F6&}hands {\c&H4AB0E8&}out
+Dialogue: 0,0:01:46.08,0:01:46.25,Cap,,0,0,300,,{\fscx92\fscy92\t(0,120,\fscx100\fscy100)}{\c&H4AB0E8&}a {\c&HE7F1F6&}fractions {\c&HE7F1F6&}quiz.
+Dialogue: 0,0:01:46.25,0:01:46.74,Cap,,0,0,300,,{\c&HE7F1F6&}a {\c&H4AB0E8&}fractions {\c&HE7F1F6&}quiz.
+Dialogue: 0,0:01:46.74,0:01:46.95,Cap,,0,0,300,,{\c&HE7F1F6&}a {\c&HE7F1F6&}fractions {\c&H4AB0E8&}quiz.
+Dialogue: 0,0:01:46.95,0:01:47.21,Cap,,0,0,300,,{\fscx92\fscy92\t(0,120,\fscx100\fscy100)}{\c&H4AB0E8&}You {\c&HE7F1F6&}finish {\c&HE7F1F6&}it
+Dialogue: 0,0:01:47.21,0:01:47.92,Cap,,0,0,300,,{\c&HE7F1F6&}You {\c&H4AB0E8&}finish {\c&HE7F1F6&}it
+Dialogue: 0,0:01:47.92,0:01:48.04,Cap,,0,0,300,,{\c&HE7F1F6&}You {\c&HE7F1F6&}finish {\c&H4AB0E8&}it
+Dialogue: 0,0:01:48.04,0:01:48.25,Cap,,0,0,300,,{\fscx92\fscy92\t(0,120,\fscx100\fscy100)}{\c&H4AB0E8&}in {\c&HE7F1F6&}forty {\c&HE7F1F6&}seconds.
+Dialogue: 0,0:01:48.25,0:01:48.56,Cap,,0,0,300,,{\c&HE7F1F6&}in {\c&H4AB0E8&}forty {\c&HE7F1F6&}seconds.
+Dialogue: 0,0:01:48.56,0:01:48.90,Cap,,0,0,300,,{\c&HE7F1F6&}in {\c&HE7F1F6&}forty {\c&H4AB0E8&}seconds.
+Dialogue: 0,0:01:48.90,0:01:49.16,Cap,,0,0,300,,{\fscx92\fscy92\t(0,120,\fscx100\fscy100)}{\c&H4AB0E8&}She {\c&HE7F1F6&}checks {\c&HE7F1F6&}it {\c&HE7F1F6&}twice,
+Dialogue: 0,0:01:49.16,0:01:49.52,Cap,,0,0,300,,{\c&HE7F1F6&}She {\c&H4AB0E8&}checks {\c&HE7F1F6&}it {\c&HE7F1F6&}twice,
+Dialogue: 0,0:01:49.52,0:01:50.11,Cap,,0,0,300,,{\c&HE7F1F6&}She {\c&HE7F1F6&}checks {\c&H4AB0E8&}it {\c&HE7F1F6&}twice,
+Dialogue: 0,0:01:50.11,0:01:50.36,Cap,,0,0,300,,{\c&HE7F1F6&}She {\c&HE7F1F6&}checks {\c&HE7F1F6&}it {\c&H4AB0E8&}twice,
+Dialogue: 0,0:01:50.36,0:01:50.67,Cap,,0,0,300,,{\fscx92\fscy92\t(0,120,\fscx100\fscy100)}{\c&H4AB0E8&}then {\c&HE7F1F6&}looks {\c&HE7F1F6&}at {\c&HE7F1F6&}you
+Dialogue: 0,0:01:50.67,0:01:51.13,Cap,,0,0,300,,{\c&HE7F1F6&}then {\c&H4AB0E8&}looks {\c&HE7F1F6&}at {\c&HE7F1F6&}you
+Dialogue: 0,0:01:51.13,0:01:51.29,Cap,,0,0,300,,{\c&HE7F1F6&}then {\c&HE7F1F6&}looks {\c&H4AB0E8&}at {\c&HE7F1F6&}you
+Dialogue: 0,0:01:51.29,0:01:51.45,Cap,,0,0,300,,{\c&HE7F1F6&}then {\c&HE7F1F6&}looks {\c&HE7F1F6&}at {\c&H4AB0E8&}you
+Dialogue: 0,0:01:51.45,0:01:51.76,Cap,,0,0,300,,{\fscx92\fscy92\t(0,120,\fscx100\fscy100)}{\c&H4AB0E8&}like {\c&HE7F1F6&}you {\c&HE7F1F6&}might {\c&HE7F1F6&}be
+Dialogue: 0,0:01:51.76,0:01:51.97,Cap,,0,0,300,,{\c&HE7F1F6&}like {\c&H4AB0E8&}you {\c&HE7F1F6&}might {\c&HE7F1F6&}be
+Dialogue: 0,0:01:51.97,0:01:52.28,Cap,,0,0,300,,{\c&HE7F1F6&}like {\c&HE7F1F6&}you {\c&H4AB0E8&}might {\c&HE7F1F6&}be
+Dialogue: 0,0:01:52.28,0:01:52.39,Cap,,0,0,300,,{\c&HE7F1F6&}like {\c&HE7F1F6&}you {\c&HE7F1F6&}might {\c&H4AB0E8&}be
+Dialogue: 0,0:01:52.39,0:01:52.56,Cap,,0,0,300,,{\fscx92\fscy92\t(0,120,\fscx100\fscy100)}{\c&H4AB0E8&}a {\c&HE7F1F6&}government {\c&HE7F1F6&}experiment.
+Dialogue: 0,0:01:52.56,0:01:53.10,Cap,,0,0,300,,{\c&HE7F1F6&}a {\c&H4AB0E8&}government {\c&HE7F1F6&}experiment.
+Dialogue: 0,0:01:53.10,0:01:54.01,Cap,,0,0,300,,{\c&HE7F1F6&}a {\c&HE7F1F6&}government {\c&H4AB0E8&}experiment.
+Dialogue: 0,0:01:54.01,0:01:54.32,Cap,,0,0,300,,{\fscx92\fscy92\t(0,120,\fscx100\fscy100)}{\c&H4AB0E8&}Then {\c&HE7F1F6&}she {\c&HE7F1F6&}asks {\c&HE7F1F6&}the
+Dialogue: 0,0:01:54.32,0:01:54.53,Cap,,0,0,300,,{\c&HE7F1F6&}Then {\c&H4AB0E8&}she {\c&HE7F1F6&}asks {\c&HE7F1F6&}the
+Dialogue: 0,0:01:54.53,0:01:54.78,Cap,,0,0,300,,{\c&HE7F1F6&}Then {\c&HE7F1F6&}she {\c&H4AB0E8&}asks {\c&HE7F1F6&}the
+Dialogue: 0,0:01:54.78,0:01:54.95,Cap,,0,0,300,,{\c&HE7F1F6&}Then {\c&HE7F1F6&}she {\c&HE7F1F6&}asks {\c&H4AB0E8&}the
+Dialogue: 0,0:01:54.95,0:01:55.30,Cap,,0,0,96,,{\fscx92\fscy92\t(0,120,\fscx100\fscy100)}{\c&H4AB0E8&}class {\c&HE7F1F6&}what {\c&HE7F1F6&}they {\c&HE7F1F6&}want
+Dialogue: 0,0:01:55.30,0:01:55.56,Cap,,0,0,96,,{\c&HE7F1F6&}class {\c&H4AB0E8&}what {\c&HE7F1F6&}they {\c&HE7F1F6&}want
+Dialogue: 0,0:01:55.56,0:01:55.82,Cap,,0,0,96,,{\c&HE7F1F6&}class {\c&HE7F1F6&}what {\c&H4AB0E8&}they {\c&HE7F1F6&}want
+Dialogue: 0,0:01:55.82,0:01:56.02,Cap,,0,0,96,,{\c&HE7F1F6&}class {\c&HE7F1F6&}what {\c&HE7F1F6&}they {\c&H4AB0E8&}want
+Dialogue: 0,0:01:56.02,0:01:56.24,Cap,,0,0,96,,{\fscx92\fscy92\t(0,120,\fscx100\fscy100)}{\c&H4AB0E8&}to {\c&HE7F1F6&}be {\c&HE7F1F6&}when
+Dialogue: 0,0:01:56.24,0:01:56.40,Cap,,0,0,96,,{\c&HE7F1F6&}to {\c&H4AB0E8&}be {\c&HE7F1F6&}when
+Dialogue: 0,0:01:56.40,0:01:56.61,Cap,,0,0,96,,{\c&HE7F1F6&}to {\c&HE7F1F6&}be {\c&H4AB0E8&}when
+Dialogue: 0,0:01:56.61,0:01:57.26,Cap,,0,0,96,,{\fscx92\fscy92\t(0,120,\fscx100\fscy100)}{\c&H4AB0E8&}they {\c&HE7F1F6&}grow {\c&HE7F1F6&}up.
+Dialogue: 0,0:01:57.26,0:01:57.52,Cap,,0,0,96,,{\c&HE7F1F6&}they {\c&H4AB0E8&}grow {\c&HE7F1F6&}up.
+Dialogue: 0,0:01:57.52,0:01:57.63,Cap,,0,0,96,,{\c&HE7F1F6&}they {\c&HE7F1F6&}grow {\c&H4AB0E8&}up.
+Dialogue: 0,0:01:57.63,0:01:57.89,Cap,,0,0,96,,{\fscx92\fscy92\t(0,120,\fscx100\fscy100)}{\c&H4AB0E8&}And {\c&HE7F1F6&}without {\c&HE7F1F6&}thinking,
+Dialogue: 0,0:01:57.89,0:01:58.29,Cap,,0,0,96,,{\c&HE7F1F6&}And {\c&H4AB0E8&}without {\c&HE7F1F6&}thinking,
+Dialogue: 0,0:01:58.29,0:01:59.02,Cap,,0,0,96,,{\c&HE7F1F6&}And {\c&HE7F1F6&}without {\c&H4AB0E8&}thinking,
+Dialogue: 0,0:01:59.02,0:01:59.28,Cap,,0,0,96,,{\fscx92\fscy92\t(0,120,\fscx100\fscy100)}{\c&H4AB0E8&}you {\c&HE7F1F6&}say,
+Dialogue: 0,0:01:59.28,0:01:59.79,Cap,,0,0,96,,{\c&HE7F1F6&}you {\c&H4AB0E8&}say,
+Dialogue: 0,0:01:59.79,0:02:00.23,Cap,,0,0,96,,{\fscx92\fscy92\t(0,120,\fscx100\fscy100)}{\c&H4AB0E8&}"Honestly?
+Dialogue: 0,0:02:00.23,0:02:00.54,Cap,,0,0,96,,{\fscx92\fscy92\t(0,120,\fscx100\fscy100)}{\c&H4AB0E8&}Just {\c&HE7F1F6&}someone {\c&HE7F1F6&}who {\c&HE7F1F6&}doesn't
+Dialogue: 0,0:02:00.54,0:02:00.94,Cap,,0,0,96,,{\c&HE7F1F6&}Just {\c&H4AB0E8&}someone {\c&HE7F1F6&}who {\c&HE7F1F6&}doesn't
+Dialogue: 0,0:02:00.94,0:02:01.15,Cap,,0,0,96,,{\c&HE7F1F6&}Just {\c&HE7F1F6&}someone {\c&H4AB0E8&}who {\c&HE7F1F6&}doesn't
+Dialogue: 0,0:02:01.15,0:02:01.45,Cap,,0,0,96,,{\c&HE7F1F6&}Just {\c&HE7F1F6&}someone {\c&HE7F1F6&}who {\c&H4AB0E8&}doesn't
+Dialogue: 0,0:02:01.45,0:02:01.71,Cap,,0,0,96,,{\fscx92\fscy92\t(0,120,\fscx100\fscy100)}{\c&H4AB0E8&}get {\c&HE7F1F6&}eaten {\c&HE7F1F6&}by
+Dialogue: 0,0:02:01.71,0:02:02.02,Cap,,0,0,96,,{\c&HE7F1F6&}get {\c&H4AB0E8&}eaten {\c&HE7F1F6&}by
+Dialogue: 0,0:02:02.02,0:02:02.13,Cap,,0,0,96,,{\c&HE7F1F6&}get {\c&HE7F1F6&}eaten {\c&H4AB0E8&}by
+Dialogue: 0,0:02:02.13,0:02:02.30,Cap,,0,0,96,,{\fscx92\fscy92\t(0,120,\fscx100\fscy100)}{\c&H4AB0E8&}a {\c&HE7F1F6&}saber-toothed {\c&HE7F1F6&}cat."
+Dialogue: 0,0:02:02.30,0:02:03.47,Cap,,0,0,96,,{\c&HE7F1F6&}a {\c&H4AB0E8&}saber-toothed {\c&HE7F1F6&}cat."
+Dialogue: 0,0:02:03.47,0:02:04.04,Cap,,0,0,96,,{\c&HE7F1F6&}a {\c&HE7F1F6&}saber-toothed {\c&H4AB0E8&}cat."
+Dialogue: 0,0:02:04.04,0:02:04.44,Cap,,0,0,96,,{\fscx92\fscy92\t(0,120,\fscx100\fscy100)}{\c&H4AB0E8&}Silence.
+Dialogue: 0,0:02:04.44,0:02:04.75,Cap,,0,0,96,,{\fscx92\fscy92\t(0,120,\fscx100\fscy100)}{\c&H4AB0E8&}Then {\c&HE7F1F6&}the {\c&HE7F1F6&}whole {\c&HE7F1F6&}class
+Dialogue: 0,0:02:04.75,0:02:04.96,Cap,,0,0,96,,{\c&HE7F1F6&}Then {\c&H4AB0E8&}the {\c&HE7F1F6&}whole {\c&HE7F1F6&}class
+Dialogue: 0,0:02:04.96,0:02:05.27,Cap,,0,0,96,,{\c&HE7F1F6&}Then {\c&HE7F1F6&}the {\c&H4AB0E8&}whole {\c&HE7F1F6&}class
+Dialogue: 0,0:02:05.27,0:02:05.52,Cap,,0,0,96,,{\c&HE7F1F6&}Then {\c&HE7F1F6&}the {\c&HE7F1F6&}whole {\c&H4AB0E8&}class
+Dialogue: 0,0:02:05.52,0:02:05.92,Cap,,0,0,96,,{\fscx92\fscy92\t(0,120,\fscx100\fscy100)}{\c&H4AB0E8&}laughs {\c&HE7F1F6&}so {\c&HE7F1F6&}hard {\c&HE7F1F6&}that
+Dialogue: 0,0:02:05.92,0:02:06.09,Cap,,0,0,96,,{\c&HE7F1F6&}laughs {\c&H4AB0E8&}so {\c&HE7F1F6&}hard {\c&HE7F1F6&}that
+Dialogue: 0,0:02:06.09,0:02:06.34,Cap,,0,0,96,,{\c&HE7F1F6&}laughs {\c&HE7F1F6&}so {\c&H4AB0E8&}hard {\c&HE7F1F6&}that
+Dialogue: 0,0:02:06.34,0:02:06.55,Cap,,0,0,96,,{\c&HE7F1F6&}laughs {\c&HE7F1F6&}so {\c&HE7F1F6&}hard {\c&H4AB0E8&}that
+Dialogue: 0,0:02:06.55,0:02:06.95,Cap,,0,0,96,,{\fscx92\fscy92\t(0,120,\fscx100\fscy100)}{\c&H4AB0E8&}Jordan {\c&HE7F1F6&}falls {\c&HE7F1F6&}out
+Dialogue: 0,0:02:06.95,0:02:07.26,Cap,,0,0,96,,{\c&HE7F1F6&}Jordan {\c&H4AB0E8&}falls {\c&HE7F1F6&}out
+Dialogue: 0,0:02:07.26,0:02:07.42,Cap,,0,0,96,,{\c&HE7F1F6&}Jordan {\c&HE7F1F6&}falls {\c&H4AB0E8&}out
+Dialogue: 0,0:02:07.42,0:02:07.63,Cap,,0,0,96,,{\fscx92\fscy92\t(0,120,\fscx100\fscy100)}{\c&H4AB0E8&}of {\c&HE7F1F6&}his {\c&HE7F1F6&}chair.
+Dialogue: 0,0:02:07.63,0:02:07.84,Cap,,0,0,96,,{\c&HE7F1F6&}of {\c&H4AB0E8&}his {\c&HE7F1F6&}chair.
+Dialogue: 0,0:02:07.84,0:02:08.56,Cap,,0,0,96,,{\c&HE7F1F6&}of {\c&HE7F1F6&}his {\c&H4AB0E8&}chair.
+Dialogue: 0,0:02:08.56,0:02:08.96,Cap,,0,0,96,,{\fscx92\fscy92\t(0,120,\fscx100\fscy100)}{\c&H4AB0E8&}Lesson {\c&HE7F1F6&}learned:
+Dialogue: 0,0:02:08.96,0:02:09.54,Cap,,0,0,96,,{\c&HE7F1F6&}Lesson {\c&H4AB0E8&}learned:
+Dialogue: 0,0:02:09.54,0:02:09.94,Cap,,0,0,96,,{\fscx92\fscy92\t(0,120,\fscx100\fscy100)}{\c&H4AB0E8&}nobody {\c&HE7F1F6&}wants {\c&HE7F1F6&}to {\c&HE7F1F6&}hear
+Dialogue: 0,0:02:09.94,0:02:10.25,Cap,,0,0,96,,{\c&HE7F1F6&}nobody {\c&H4AB0E8&}wants {\c&HE7F1F6&}to {\c&HE7F1F6&}hear
+Dialogue: 0,0:02:10.25,0:02:10.41,Cap,,0,0,96,,{\c&HE7F1F6&}nobody {\c&HE7F1F6&}wants {\c&H4AB0E8&}to {\c&HE7F1F6&}hear
+Dialogue: 0,0:02:10.41,0:02:10.62,Cap,,0,0,96,,{\c&HE7F1F6&}nobody {\c&HE7F1F6&}wants {\c&HE7F1F6&}to {\c&H4AB0E8&}hear
+Dialogue: 0,0:02:10.62,0:02:10.97,Cap,,0,0,96,,{\fscx92\fscy92\t(0,120,\fscx100\fscy100)}{\c&H4AB0E8&}about {\c&HE7F1F6&}your {\c&HE7F1F6&}future.
+Dialogue: 0,0:02:10.97,0:02:11.23,Cap,,0,0,96,,{\c&HE7F1F6&}about {\c&H4AB0E8&}your {\c&HE7F1F6&}future.
+Dialogue: 0,0:02:11.23,0:02:11.86,Cap,,0,0,96,,{\c&HE7F1F6&}about {\c&HE7F1F6&}your {\c&H4AB0E8&}future.
+Dialogue: 0,0:02:11.86,0:02:12.45,Cap,,0,0,96,,{\fscx92\fscy92\t(0,120,\fscx100\fscy100)}{\c&H4AB0E8&}Especially {\c&HE7F1F6&}not {\c&HE7F1F6&}in
+Dialogue: 0,0:02:12.45,0:02:12.66,Cap,,0,0,96,,{\c&HE7F1F6&}Especially {\c&H4AB0E8&}not {\c&HE7F1F6&}in
+Dialogue: 0,0:02:12.66,0:02:12.77,Cap,,0,0,96,,{\c&HE7F1F6&}Especially {\c&HE7F1F6&}not {\c&H4AB0E8&}in
+Dialogue: 0,0:02:12.77,0:02:13.17,Cap,,0,0,96,,{\fscx92\fscy92\t(0,120,\fscx100\fscy100)}{\c&H4AB0E8&}fourth {\c&HE7F1F6&}grade.
+Dialogue: 0,0:02:13.17,0:02:13.73,Cap,,0,0,96,,{\c&HE7F1F6&}fourth {\c&H4AB0E8&}grade.
+Dialogue: 0,0:02:14.17,0:02:14.53,Cap,,0,0,96,,{\fscx92\fscy92\t(0,120,\fscx100\fscy100)}{\c&H4AB0E8&}After {\c&HE7F1F6&}school,
+Dialogue: 0,0:02:14.53,0:02:14.82,Cap,,0,0,96,,{\c&HE7F1F6&}After {\c&H4AB0E8&}school,
+Dialogue: 0,0:02:14.82,0:02:15.30,Cap,,0,0,96,,{\fscx92\fscy92\t(0,120,\fscx100\fscy100)}{\c&H4AB0E8&}your {\c&HE7F1F6&}dad {\c&HE7F1F6&}is
+Dialogue: 0,0:02:15.30,0:02:15.51,Cap,,0,0,96,,{\c&HE7F1F6&}your {\c&H4AB0E8&}dad {\c&HE7F1F6&}is
+Dialogue: 0,0:02:15.51,0:02:15.62,Cap,,0,0,96,,{\c&HE7F1F6&}your {\c&HE7F1F6&}dad {\c&H4AB0E8&}is
+Dialogue: 0,0:02:15.62,0:02:15.93,Cap,,0,0,96,,{\fscx92\fscy92\t(0,120,\fscx100\fscy100)}{\c&H4AB0E8&}back {\c&HE7F1F6&}early,
+Dialogue: 0,0:02:15.93,0:02:16.18,Cap,,0,0,96,,{\c&HE7F1F6&}back {\c&H4AB0E8&}early,
+Dialogue: 0,0:02:16.18,0:02:16.76,Cap,,0,0,96,,{\fscx92\fscy92\t(0,120,\fscx100\fscy100)}{\c&H4AB0E8&}fixing {\c&HE7F1F6&}the {\c&HE7F1F6&}fence.
+Dialogue: 0,0:02:16.76,0:02:16.97,Cap,,0,0,96,,{\c&HE7F1F6&}fixing {\c&H4AB0E8&}the {\c&HE7F1F6&}fence.
+Dialogue: 0,0:02:16.97,0:02:17.66,Cap,,0,0,96,,{\c&HE7F1F6&}fixing {\c&HE7F1F6&}the {\c&H4AB0E8&}fence.
+Dialogue: 0,0:02:17.66,0:02:17.91,Cap,,0,0,96,,{\fscx92\fscy92\t(0,120,\fscx100\fscy100)}{\c&H4AB0E8&}You {\c&HE7F1F6&}walk {\c&HE7F1F6&}right {\c&HE7F1F6&}up
+Dialogue: 0,0:02:17.91,0:02:18.17,Cap,,0,0,96,,{\c&HE7F1F6&}You {\c&H4AB0E8&}walk {\c&HE7F1F6&}right {\c&HE7F1F6&}up
+Dialogue: 0,0:02:18.17,0:02:18.47,Cap,,0,0,96,,{\c&HE7F1F6&}You {\c&HE7F1F6&}walk {\c&H4AB0E8&}right {\c&HE7F1F6&}up
+Dialogue: 0,0:02:18.47,0:02:18.58,Cap,,0,0,96,,{\c&HE7F1F6&}You {\c&HE7F1F6&}walk {\c&HE7F1F6&}right {\c&H4AB0E8&}up
+Dialogue: 0,0:02:18.58,0:02:18.80,Cap,,0,0,96,,{\fscx92\fscy92\t(0,120,\fscx100\fscy100)}{\c&H4AB0E8&}to {\c&HE7F1F6&}him {\c&HE7F1F6&}with {\c&HE7F1F6&}the
+Dialogue: 0,0:02:18.80,0:02:19.00,Cap,,0,0,96,,{\c&HE7F1F6&}to {\c&H4AB0E8&}him {\c&HE7F1F6&}with {\c&HE7F1F6&}the
+Dialogue: 0,0:02:19.00,0:02:19.26,Cap,,0,0,96,,{\c&HE7F1F6&}to {\c&HE7F1F6&}him {\c&H4AB0E8&}with {\c&HE7F1F6&}the
+Dialogue: 0,0:02:19.26,0:02:19.42,Cap,,0,0,96,,{\c&HE7F1F6&}to {\c&HE7F1F6&}him {\c&HE7F1F6&}with {\c&H4AB0E8&}the
+Dialogue: 0,0:02:19.42,0:02:19.72,Cap,,0,0,96,,{\fscx92\fscy92\t(0,120,\fscx100\fscy100)}{\c&H4AB0E8&}most {\c&HE7F1F6&}important {\c&HE7F1F6&}financial {\c&HE7F1F6&}advice
+Dialogue: 0,0:02:19.72,0:02:20.21,Cap,,0,0,96,,{\c&HE7F1F6&}most {\c&H4AB0E8&}important {\c&HE7F1F6&}financial {\c&HE7F1F6&}advice
+Dialogue: 0,0:02:20.21,0:02:20.70,Cap,,0,0,96,,{\c&HE7F1F6&}most {\c&HE7F1F6&}important {\c&H4AB0E8&}financial {\c&HE7F1F6&}advice
+Dialogue: 0,0:02:20.70,0:02:21.00,Cap,,0,0,96,,{\c&HE7F1F6&}most {\c&HE7F1F6&}important {\c&HE7F1F6&}financial {\c&H4AB0E8&}advice
+Dialogue: 0,0:02:21.00,0:02:21.21,Cap,,0,0,96,,{\fscx92\fscy92\t(0,120,\fscx100\fscy100)}{\c&H4AB0E8&}in {\c&HE7F1F6&}human {\c&HE7F1F6&}history.
+Dialogue: 0,0:02:21.21,0:02:21.51,Cap,,0,0,96,,{\c&HE7F1F6&}in {\c&H4AB0E8&}human {\c&HE7F1F6&}history.
+Dialogue: 0,0:02:21.51,0:02:21.86,Cap,,0,0,96,,{\c&HE7F1F6&}in {\c&HE7F1F6&}human {\c&H4AB0E8&}history.
+Dialogue: 0,0:02:21.86,0:02:22.70,Cap,,0,0,96,,{\fscx92\fscy92\t(0,120,\fscx100\fscy100)}{\c&H4AB0E8&}"Dad.
+Dialogue: 0,0:02:22.70,0:02:23.37,Cap,,0,0,96,,{\fscx92\fscy92\t(0,120,\fscx100\fscy100)}{\c&H4AB0E8&}Buy {\c&HE7F1F6&}Bitcoin.
+Dialogue: 0,0:02:23.37,0:02:23.71,Cap,,0,0,96,,{\c&HE7F1F6&}Buy {\c&H4AB0E8&}Bitcoin.
+Dialogue: 0,0:02:23.71,0:02:24.06,Cap,,0,0,96,,{\fscx92\fscy92\t(0,120,\fscx100\fscy100)}{\c&H4AB0E8&}Right {\c&HE7F1F6&}now.
+Dialogue: 0,0:02:24.06,0:02:24.46,Cap,,0,0,96,,{\c&HE7F1F6&}Right {\c&H4AB0E8&}now.
+Dialogue: 0,0:02:24.46,0:02:24.72,Cap,,0,0,96,,{\fscx92\fscy92\t(0,120,\fscx100\fscy100)}{\c&H4AB0E8&}All {\c&HE7F1F6&}of {\c&HE7F1F6&}it."
+Dialogue: 0,0:02:24.72,0:02:24.88,Cap,,0,0,96,,{\c&HE7F1F6&}All {\c&H4AB0E8&}of {\c&HE7F1F6&}it."
+Dialogue: 0,0:02:24.88,0:02:25.38,Cap,,0,0,96,,{\c&HE7F1F6&}All {\c&HE7F1F6&}of {\c&H4AB0E8&}it."
+Dialogue: 0,0:02:25.38,0:02:25.59,Cap,,0,0,96,,{\fscx92\fscy92\t(0,120,\fscx100\fscy100)}{\c&H4AB0E8&}He {\c&HE7F1F6&}laughs.
+Dialogue: 0,0:02:25.59,0:02:26.19,Cap,,0,0,96,,{\c&HE7F1F6&}He {\c&H4AB0E8&}laughs.
+Dialogue: 0,0:02:26.45,0:02:26.87,Cap,,0,0,96,,{\fscx92\fscy92\t(0,120,\fscx100\fscy100)}{\c&HC8D6A9&}Bitcoin?
+Dialogue: 0,0:02:26.87,0:02:27.60,Cap,,0,0,96,,{\fscx92\fscy92\t(0,120,\fscx100\fscy100)}{\c&HC8D6A9&}It's {\c&HE7F1F6&}like {\c&HE7F1F6&}seven
+Dialogue: 0,0:02:27.60,0:02:27.87,Cap,,0,0,96,,{\c&HE7F1F6&}It's {\c&HC8D6A9&}like {\c&HE7F1F6&}seven
+Dialogue: 0,0:02:27.87,0:02:28.14,Cap,,0,0,96,,{\c&HE7F1F6&}It's {\c&HE7F1F6&}like {\c&HC8D6A9&}seven
+Dialogue: 0,0:02:28.14,0:02:28.62,Cap,,0,0,96,,{\fscx92\fscy92\t(0,120,\fscx100\fscy100)}{\c&HC8D6A9&}hundred {\c&HE7F1F6&}dollars,
+Dialogue: 0,0:02:28.62,0:02:28.99,Cap,,0,0,96,,{\c&HE7F1F6&}hundred {\c&HC8D6A9&}dollars,
+Dialogue: 0,0:02:28.99,0:02:29.39,Cap,,0,0,96,,{\fscx92\fscy92\t(0,120,\fscx100\fscy100)}{\c&HC8D6A9&}buddy.
+Dialogue: 0,0:02:29.31,0:02:30.13,Cap,,0,0,96,,{\fscx92\fscy92\t(0,120,\fscx100\fscy100)}{\c&HC8D6A9&}That's {\c&HE7F1F6&}a {\c&HE7F1F6&}lot {\c&HE7F1F6&}of
+Dialogue: 0,0:02:30.13,0:02:30.26,Cap,,0,0,96,,{\c&HE7F1F6&}That's {\c&HC8D6A9&}a {\c&HE7F1F6&}lot {\c&HE7F1F6&}of
+Dialogue: 0,0:02:30.26,0:02:30.48,Cap,,0,0,96,,{\c&HE7F1F6&}That's {\c&HE7F1F6&}a {\c&HC8D6A9&}lot {\c&HE7F1F6&}of
+Dialogue: 0,0:02:30.48,0:02:30.60,Cap,,0,0,96,,{\c&HE7F1F6&}That's {\c&HE7F1F6&}a {\c&HE7F1F6&}lot {\c&HC8D6A9&}of
+Dialogue: 0,0:02:30.60,0:02:30.97,Cap,,0,0,96,,{\fscx92\fscy92\t(0,120,\fscx100\fscy100)}{\c&HC8D6A9&}money {\c&HE7F1F6&}for {\c&HE7F1F6&}internet {\c&HE7F1F6&}coins.
+Dialogue: 0,0:02:30.97,0:02:31.20,Cap,,0,0,96,,{\c&HE7F1F6&}money {\c&HC8D6A9&}for {\c&HE7F1F6&}internet {\c&HE7F1F6&}coins.
+Dialogue: 0,0:02:31.20,0:02:31.67,Cap,,0,0,96,,{\c&HE7F1F6&}money {\c&HE7F1F6&}for {\c&HC8D6A9&}internet {\c&HE7F1F6&}coins.
+Dialogue: 0,0:02:31.67,0:02:32.24,Cap,,0,0,96,,{\c&HE7F1F6&}money {\c&HE7F1F6&}for {\c&HE7F1F6&}internet {\c&HC8D6A9&}coins.
+Dialogue: 0,0:02:32.61,0:02:32.84,Cap,,0,0,96,,{\fscx92\fscy92\t(0,120,\fscx100\fscy100)}{\c&H4AB0E8&}You {\c&HE7F1F6&}know {\c&HE7F1F6&}exactly {\c&HE7F1F6&}what
+Dialogue: 0,0:02:32.84,0:02:33.07,Cap,,0,0,96,,{\c&HE7F1F6&}You {\c&H4AB0E8&}know {\c&HE7F1F6&}exactly {\c&HE7F1F6&}what
+Dialogue: 0,0:02:33.07,0:02:33.90,Cap,,0,0,96,,{\c&HE7F1F6&}You {\c&HE7F1F6&}know {\c&H4AB0E8&}exactly {\c&HE7F1F6&}what
+Dialogue: 0,0:02:33.90,0:02:34.07,Cap,,0,0,96,,{\c&HE7F1F6&}You {\c&HE7F1F6&}know {\c&HE7F1F6&}exactly {\c&H4AB0E8&}what
+Dialogue: 0,0:02:34.07,0:02:34.35,Cap,,0,0,96,,{\fscx92\fscy92\t(0,120,\fscx100\fscy100)}{\c&H4AB0E8&}that {\c&HE7F1F6&}money {\c&HE7F1F6&}will {\c&HE7F1F6&}be
+Dialogue: 0,0:02:34.35,0:02:34.62,Cap,,0,0,96,,{\c&HE7F1F6&}that {\c&H4AB0E8&}money {\c&HE7F1F6&}will {\c&HE7F1F6&}be
+Dialogue: 0,0:02:34.62,0:02:34.85,Cap,,0,0,96,,{\c&HE7F1F6&}that {\c&HE7F1F6&}money {\c&H4AB0E8&}will {\c&HE7F1F6&}be
+Dialogue: 0,0:02:34.85,0:02:34.94,Cap,,0,0,96,,{\c&HE7F1F6&}that {\c&HE7F1F6&}money {\c&HE7F1F6&}will {\c&H4AB0E8&}be
+Dialogue: 0,0:02:34.94,0:02:35.26,Cap,,0,0,96,,{\fscx92\fscy92\t(0,120,\fscx100\fscy100)}{\c&H4AB0E8&}worth {\c&HE7F1F6&}one {\c&HE7F1F6&}day.
+Dialogue: 0,0:02:35.26,0:02:35.45,Cap,,0,0,96,,{\c&HE7F1F6&}worth {\c&H4AB0E8&}one {\c&HE7F1F6&}day.
+Dialogue: 0,0:02:35.45,0:02:35.59,Cap,,0,0,96,,{\c&HE7F1F6&}worth {\c&HE7F1F6&}one {\c&H4AB0E8&}day.
+Dialogue: 0,0:02:35.59,0:02:35.82,Cap,,0,0,96,,{\fscx92\fscy92\t(0,120,\fscx100\fscy100)}{\c&H4AB0E8&}But {\c&HE7F1F6&}you're {\c&HE7F1F6&}nine.
+Dialogue: 0,0:02:35.82,0:02:36.09,Cap,,0,0,96,,{\c&HE7F1F6&}But {\c&H4AB0E8&}you're {\c&HE7F1F6&}nine.
+Dialogue: 0,0:02:36.09,0:02:36.27,Cap,,0,0,96,,{\c&HE7F1F6&}But {\c&HE7F1F6&}you're {\c&H4AB0E8&}nine.
+Dialogue: 0,0:02:36.27,0:02:36.98,Cap,,0,0,96,,{\fscx92\fscy92\t(0,120,\fscx100\fscy100)}{\c&H4AB0E8&}And {\c&HE7F1F6&}no {\c&HE7F1F6&}adult {\c&HE7F1F6&}on
+Dialogue: 0,0:02:36.98,0:02:37.29,Cap,,0,0,96,,{\c&HE7F1F6&}And {\c&H4AB0E8&}no {\c&HE7F1F6&}adult {\c&HE7F1F6&}on
+Dialogue: 0,0:02:37.29,0:02:37.56,Cap,,0,0,96,,{\c&HE7F1F6&}And {\c&HE7F1F6&}no {\c&H4AB0E8&}adult {\c&HE7F1F6&}on
+Dialogue: 0,0:02:37.56,0:02:37.66,Cap,,0,0,96,,{\c&HE7F1F6&}And {\c&HE7F1F6&}no {\c&HE7F1F6&}adult {\c&H4AB0E8&}on
+Dialogue: 0,0:02:37.66,0:02:38.29,Cap,,0,0,96,,{\fscx92\fscy92\t(0,120,\fscx100\fscy100)}{\c&H4AB0E8&}Earth {\c&HE7F1F6&}takes {\c&HE7F1F6&}stock {\c&HE7F1F6&}tips
+Dialogue: 0,0:02:38.29,0:02:38.56,Cap,,0,0,96,,{\c&HE7F1F6&}Earth {\c&H4AB0E8&}takes {\c&HE7F1F6&}stock {\c&HE7F1F6&}tips
+Dialogue: 0,0:02:38.56,0:02:38.83,Cap,,0,0,96,,{\c&HE7F1F6&}Earth {\c&HE7F1F6&}takes {\c&H4AB0E8&}stock {\c&HE7F1F6&}tips
+Dialogue: 0,0:02:38.83,0:02:39.01,Cap,,0,0,96,,{\c&HE7F1F6&}Earth {\c&HE7F1F6&}takes {\c&HE7F1F6&}stock {\c&H4AB0E8&}tips
+Dialogue: 0,0:02:39.01,0:02:39.29,Cap,,0,0,96,,{\fscx92\fscy92\t(0,120,\fscx100\fscy100)}{\c&H4AB0E8&}from {\c&HE7F1F6&}a {\c&HE7F1F6&}kid {\c&HE7F1F6&}with
+Dialogue: 0,0:02:39.29,0:02:39.39,Cap,,0,0,96,,{\c&HE7F1F6&}from {\c&H4AB0E8&}a {\c&HE7F1F6&}kid {\c&HE7F1F6&}with
+Dialogue: 0,0:02:39.39,0:02:39.58,Cap,,0,0,96,,{\c&HE7F1F6&}from {\c&HE7F1F6&}a {\c&H4AB0E8&}kid {\c&HE7F1F6&}with
+Dialogue: 0,0:02:39.58,0:02:39.76,Cap,,0,0,96,,{\c&HE7F1F6&}from {\c&HE7F1F6&}a {\c&HE7F1F6&}kid {\c&H4AB0E8&}with
+Dialogue: 0,0:02:39.76,0:02:39.91,Cap,,0,0,96,,{\fscx92\fscy92\t(0,120,\fscx100\fscy100)}{\c&H4AB0E8&}a {\c&HE7F1F6&}cartoon {\c&HE7F1F6&}band-aid.
+Dialogue: 0,0:02:39.91,0:02:40.26,Cap,,0,0,96,,{\c&HE7F1F6&}a {\c&H4AB0E8&}cartoon {\c&HE7F1F6&}band-aid.
+Dialogue: 0,0:02:40.26,0:02:40.57,Cap,,0,0,96,,{\c&HE7F1F6&}a {\c&HE7F1F6&}cartoon {\c&H4AB0E8&}band-aid.
+Dialogue: 0,0:02:40.57,0:02:40.76,Cap,,0,0,96,,{\fscx92\fscy92\t(0,120,\fscx100\fscy100)}{\c&H4AB0E8&}He {\c&HE7F1F6&}hands {\c&HE7F1F6&}you
+Dialogue: 0,0:02:40.76,0:02:41.03,Cap,,0,0,96,,{\c&HE7F1F6&}He {\c&H4AB0E8&}hands {\c&HE7F1F6&}you
+Dialogue: 0,0:02:41.03,0:02:41.17,Cap,,0,0,96,,{\c&HE7F1F6&}He {\c&HE7F1F6&}hands {\c&H4AB0E8&}you
+Dialogue: 0,0:02:41.17,0:02:41.32,Cap,,0,0,96,,{\fscx92\fscy92\t(0,120,\fscx100\fscy100)}{\c&H4AB0E8&}a {\c&HE7F1F6&}hammer {\c&HE7F1F6&}instead.
+Dialogue: 0,0:02:41.32,0:02:41.63,Cap,,0,0,96,,{\c&HE7F1F6&}a {\c&H4AB0E8&}hammer {\c&HE7F1F6&}instead.
+Dialogue: 0,0:02:41.63,0:02:42.24,Cap,,0,0,96,,{\c&HE7F1F6&}a {\c&HE7F1F6&}hammer {\c&H4AB0E8&}instead.
+Dialogue: 0,0:02:42.47,0:02:42.80,Cap,,0,0,96,,{\fscx92\fscy92\t(0,120,\fscx100\fscy100)}{\c&HC8D6A9&}Hold {\c&HE7F1F6&}this.
+Dialogue: 0,0:02:42.80,0:02:43.32,Cap,,0,0,96,,{\c&HE7F1F6&}Hold {\c&HC8D6A9&}this.
+Dialogue: 0,0:02:43.66,0:02:43.87,Cap,,0,0,96,,{\fscx92\fscy92\t(0,120,\fscx100\fscy100)}{\c&H4AB0E8&}So {\c&HE7F1F6&}you {\c&HE7F1F6&}hold {\c&HE7F1F6&}it.
+Dialogue: 0,0:02:43.87,0:02:44.08,Cap,,0,0,96,,{\c&HE7F1F6&}So {\c&H4AB0E8&}you {\c&HE7F1F6&}hold {\c&HE7F1F6&}it.
+Dialogue: 0,0:02:44.08,0:02:44.34,Cap,,0,0,96,,{\c&HE7F1F6&}So {\c&HE7F1F6&}you {\c&H4AB0E8&}hold {\c&HE7F1F6&}it.
+Dialogue: 0,0:02:44.34,0:02:44.45,Cap,,0,0,96,,{\c&HE7F1F6&}So {\c&HE7F1F6&}you {\c&HE7F1F6&}hold {\c&H4AB0E8&}it.
+Dialogue: 0,0:02:44.45,0:02:44.71,Cap,,0,0,96,,{\fscx92\fscy92\t(0,120,\fscx100\fscy100)}{\c&H4AB0E8&}And {\c&HE7F1F6&}you {\c&HE7F1F6&}notice {\c&HE7F1F6&}something.
+Dialogue: 0,0:02:44.71,0:02:44.93,Cap,,0,0,96,,{\c&HE7F1F6&}And {\c&H4AB0E8&}you {\c&HE7F1F6&}notice {\c&HE7F1F6&}something.
+Dialogue: 0,0:02:44.93,0:02:45.77,Cap,,0,0,96,,{\c&HE7F1F6&}And {\c&HE7F1F6&}you {\c&H4AB0E8&}notice {\c&HE7F1F6&}something.
+Dialogue: 0,0:02:45.77,0:02:46.65,Cap,,0,0,96,,{\c&HE7F1F6&}And {\c&HE7F1F6&}you {\c&HE7F1F6&}notice {\c&H4AB0E8&}something.
+Dialogue: 0,0:02:46.65,0:02:47.00,Cap,,0,0,96,,{\fscx92\fscy92\t(0,120,\fscx100\fscy100)}{\c&H4AB0E8&}Every {\c&HE7F1F6&}few {\c&HE7F1F6&}minutes,
+Dialogue: 0,0:02:47.00,0:02:47.22,Cap,,0,0,96,,{\c&HE7F1F6&}Every {\c&H4AB0E8&}few {\c&HE7F1F6&}minutes,
+Dialogue: 0,0:02:47.22,0:02:47.56,Cap,,0,0,96,,{\c&HE7F1F6&}Every {\c&HE7F1F6&}few {\c&H4AB0E8&}minutes,
+Dialogue: 0,0:02:47.56,0:02:48.35,Cap,,0,0,96,,{\fscx92\fscy92\t(0,120,\fscx100\fscy100)}{\c&H4AB0E8&}he {\c&HE7F1F6&}looks {\c&HE7F1F6&}at
+Dialogue: 0,0:02:48.35,0:02:48.65,Cap,,0,0,96,,{\c&HE7F1F6&}he {\c&H4AB0E8&}looks {\c&HE7F1F6&}at
+Dialogue: 0,0:02:48.65,0:02:48.76,Cap,,0,0,96,,{\c&HE7F1F6&}he {\c&HE7F1F6&}looks {\c&H4AB0E8&}at
+Dialogue: 0,0:02:48.76,0:02:49.03,Cap,,0,0,96,,{\fscx92\fscy92\t(0,120,\fscx100\fscy100)}{\c&H4AB0E8&}the {\c&HE7F1F6&}garage.
+Dialogue: 0,0:02:49.03,0:02:49.47,Cap,,0,0,96,,{\c&HE7F1F6&}the {\c&H4AB0E8&}garage.
+Dialogue: 0,0:02:49.47,0:02:49.88,Cap,,0,0,96,,{\fscx92\fscy92\t(0,120,\fscx100\fscy100)}{\c&H4AB0E8&}Jordan {\c&HE7F1F6&}rides {\c&HE7F1F6&}by
+Dialogue: 0,0:02:49.88,0:02:50.18,Cap,,0,0,96,,{\c&HE7F1F6&}Jordan {\c&H4AB0E8&}rides {\c&HE7F1F6&}by
+Dialogue: 0,0:02:50.18,0:02:50.29,Cap,,0,0,96,,{\c&HE7F1F6&}Jordan {\c&HE7F1F6&}rides {\c&H4AB0E8&}by
+Dialogue: 0,0:02:50.29,0:02:51.11,Cap,,0,0,96,,{\fscx92\fscy92\t(0,120,\fscx100\fscy100)}{\c&H4AB0E8&}on {\c&HE7F1F6&}his {\c&HE7F1F6&}bike,
+Dialogue: 0,0:02:51.11,0:02:51.32,Cap,,0,0,96,,{\c&HE7F1F6&}on {\c&H4AB0E8&}his {\c&HE7F1F6&}bike,
+Dialogue: 0,0:02:51.32,0:02:51.53,Cap,,0,0,96,,{\c&HE7F1F6&}on {\c&HE7F1F6&}his {\c&H4AB0E8&}bike,
+Dialogue: 0,0:02:51.53,0:02:51.98,Cap,,0,0,96,,{\fscx92\fscy92\t(0,120,\fscx100\fscy100)}{\c&H4AB0E8&}missing {\c&HE7F1F6&}a {\c&HE7F1F6&}front {\c&HE7F1F6&}tooth,
+Dialogue: 0,0:02:51.98,0:02:52.09,Cap,,0,0,96,,{\c&HE7F1F6&}missing {\c&H4AB0E8&}a {\c&HE7F1F6&}front {\c&HE7F1F6&}tooth,
+Dialogue: 0,0:02:52.09,0:02:52.40,Cap,,0,0,96,,{\c&HE7F1F6&}missing {\c&HE7F1F6&}a {\c&H4AB0E8&}front {\c&HE7F1F6&}tooth,
+Dialogue: 0,0:02:52.40,0:02:52.79,Cap,,0,0,96,,{\c&HE7F1F6&}missing {\c&HE7F1F6&}a {\c&HE7F1F6&}front {\c&H4AB0E8&}tooth,
+Dialogue: 0,0:02:52.79,0:02:53.23,Cap,,0,0,96,,{\fscx92\fscy92\t(0,120,\fscx100\fscy100)}{\c&H4AB0E8&}talking {\c&HE7F1F6&}about {\c&HE7F1F6&}a {\c&HE7F1F6&}video
+Dialogue: 0,0:02:53.23,0:02:53.82,Cap,,0,0,96,,{\c&HE7F1F6&}talking {\c&H4AB0E8&}about {\c&HE7F1F6&}a {\c&HE7F1F6&}video
+Dialogue: 0,0:02:53.82,0:02:53.94,Cap,,0,0,96,,{\c&HE7F1F6&}talking {\c&HE7F1F6&}about {\c&H4AB0E8&}a {\c&HE7F1F6&}video
+Dialogue: 0,0:02:53.94,0:02:54.20,Cap,,0,0,96,,{\c&HE7F1F6&}talking {\c&HE7F1F6&}about {\c&HE7F1F6&}a {\c&H4AB0E8&}video
+Dialogue: 0,0:02:54.20,0:02:54.50,Cap,,0,0,96,,{\fscx92\fscy92\t(0,120,\fscx100\fscy100)}{\c&H4AB0E8&}game {\c&HE7F1F6&}at {\c&HE7F1F6&}full {\c&HE7F1F6&}speed.
+Dialogue: 0,0:02:54.50,0:02:54.67,Cap,,0,0,96,,{\c&HE7F1F6&}game {\c&H4AB0E8&}at {\c&HE7F1F6&}full {\c&HE7F1F6&}speed.
+Dialogue: 0,0:02:54.67,0:02:54.93,Cap,,0,0,96,,{\c&HE7F1F6&}game {\c&HE7F1F6&}at {\c&H4AB0E8&}full {\c&HE7F1F6&}speed.
+Dialogue: 0,0:02:54.93,0:02:55.18,Cap,,0,0,96,,{\c&HE7F1F6&}game {\c&HE7F1F6&}at {\c&HE7F1F6&}full {\c&H4AB0E8&}speed.
+Dialogue: 0,0:02:55.18,0:02:55.44,Cap,,0,0,300,,{\fscx92\fscy92\t(0,120,\fscx100\fscy100)}{\c&H4AB0E8&}Ten {\c&HE7F1F6&}years {\c&HE7F1F6&}from {\c&HE7F1F6&}now,
+Dialogue: 0,0:02:55.44,0:02:55.74,Cap,,0,0,300,,{\c&HE7F1F6&}Ten {\c&H4AB0E8&}years {\c&HE7F1F6&}from {\c&HE7F1F6&}now,
+Dialogue: 0,0:02:55.74,0:02:56.56,Cap,,0,0,300,,{\c&HE7F1F6&}Ten {\c&HE7F1F6&}years {\c&H4AB0E8&}from {\c&HE7F1F6&}now,
+Dialogue: 0,0:02:56.56,0:02:56.72,Cap,,0,0,300,,{\c&HE7F1F6&}Ten {\c&HE7F1F6&}years {\c&HE7F1F6&}from {\c&H4AB0E8&}now,
+Dialogue: 0,0:02:56.72,0:02:57.03,Cap,,0,0,300,,{\fscx92\fscy92\t(0,120,\fscx100\fscy100)}{\c&H4AB0E8&}he'll {\c&HE7F1F6&}move {\c&HE7F1F6&}to {\c&HE7F1F6&}Seattle,
+Dialogue: 0,0:02:57.03,0:02:57.49,Cap,,0,0,300,,{\c&HE7F1F6&}he'll {\c&H4AB0E8&}move {\c&HE7F1F6&}to {\c&HE7F1F6&}Seattle,
+Dialogue: 0,0:02:57.49,0:02:57.65,Cap,,0,0,300,,{\c&HE7F1F6&}he'll {\c&HE7F1F6&}move {\c&H4AB0E8&}to {\c&HE7F1F6&}Seattle,
+Dialogue: 0,0:02:57.65,0:02:58.00,Cap,,0,0,300,,{\c&HE7F1F6&}he'll {\c&HE7F1F6&}move {\c&HE7F1F6&}to {\c&H4AB0E8&}Seattle,
+Dialogue: 0,0:02:58.00,0:02:58.26,Cap,,0,0,300,,{\fscx92\fscy92\t(0,120,\fscx100\fscy100)}{\c&H4AB0E8&}and {\c&HE7F1F6&}you'll {\c&HE7F1F6&}text {\c&HE7F1F6&}him
+Dialogue: 0,0:02:58.26,0:02:58.84,Cap,,0,0,300,,{\c&HE7F1F6&}and {\c&H4AB0E8&}you'll {\c&HE7F1F6&}text {\c&HE7F1F6&}him
+Dialogue: 0,0:02:58.84,0:02:59.10,Cap,,0,0,300,,{\c&HE7F1F6&}and {\c&HE7F1F6&}you'll {\c&H4AB0E8&}text {\c&HE7F1F6&}him
+Dialogue: 0,0:02:59.10,0:02:59.26,Cap,,0,0,300,,{\c&HE7F1F6&}and {\c&HE7F1F6&}you'll {\c&HE7F1F6&}text {\c&H4AB0E8&}him
+Dialogue: 0,0:02:59.26,0:02:59.56,Cap,,0,0,300,,{\fscx92\fscy92\t(0,120,\fscx100\fscy100)}{\c&H4AB0E8&}less {\c&HE7F1F6&}every {\c&HE7F1F6&}month
+Dialogue: 0,0:02:59.56,0:02:59.87,Cap,,0,0,300,,{\c&HE7F1F6&}less {\c&H4AB0E8&}every {\c&HE7F1F6&}month
+Dialogue: 0,0:02:59.87,0:03:00.12,Cap,,0,0,300,,{\c&HE7F1F6&}less {\c&HE7F1F6&}every {\c&H4AB0E8&}month
+Dialogue: 0,0:03:00.12,0:03:00.60,Cap,,0,0,300,,{\fscx92\fscy92\t(0,120,\fscx100\fscy100)}{\c&H4AB0E8&}until {\c&HE7F1F6&}you {\c&HE7F1F6&}barely
+Dialogue: 0,0:03:00.60,0:03:00.81,Cap,,0,0,300,,{\c&HE7F1F6&}until {\c&H4AB0E8&}you {\c&HE7F1F6&}barely
+Dialogue: 0,0:03:00.81,0:03:01.11,Cap,,0,0,300,,{\c&HE7F1F6&}until {\c&HE7F1F6&}you {\c&H4AB0E8&}barely
+Dialogue: 0,0:03:01.11,0:03:01.42,Cap,,0,0,300,,{\fscx92\fscy92\t(0,120,\fscx100\fscy100)}{\c&H4AB0E8&}talk {\c&HE7F1F6&}at {\c&HE7F1F6&}all.
+Dialogue: 0,0:03:01.42,0:03:01.59,Cap,,0,0,300,,{\c&HE7F1F6&}talk {\c&H4AB0E8&}at {\c&HE7F1F6&}all.
+Dialogue: 0,0:03:01.59,0:03:02.29,Cap,,0,0,300,,{\c&HE7F1F6&}talk {\c&HE7F1F6&}at {\c&H4AB0E8&}all.
+Dialogue: 0,0:03:02.29,0:03:02.56,Cap,,0,0,300,,{\fscx92\fscy92\t(0,120,\fscx100\fscy100)}{\c&H4AB0E8&}You {\c&HE7F1F6&}know {\c&HE7F1F6&}that.
+Dialogue: 0,0:03:02.56,0:03:02.81,Cap,,0,0,300,,{\c&HE7F1F6&}You {\c&H4AB0E8&}know {\c&HE7F1F6&}that.
+Dialogue: 0,0:03:02.81,0:03:03.54,Cap,,0,0,300,,{\c&HE7F1F6&}You {\c&HE7F1F6&}know {\c&H4AB0E8&}that.
+Dialogue: 0,0:03:03.54,0:03:03.75,Cap,,0,0,96,,{\fscx92\fscy92\t(0,120,\fscx100\fscy100)}{\c&H4AB0E8&}He {\c&HE7F1F6&}doesn't.
+Dialogue: 0,0:03:03.75,0:03:04.64,Cap,,0,0,96,,{\c&HE7F1F6&}He {\c&H4AB0E8&}doesn't.
+Dialogue: 0,0:03:04.64,0:03:04.85,Cap,,0,0,96,,{\fscx92\fscy92\t(0,120,\fscx100\fscy100)}{\c&H4AB0E8&}So {\c&HE7F1F6&}you {\c&HE7F1F6&}say
+Dialogue: 0,0:03:04.85,0:03:05.06,Cap,,0,0,96,,{\c&HE7F1F6&}So {\c&H4AB0E8&}you {\c&HE7F1F6&}say
+Dialogue: 0,0:03:05.06,0:03:05.22,Cap,,0,0,96,,{\c&HE7F1F6&}So {\c&HE7F1F6&}you {\c&H4AB0E8&}say
+Dialogue: 0,0:03:05.22,0:03:05.76,Cap,,0,0,96,,{\fscx92\fscy92\t(0,120,\fscx100\fscy100)}{\c&H4AB0E8&}something {\c&HE7F1F6&}no {\c&HE7F1F6&}nine-year-old
+Dialogue: 0,0:03:05.76,0:03:05.93,Cap,,0,0,96,,{\c&HE7F1F6&}something {\c&H4AB0E8&}no {\c&HE7F1F6&}nine-year-old
+Dialogue: 0,0:03:05.93,0:03:06.59,Cap,,0,0,96,,{\c&HE7F1F6&}something {\c&HE7F1F6&}no {\c&H4AB0E8&}nine-year-old
+Dialogue: 0,0:03:06.59,0:03:06.85,Cap,,0,0,96,,{\fscx92\fscy92\t(0,120,\fscx100\fscy100)}{\c&H4AB0E8&}has {\c&HE7F1F6&}ever {\c&HE7F1F6&}said.
+Dialogue: 0,0:03:06.85,0:03:07.10,Cap,,0,0,96,,{\c&HE7F1F6&}has {\c&H4AB0E8&}ever {\c&HE7F1F6&}said.
+Dialogue: 0,0:03:07.10,0:03:07.93,Cap,,0,0,96,,{\c&HE7F1F6&}has {\c&HE7F1F6&}ever {\c&H4AB0E8&}said.
+Dialogue: 0,0:03:07.93,0:03:08.59,Cap,,0,0,96,,{\fscx92\fscy92\t(0,120,\fscx100\fscy100)}{\c&H4AB0E8&}"Hey.
+Dialogue: 0,0:03:08.59,0:03:08.95,Cap,,0,0,96,,{\fscx92\fscy92\t(0,120,\fscx100\fscy100)}{\c&H4AB0E8&}You're {\c&HE7F1F6&}my {\c&HE7F1F6&}best {\c&HE7F1F6&}friend.
+Dialogue: 0,0:03:08.95,0:03:09.11,Cap,,0,0,96,,{\c&HE7F1F6&}You're {\c&H4AB0E8&}my {\c&HE7F1F6&}best {\c&HE7F1F6&}friend.
+Dialogue: 0,0:03:09.11,0:03:09.37,Cap,,0,0,96,,{\c&HE7F1F6&}You're {\c&HE7F1F6&}my {\c&H4AB0E8&}best {\c&HE7F1F6&}friend.
+Dialogue: 0,0:03:09.37,0:03:10.10,Cap,,0,0,96,,{\c&HE7F1F6&}You're {\c&HE7F1F6&}my {\c&HE7F1F6&}best {\c&H4AB0E8&}friend.
+Dialogue: 0,0:03:10.10,0:03:10.40,Cap,,0,0,96,,{\fscx92\fscy92\t(0,120,\fscx100\fscy100)}{\c&H4AB0E8&}Even {\c&HE7F1F6&}when {\c&HE7F1F6&}we're {\c&HE7F1F6&}old.
+Dialogue: 0,0:03:10.40,0:03:10.66,Cap,,0,0,96,,{\c&HE7F1F6&}Even {\c&H4AB0E8&}when {\c&HE7F1F6&}we're {\c&HE7F1F6&}old.
+Dialogue: 0,0:03:10.66,0:03:11.24,Cap,,0,0,96,,{\c&HE7F1F6&}Even {\c&HE7F1F6&}when {\c&H4AB0E8&}we're {\c&HE7F1F6&}old.
+Dialogue: 0,0:03:11.24,0:03:12.00,Cap,,0,0,96,,{\c&HE7F1F6&}Even {\c&HE7F1F6&}when {\c&HE7F1F6&}we're {\c&H4AB0E8&}old.
+Dialogue: 0,0:03:12.00,0:03:12.40,Cap,,0,0,96,,{\fscx92\fscy92\t(0,120,\fscx100\fscy100)}{\c&H4AB0E8&}Okay?"
+Dialogue: 0,0:03:12.26,0:03:12.47,Cap,,0,0,96,,{\fscx92\fscy92\t(0,120,\fscx100\fscy100)}{\c&H4AB0E8&}He {\c&HE7F1F6&}stares {\c&HE7F1F6&}at {\c&HE7F1F6&}you.
+Dialogue: 0,0:03:12.47,0:03:13.38,Cap,,0,0,96,,{\c&HE7F1F6&}He {\c&H4AB0E8&}stares {\c&HE7F1F6&}at {\c&HE7F1F6&}you.
+Dialogue: 0,0:03:13.38,0:03:13.55,Cap,,0,0,96,,{\c&HE7F1F6&}He {\c&HE7F1F6&}stares {\c&H4AB0E8&}at {\c&HE7F1F6&}you.
+Dialogue: 0,0:03:13.55,0:03:13.71,Cap,,0,0,96,,{\c&HE7F1F6&}He {\c&HE7F1F6&}stares {\c&HE7F1F6&}at {\c&H4AB0E8&}you.
+Dialogue: 0,0:03:13.71,0:03:13.97,Cap,,0,0,96,,{\fscx92\fscy92\t(0,120,\fscx100\fscy100)}{\c&H4AB0E8&}"Why {\c&HE7F1F6&}are {\c&HE7F1F6&}you
+Dialogue: 0,0:03:13.97,0:03:14.18,Cap,,0,0,96,,{\c&HE7F1F6&}"Why {\c&H4AB0E8&}are {\c&HE7F1F6&}you
+Dialogue: 0,0:03:14.18,0:03:14.89,Cap,,0,0,96,,{\c&HE7F1F6&}"Why {\c&HE7F1F6&}are {\c&H4AB0E8&}you
+Dialogue: 0,0:03:14.89,0:03:15.24,Cap,,0,0,96,,{\fscx92\fscy92\t(0,120,\fscx100\fscy100)}{\c&H4AB0E8&}being {\c&HE7F1F6&}weird?"
+Dialogue: 0,0:03:15.24,0:03:15.50,Cap,,0,0,96,,{\c&HE7F1F6&}being {\c&H4AB0E8&}weird?"
+Dialogue: 0,0:03:15.50,0:03:15.81,Cap,,0,0,96,,{\fscx92\fscy92\t(0,120,\fscx100\fscy100)}{\c&H4AB0E8&}"Just {\c&HE7F1F6&}say {\c&HE7F1F6&}okay."
+Dialogue: 0,0:03:15.81,0:03:16.61,Cap,,0,0,96,,{\c&HE7F1F6&}"Just {\c&H4AB0E8&}say {\c&HE7F1F6&}okay."
+Dialogue: 0,0:03:16.61,0:03:16.82,Cap,,0,0,96,,{\c&HE7F1F6&}"Just {\c&HE7F1F6&}say {\c&H4AB0E8&}okay."
+Dialogue: 0,0:03:16.82,0:03:17.64,Cap,,0,0,96,,{\fscx92\fscy92\t(0,120,\fscx100\fscy100)}{\c&H4AB0E8&}"Okay."
+Dialogue: 0,0:03:17.64,0:03:17.85,Cap,,0,0,96,,{\fscx92\fscy92\t(0,120,\fscx100\fscy100)}{\c&H4AB0E8&}He {\c&HE7F1F6&}rides {\c&HE7F1F6&}away.
+Dialogue: 0,0:03:17.85,0:03:18.16,Cap,,0,0,96,,{\c&HE7F1F6&}He {\c&H4AB0E8&}rides {\c&HE7F1F6&}away.
+Dialogue: 0,0:03:18.16,0:03:18.87,Cap,,0,0,96,,{\c&HE7F1F6&}He {\c&HE7F1F6&}rides {\c&H4AB0E8&}away.
+Dialogue: 0,0:03:18.87,0:03:19.13,Cap,,0,0,96,,{\fscx92\fscy92\t(0,120,\fscx100\fscy100)}{\c&H4AB0E8&}You {\c&HE7F1F6&}feel {\c&HE7F1F6&}about {\c&HE7F1F6&}a
+Dialogue: 0,0:03:19.13,0:03:19.39,Cap,,0,0,96,,{\c&HE7F1F6&}You {\c&H4AB0E8&}feel {\c&HE7F1F6&}about {\c&HE7F1F6&}a
+Dialogue: 0,0:03:19.39,0:03:19.70,Cap,,0,0,96,,{\c&HE7F1F6&}You {\c&HE7F1F6&}feel {\c&H4AB0E8&}about {\c&HE7F1F6&}a
+Dialogue: 0,0:03:19.70,0:03:19.76,Cap,,0,0,96,,{\c&HE7F1F6&}You {\c&HE7F1F6&}feel {\c&HE7F1F6&}about {\c&H4AB0E8&}a
+Dialogue: 0,0:03:19.76,0:03:20.21,Cap,,0,0,96,,{\fscx92\fscy92\t(0,120,\fscx100\fscy100)}{\c&H4AB0E8&}hundred {\c&HE7F1F6&}years {\c&HE7F1F6&}old.
+Dialogue: 0,0:03:20.21,0:03:20.52,Cap,,0,0,96,,{\c&HE7F1F6&}hundred {\c&H4AB0E8&}years {\c&HE7F1F6&}old.
+Dialogue: 0,0:03:20.52,0:03:20.98,Cap,,0,0,96,,{\c&HE7F1F6&}hundred {\c&HE7F1F6&}years {\c&H4AB0E8&}old.
+Dialogue: 0,0:03:21.44,0:03:21.74,Cap,,0,0,96,,{\fscx92\fscy92\t(0,120,\fscx100\fscy100)}{\c&H4AB0E8&}When {\c&HE7F1F6&}your {\c&HE7F1F6&}dad {\c&HE7F1F6&}goes
+Dialogue: 0,0:03:21.74,0:03:21.98,Cap,,0,0,96,,{\c&HE7F1F6&}When {\c&H4AB0E8&}your {\c&HE7F1F6&}dad {\c&HE7F1F6&}goes
+Dialogue: 0,0:03:21.98,0:03:22.18,Cap,,0,0,96,,{\c&HE7F1F6&}When {\c&HE7F1F6&}your {\c&H4AB0E8&}dad {\c&HE7F1F6&}goes
+Dialogue: 0,0:03:22.18,0:03:22.37,Cap,,0,0,96,,{\c&HE7F1F6&}When {\c&HE7F1F6&}your {\c&HE7F1F6&}dad {\c&H4AB0E8&}goes
+Dialogue: 0,0:03:22.37,0:03:22.76,Cap,,0,0,96,,{\fscx92\fscy92\t(0,120,\fscx100\fscy100)}{\c&H4AB0E8&}inside {\c&HE7F1F6&}for {\c&HE7F1F6&}dinner,
+Dialogue: 0,0:03:22.76,0:03:22.96,Cap,,0,0,96,,{\c&HE7F1F6&}inside {\c&H4AB0E8&}for {\c&HE7F1F6&}dinner,
+Dialogue: 0,0:03:22.96,0:03:23.52,Cap,,0,0,96,,{\c&HE7F1F6&}inside {\c&HE7F1F6&}for {\c&H4AB0E8&}dinner,
+Dialogue: 0,0:03:23.52,0:03:23.77,Cap,,0,0,96,,{\fscx92\fscy92\t(0,120,\fscx100\fscy100)}{\c&H4AB0E8&}you {\c&HE7F1F6&}sneak {\c&HE7F1F6&}into
+Dialogue: 0,0:03:23.77,0:03:24.06,Cap,,0,0,96,,{\c&HE7F1F6&}you {\c&H4AB0E8&}sneak {\c&HE7F1F6&}into
+Dialogue: 0,0:03:24.06,0:03:24.25,Cap,,0,0,96,,{\c&HE7F1F6&}you {\c&HE7F1F6&}sneak {\c&H4AB0E8&}into
+Dialogue: 0,0:03:24.25,0:03:24.50,Cap,,0,0,96,,{\fscx92\fscy92\t(0,120,\fscx100\fscy100)}{\c&H4AB0E8&}the {\c&HE7F1F6&}garage.
+Dialogue: 0,0:03:24.50,0:03:25.28,Cap,,0,0,96,,{\c&HE7F1F6&}the {\c&H4AB0E8&}garage.
+Dialogue: 0,0:03:25.28,0:03:25.66,Cap,,0,0,96,,{\fscx92\fscy92\t(0,120,\fscx100\fscy100)}{\c&H4AB0E8&}Behind {\c&HE7F1F6&}the {\c&HE7F1F6&}workbench,
+Dialogue: 0,0:03:25.66,0:03:25.87,Cap,,0,0,96,,{\c&HE7F1F6&}Behind {\c&H4AB0E8&}the {\c&HE7F1F6&}workbench,
+Dialogue: 0,0:03:25.87,0:03:26.42,Cap,,0,0,96,,{\c&HE7F1F6&}Behind {\c&HE7F1F6&}the {\c&H4AB0E8&}workbench,
+Dialogue: 0,0:03:26.42,0:03:26.80,Cap,,0,0,96,,{\fscx92\fscy92\t(0,120,\fscx100\fscy100)}{\c&H4AB0E8&}there's {\c&HE7F1F6&}a {\c&HE7F1F6&}duffel {\c&HE7F1F6&}bag.
+Dialogue: 0,0:03:26.80,0:03:26.91,Cap,,0,0,96,,{\c&HE7F1F6&}there's {\c&H4AB0E8&}a {\c&HE7F1F6&}duffel {\c&HE7F1F6&}bag.
+Dialogue: 0,0:03:26.91,0:03:27.60,Cap,,0,0,96,,{\c&HE7F1F6&}there's {\c&HE7F1F6&}a {\c&H4AB0E8&}duffel {\c&HE7F1F6&}bag.
+Dialogue: 0,0:03:27.60,0:03:27.75,Cap,,0,0,96,,{\c&HE7F1F6&}there's {\c&HE7F1F6&}a {\c&HE7F1F6&}duffel {\c&H4AB0E8&}bag.
+Dialogue: 0,0:03:27.75,0:03:28.18,Cap,,0,0,300,,{\fscx92\fscy92\t(0,120,\fscx100\fscy100)}{\c&H4AB0E8&}Already {\c&HE7F1F6&}packed.
+Dialogue: 0,0:03:28.18,0:03:28.88,Cap,,0,0,300,,{\c&HE7F1F6&}Already {\c&H4AB0E8&}packed.
+Dialogue: 0,0:03:28.88,0:03:29.44,Cap,,0,0,300,,{\fscx92\fscy92\t(0,120,\fscx100\fscy100)}{\c&H4AB0E8&}Clothes,
+Dialogue: 0,0:03:29.44,0:03:29.84,Cap,,0,0,300,,{\fscx92\fscy92\t(0,120,\fscx100\fscy100)}{\c&H4AB0E8&}cash,
+Dialogue: 0,0:03:29.69,0:03:29.85,Cap,,0,0,300,,{\fscx92\fscy92\t(0,120,\fscx100\fscy100)}{\c&H4AB0E8&}a {\c&HE7F1F6&}flashlight.
+Dialogue: 0,0:03:29.85,0:03:30.51,Cap,,0,0,300,,{\c&HE7F1F6&}a {\c&H4AB0E8&}flashlight.
+Dialogue: 0,0:03:30.51,0:03:30.76,Cap,,0,0,300,,{\fscx92\fscy92\t(0,120,\fscx100\fscy100)}{\c&H4AB0E8&}And {\c&HE7F1F6&}hanging {\c&HE7F1F6&}on {\c&HE7F1F6&}the
+Dialogue: 0,0:03:30.76,0:03:31.61,Cap,,0,0,300,,{\c&HE7F1F6&}And {\c&H4AB0E8&}hanging {\c&HE7F1F6&}on {\c&HE7F1F6&}the
+Dialogue: 0,0:03:31.61,0:03:31.76,Cap,,0,0,300,,{\c&HE7F1F6&}And {\c&HE7F1F6&}hanging {\c&H4AB0E8&}on {\c&HE7F1F6&}the
+Dialogue: 0,0:03:31.76,0:03:31.91,Cap,,0,0,300,,{\c&HE7F1F6&}And {\c&HE7F1F6&}hanging {\c&HE7F1F6&}on {\c&H4AB0E8&}the
+Dialogue: 0,0:03:31.91,0:03:32.21,Cap,,0,0,300,,{\fscx92\fscy92\t(0,120,\fscx100\fscy100)}{\c&H4AB0E8&}hook {\c&HE7F1F6&}above {\c&HE7F1F6&}it,
+Dialogue: 0,0:03:32.21,0:03:32.49,Cap,,0,0,300,,{\c&HE7F1F6&}hook {\c&H4AB0E8&}above {\c&HE7F1F6&}it,
+Dialogue: 0,0:03:32.49,0:03:32.92,Cap,,0,0,300,,{\c&HE7F1F6&}hook {\c&HE7F1F6&}above {\c&H4AB0E8&}it,
+Dialogue: 0,0:03:32.92,0:03:33.08,Cap,,0,0,300,,{\fscx92\fscy92\t(0,120,\fscx100\fscy100)}{\c&H4AB0E8&}a {\c&HE7F1F6&}brand-new {\c&HE7F1F6&}gray
+Dialogue: 0,0:03:33.08,0:03:33.50,Cap,,0,0,300,,{\c&HE7F1F6&}a {\c&H4AB0E8&}brand-new {\c&HE7F1F6&}gray
+Dialogue: 0,0:03:33.50,0:03:33.70,Cap,,0,0,300,,{\c&HE7F1F6&}a {\c&HE7F1F6&}brand-new {\c&H4AB0E8&}gray
+Dialogue: 0,0:03:33.70,0:03:34.08,Cap,,0,0,300,,{\fscx92\fscy92\t(0,120,\fscx100\fscy100)}{\c&H4AB0E8&}jacket {\c&HE7F1F6&}with {\c&HE7F1F6&}the
+Dialogue: 0,0:03:34.08,0:03:34.33,Cap,,0,0,300,,{\c&HE7F1F6&}jacket {\c&H4AB0E8&}with {\c&HE7F1F6&}the
+Dialogue: 0,0:03:34.33,0:03:34.48,Cap,,0,0,300,,{\c&HE7F1F6&}jacket {\c&HE7F1F6&}with {\c&H4AB0E8&}the
+Dialogue: 0,0:03:34.48,0:03:34.73,Cap,,0,0,300,,{\fscx92\fscy92\t(0,120,\fscx100\fscy100)}{\c&H4AB0E8&}tag {\c&HE7F1F6&}still {\c&HE7F1F6&}on.
+Dialogue: 0,0:03:34.73,0:03:35.02,Cap,,0,0,300,,{\c&HE7F1F6&}tag {\c&H4AB0E8&}still {\c&HE7F1F6&}on.
+Dialogue: 0,0:03:35.02,0:03:35.12,Cap,,0,0,300,,{\c&HE7F1F6&}tag {\c&HE7F1F6&}still {\c&H4AB0E8&}on.
+Dialogue: 0,0:03:35.12,0:03:35.37,Cap,,0,0,300,,{\fscx92\fscy92\t(0,120,\fscx100\fscy100)}{\c&H4AB0E8&}The {\c&HE7F1F6&}gray {\c&HE7F1F6&}jacket.
+Dialogue: 0,0:03:35.37,0:03:36.15,Cap,,0,0,300,,{\c&HE7F1F6&}The {\c&H4AB0E8&}gray {\c&HE7F1F6&}jacket.
+Dialogue: 0,0:03:36.15,0:03:36.43,Cap,,0,0,300,,{\c&HE7F1F6&}The {\c&HE7F1F6&}gray {\c&H4AB0E8&}jacket.
+Dialogue: 0,0:03:36.43,0:03:36.77,Cap,,0,0,96,,{\fscx92\fscy92\t(0,120,\fscx100\fscy100)}{\c&H4AB0E8&}You've {\c&HE7F1F6&}seen {\c&HE7F1F6&}it {\c&HE7F1F6&}in
+Dialogue: 0,0:03:36.77,0:03:37.01,Cap,,0,0,96,,{\c&HE7F1F6&}You've {\c&H4AB0E8&}seen {\c&HE7F1F6&}it {\c&HE7F1F6&}in
+Dialogue: 0,0:03:37.01,0:03:37.67,Cap,,0,0,96,,{\c&HE7F1F6&}You've {\c&HE7F1F6&}seen {\c&H4AB0E8&}it {\c&HE7F1F6&}in
+Dialogue: 0,0:03:37.67,0:03:37.78,Cap,,0,0,96,,{\c&HE7F1F6&}You've {\c&HE7F1F6&}seen {\c&HE7F1F6&}it {\c&H4AB0E8&}in
+Dialogue: 0,0:03:37.78,0:03:37.94,Cap,,0,0,96,,{\fscx92\fscy92\t(0,120,\fscx100\fscy100)}{\c&H4AB0E8&}a {\c&HE7F1F6&}cave {\c&HE7F1F6&}painting {\c&HE7F1F6&}twenty
+Dialogue: 0,0:03:37.94,0:03:38.18,Cap,,0,0,96,,{\c&HE7F1F6&}a {\c&H4AB0E8&}cave {\c&HE7F1F6&}painting {\c&HE7F1F6&}twenty
+Dialogue: 0,0:03:38.18,0:03:38.60,Cap,,0,0,96,,{\c&HE7F1F6&}a {\c&HE7F1F6&}cave {\c&H4AB0E8&}painting {\c&HE7F1F6&}twenty
+Dialogue: 0,0:03:38.60,0:03:38.89,Cap,,0,0,96,,{\c&HE7F1F6&}a {\c&HE7F1F6&}cave {\c&HE7F1F6&}painting {\c&H4AB0E8&}twenty
+Dialogue: 0,0:03:38.89,0:03:39.36,Cap,,0,0,96,,{\fscx92\fscy92\t(0,120,\fscx100\fscy100)}{\c&H4AB0E8&}thousand {\c&HE7F1F6&}years {\c&HE7F1F6&}old.
+Dialogue: 0,0:03:39.36,0:03:39.65,Cap,,0,0,96,,{\c&HE7F1F6&}thousand {\c&H4AB0E8&}years {\c&HE7F1F6&}old.
+Dialogue: 0,0:03:39.65,0:03:39.80,Cap,,0,0,96,,{\c&HE7F1F6&}thousand {\c&HE7F1F6&}years {\c&H4AB0E8&}old.
+Dialogue: 0,0:03:39.80,0:03:40.14,Cap,,0,0,96,,{\fscx92\fscy92\t(0,120,\fscx100\fscy100)}{\c&H4AB0E8&}You've {\c&HE7F1F6&}seen {\c&HE7F1F6&}a {\c&HE7F1F6&}man
+Dialogue: 0,0:03:40.14,0:03:40.38,Cap,,0,0,96,,{\c&HE7F1F6&}You've {\c&H4AB0E8&}seen {\c&HE7F1F6&}a {\c&HE7F1F6&}man
+Dialogue: 0,0:03:40.38,0:03:40.99,Cap,,0,0,96,,{\c&HE7F1F6&}You've {\c&HE7F1F6&}seen {\c&H4AB0E8&}a {\c&HE7F1F6&}man
+Dialogue: 0,0:03:40.99,0:03:41.14,Cap,,0,0,96,,{\c&HE7F1F6&}You've {\c&HE7F1F6&}seen {\c&HE7F1F6&}a {\c&H4AB0E8&}man
+Dialogue: 0,0:03:41.14,0:03:41.57,Cap,,0,0,96,,{\fscx92\fscy92\t(0,120,\fscx100\fscy100)}{\c&H4AB0E8&}wearing {\c&HE7F1F6&}it {\c&HE7F1F6&}at {\c&HE7F1F6&}the
+Dialogue: 0,0:03:41.57,0:03:41.72,Cap,,0,0,96,,{\c&HE7F1F6&}wearing {\c&H4AB0E8&}it {\c&HE7F1F6&}at {\c&HE7F1F6&}the
+Dialogue: 0,0:03:41.72,0:03:41.88,Cap,,0,0,96,,{\c&HE7F1F6&}wearing {\c&HE7F1F6&}it {\c&H4AB0E8&}at {\c&HE7F1F6&}the
+Dialogue: 0,0:03:41.88,0:03:42.03,Cap,,0,0,96,,{\c&HE7F1F6&}wearing {\c&HE7F1F6&}it {\c&HE7F1F6&}at {\c&H4AB0E8&}the
+Dialogue: 0,0:03:42.03,0:03:42.28,Cap,,0,0,96,,{\fscx92\fscy92\t(0,120,\fscx100\fscy100)}{\c&H4AB0E8&}end {\c&HE7F1F6&}of {\c&HE7F1F6&}a {\c&HE7F1F6&}hallway.
+Dialogue: 0,0:03:42.28,0:03:42.43,Cap,,0,0,96,,{\c&HE7F1F6&}end {\c&H4AB0E8&}of {\c&HE7F1F6&}a {\c&HE7F1F6&}hallway.
+Dialogue: 0,0:03:42.43,0:03:42.54,Cap,,0,0,96,,{\c&HE7F1F6&}end {\c&HE7F1F6&}of {\c&H4AB0E8&}a {\c&HE7F1F6&}hallway.
+Dialogue: 0,0:03:42.54,0:03:42.87,Cap,,0,0,96,,{\c&HE7F1F6&}end {\c&HE7F1F6&}of {\c&HE7F1F6&}a {\c&H4AB0E8&}hallway.
+Dialogue: 0,0:03:42.87,0:03:43.64,Cap,,0,0,96,,{\fscx92\fscy92\t(0,120,\fscx100\fscy100)}{\c&H4AB0E8&}And {\c&HE7F1F6&}here {\c&HE7F1F6&}it {\c&HE7F1F6&}is,
+Dialogue: 0,0:03:43.64,0:03:43.88,Cap,,0,0,96,,{\c&HE7F1F6&}And {\c&H4AB0E8&}here {\c&HE7F1F6&}it {\c&HE7F1F6&}is,
+Dialogue: 0,0:03:43.88,0:03:44.04,Cap,,0,0,96,,{\c&HE7F1F6&}And {\c&HE7F1F6&}here {\c&H4AB0E8&}it {\c&HE7F1F6&}is,
+Dialogue: 0,0:03:44.04,0:03:44.14,Cap,,0,0,96,,{\c&HE7F1F6&}And {\c&HE7F1F6&}here {\c&HE7F1F6&}it {\c&H4AB0E8&}is,
+Dialogue: 0,0:03:44.14,0:03:44.82,Cap,,0,0,96,,{\fscx92\fscy92\t(0,120,\fscx100\fscy100)}{\c&H4AB0E8&}brand {\c&HE7F1F6&}new,
+Dialogue: 0,0:03:44.82,0:03:44.97,Cap,,0,0,96,,{\c&HE7F1F6&}brand {\c&H4AB0E8&}new,
+Dialogue: 0,0:03:44.97,0:03:45.17,Cap,,0,0,96,,{\fscx92\fscy92\t(0,120,\fscx100\fscy100)}{\c&H4AB0E8&}in {\c&HE7F1F6&}your {\c&HE7F1F6&}garage,
+Dialogue: 0,0:03:45.17,0:03:45.68,Cap,,0,0,96,,{\c&HE7F1F6&}in {\c&H4AB0E8&}your {\c&HE7F1F6&}garage,
+Dialogue: 0,0:03:45.68,0:03:45.97,Cap,,0,0,96,,{\c&HE7F1F6&}in {\c&HE7F1F6&}your {\c&H4AB0E8&}garage,
+Dialogue: 0,0:03:45.97,0:03:46.17,Cap,,0,0,96,,{\fscx92\fscy92\t(0,120,\fscx100\fscy100)}{\c&H4AB0E8&}in {\c&HE7F1F6&}two {\c&HE7F1F6&}thousand {\c&HE7F1F6&}sixteen.
+Dialogue: 0,0:03:46.17,0:03:46.37,Cap,,0,0,96,,{\c&HE7F1F6&}in {\c&H4AB0E8&}two {\c&HE7F1F6&}thousand {\c&HE7F1F6&}sixteen.
+Dialogue: 0,0:03:46.37,0:03:46.93,Cap,,0,0,96,,{\c&HE7F1F6&}in {\c&HE7F1F6&}two {\c&H4AB0E8&}thousand {\c&HE7F1F6&}sixteen.
+Dialogue: 0,0:03:46.93,0:03:47.26,Cap,,0,0,96,,{\c&HE7F1F6&}in {\c&HE7F1F6&}two {\c&HE7F1F6&}thousand {\c&H4AB0E8&}sixteen.
+Dialogue: 0,0:03:47.26,0:03:47.47,Cap,,0,0,96,,{\fscx92\fscy92\t(0,120,\fscx100\fscy100)}{\c&H4AB0E8&}He {\c&HE7F1F6&}isn't {\c&HE7F1F6&}leaving
+Dialogue: 0,0:03:47.47,0:03:47.71,Cap,,0,0,96,,{\c&HE7F1F6&}He {\c&H4AB0E8&}isn't {\c&HE7F1F6&}leaving
+Dialogue: 0,0:03:47.71,0:03:48.59,Cap,,0,0,96,,{\c&HE7F1F6&}He {\c&HE7F1F6&}isn't {\c&H4AB0E8&}leaving
+Dialogue: 0,0:03:48.59,0:03:48.79,Cap,,0,0,96,,{\fscx92\fscy92\t(0,120,\fscx100\fscy100)}{\c&H4AB0E8&}on {\c&HE7F1F6&}a {\c&HE7F1F6&}whim.
+Dialogue: 0,0:03:48.79,0:03:48.90,Cap,,0,0,96,,{\c&HE7F1F6&}on {\c&H4AB0E8&}a {\c&HE7F1F6&}whim.
+Dialogue: 0,0:03:48.90,0:03:49.10,Cap,,0,0,96,,{\c&HE7F1F6&}on {\c&HE7F1F6&}a {\c&H4AB0E8&}whim.
+Dialogue: 0,0:03:49.10,0:03:49.35,Cap,,0,0,96,,{\fscx92\fscy92\t(0,120,\fscx100\fscy100)}{\c&H4AB0E8&}He's {\c&HE7F1F6&}been {\c&HE7F1F6&}planning {\c&HE7F1F6&}this.
+Dialogue: 0,0:03:49.35,0:03:49.59,Cap,,0,0,96,,{\c&HE7F1F6&}He's {\c&H4AB0E8&}been {\c&HE7F1F6&}planning {\c&HE7F1F6&}this.
+Dialogue: 0,0:03:49.59,0:03:50.42,Cap,,0,0,96,,{\c&HE7F1F6&}He's {\c&HE7F1F6&}been {\c&H4AB0E8&}planning {\c&HE7F1F6&}this.
+Dialogue: 0,0:03:50.42,0:03:50.61,Cap,,0,0,96,,{\c&HE7F1F6&}He's {\c&HE7F1F6&}been {\c&HE7F1F6&}planning {\c&H4AB0E8&}this.
+Dialogue: 0,0:03:50.61,0:03:50.82,Cap,,0,0,96,,{\fscx92\fscy92\t(0,120,\fscx100\fscy100)}{\c&H4AB0E8&}So {\c&HE7F1F6&}you {\c&HE7F1F6&}do
+Dialogue: 0,0:03:50.82,0:03:51.02,Cap,,0,0,96,,{\c&HE7F1F6&}So {\c&H4AB0E8&}you {\c&HE7F1F6&}do
+Dialogue: 0,0:03:51.02,0:03:51.12,Cap,,0,0,96,,{\c&HE7F1F6&}So {\c&HE7F1F6&}you {\c&H4AB0E8&}do
+Dialogue: 0,0:03:51.12,0:03:51.96,Cap,,0,0,96,,{\fscx92\fscy92\t(0,120,\fscx100\fscy100)}{\c&H4AB0E8&}what {\c&HE7F1F6&}any {\c&HE7F1F6&}nine-year-old
+Dialogue: 0,0:03:51.96,0:03:52.16,Cap,,0,0,96,,{\c&HE7F1F6&}what {\c&H4AB0E8&}any {\c&HE7F1F6&}nine-year-old
+Dialogue: 0,0:03:52.16,0:03:52.79,Cap,,0,0,96,,{\c&HE7F1F6&}what {\c&HE7F1F6&}any {\c&H4AB0E8&}nine-year-old
+Dialogue: 0,0:03:52.79,0:03:53.17,Cap,,0,0,96,,{\fscx92\fscy92\t(0,120,\fscx100\fscy100)}{\c&H4AB0E8&}genius {\c&HE7F1F6&}would {\c&HE7F1F6&}do.
+Dialogue: 0,0:03:53.17,0:03:53.46,Cap,,0,0,96,,{\c&HE7F1F6&}genius {\c&H4AB0E8&}would {\c&HE7F1F6&}do.
+Dialogue: 0,0:03:53.46,0:03:53.57,Cap,,0,0,96,,{\c&HE7F1F6&}genius {\c&HE7F1F6&}would {\c&H4AB0E8&}do.
+Dialogue: 0,0:03:53.57,0:03:53.82,Cap,,0,0,96,,{\fscx92\fscy92\t(0,120,\fscx100\fscy100)}{\c&H4AB0E8&}You {\c&HE7F1F6&}hide {\c&HE7F1F6&}his
+Dialogue: 0,0:03:53.82,0:03:54.06,Cap,,0,0,96,,{\c&HE7F1F6&}You {\c&H4AB0E8&}hide {\c&HE7F1F6&}his
+Dialogue: 0,0:03:54.06,0:03:54.65,Cap,,0,0,96,,{\c&HE7F1F6&}You {\c&HE7F1F6&}hide {\c&H4AB0E8&}his
+Dialogue: 0,0:03:54.65,0:03:54.90,Cap,,0,0,96,,{\fscx92\fscy92\t(0,120,\fscx100\fscy100)}{\c&H4AB0E8&}car {\c&HE7F1F6&}keys {\c&HE7F1F6&}inside
+Dialogue: 0,0:03:54.90,0:03:55.15,Cap,,0,0,96,,{\c&HE7F1F6&}car {\c&H4AB0E8&}keys {\c&HE7F1F6&}inside
+Dialogue: 0,0:03:55.15,0:03:55.43,Cap,,0,0,96,,{\c&HE7F1F6&}car {\c&HE7F1F6&}keys {\c&H4AB0E8&}inside
+Dialogue: 0,0:03:55.43,0:03:55.68,Cap,,0,0,96,,{\fscx92\fscy92\t(0,120,\fscx100\fscy100)}{\c&H4AB0E8&}the {\c&HE7F1F6&}cereal {\c&HE7F1F6&}box.
+Dialogue: 0,0:03:55.68,0:03:56.01,Cap,,0,0,96,,{\c&HE7F1F6&}the {\c&H4AB0E8&}cereal {\c&HE7F1F6&}box.
+Dialogue: 0,0:03:56.01,0:03:56.16,Cap,,0,0,96,,{\c&HE7F1F6&}the {\c&HE7F1F6&}cereal {\c&H4AB0E8&}box.
+Dialogue: 0,0:03:56.16,0:03:56.46,Cap,,0,0,96,,{\fscx92\fscy92\t(0,120,\fscx100\fscy100)}{\c&H4AB0E8&}Five {\c&HE7F1F6&}minutes {\c&HE7F1F6&}later,
+Dialogue: 0,0:03:56.46,0:03:56.84,Cap,,0,0,96,,{\c&HE7F1F6&}Five {\c&H4AB0E8&}minutes {\c&HE7F1F6&}later,
+Dialogue: 0,0:03:56.84,0:03:57.62,Cap,,0,0,96,,{\c&HE7F1F6&}Five {\c&HE7F1F6&}minutes {\c&H4AB0E8&}later,
+Dialogue: 0,0:03:57.62,0:03:57.88,Cap,,0,0,96,,{\fscx92\fscy92\t(0,120,\fscx100\fscy100)}{\c&H4AB0E8&}you {\c&HE7F1F6&}see {\c&HE7F1F6&}him {\c&HE7F1F6&}pull
+Dialogue: 0,0:03:57.88,0:03:58.07,Cap,,0,0,96,,{\c&HE7F1F6&}you {\c&H4AB0E8&}see {\c&HE7F1F6&}him {\c&HE7F1F6&}pull
+Dialogue: 0,0:03:58.07,0:03:58.28,Cap,,0,0,96,,{\c&HE7F1F6&}you {\c&HE7F1F6&}see {\c&H4AB0E8&}him {\c&HE7F1F6&}pull
+Dialogue: 0,0:03:58.28,0:03:58.63,Cap,,0,0,96,,{\c&HE7F1F6&}you {\c&HE7F1F6&}see {\c&HE7F1F6&}him {\c&H4AB0E8&}pull
+Dialogue: 0,0:03:58.63,0:03:58.79,Cap,,0,0,96,,{\fscx92\fscy92\t(0,120,\fscx100\fscy100)}{\c&H4AB0E8&}a {\c&HE7F1F6&}spare {\c&HE7F1F6&}key {\c&HE7F1F6&}out
+Dialogue: 0,0:03:58.79,0:03:59.08,Cap,,0,0,96,,{\c&HE7F1F6&}a {\c&H4AB0E8&}spare {\c&HE7F1F6&}key {\c&HE7F1F6&}out
+Dialogue: 0,0:03:59.08,0:03:59.28,Cap,,0,0,96,,{\c&HE7F1F6&}a {\c&HE7F1F6&}spare {\c&H4AB0E8&}key {\c&HE7F1F6&}out
+Dialogue: 0,0:03:59.28,0:03:59.43,Cap,,0,0,96,,{\c&HE7F1F6&}a {\c&HE7F1F6&}spare {\c&HE7F1F6&}key {\c&H4AB0E8&}out
+Dialogue: 0,0:03:59.43,0:03:59.63,Cap,,0,0,96,,{\fscx92\fscy92\t(0,120,\fscx100\fscy100)}{\c&H4AB0E8&}of {\c&HE7F1F6&}his {\c&HE7F1F6&}pocket,
+Dialogue: 0,0:03:59.63,0:03:59.83,Cap,,0,0,96,,{\c&HE7F1F6&}of {\c&H4AB0E8&}his {\c&HE7F1F6&}pocket,
+Dialogue: 0,0:03:59.83,0:04:00.11,Cap,,0,0,96,,{\c&HE7F1F6&}of {\c&HE7F1F6&}his {\c&H4AB0E8&}pocket,
+Dialogue: 0,0:04:00.11,0:04:00.45,Cap,,0,0,96,,{\fscx92\fscy92\t(0,120,\fscx100\fscy100)}{\c&H4AB0E8&}check {\c&HE7F1F6&}it,
+Dialogue: 0,0:04:00.45,0:04:00.56,Cap,,0,0,96,,{\c&HE7F1F6&}check {\c&H4AB0E8&}it,
+Dialogue: 0,0:04:00.56,0:04:01.07,Cap,,0,0,96,,{\fscx92\fscy92\t(0,120,\fscx100\fscy100)}{\c&H4AB0E8&}and {\c&HE7F1F6&}put {\c&HE7F1F6&}it {\c&HE7F1F6&}back.
+Dialogue: 0,0:04:01.07,0:04:01.27,Cap,,0,0,96,,{\c&HE7F1F6&}and {\c&H4AB0E8&}put {\c&HE7F1F6&}it {\c&HE7F1F6&}back.
+Dialogue: 0,0:04:01.27,0:04:01.60,Cap,,0,0,96,,{\c&HE7F1F6&}and {\c&HE7F1F6&}put {\c&H4AB0E8&}it {\c&HE7F1F6&}back.
+Dialogue: 0,0:04:01.60,0:04:01.79,Cap,,0,0,96,,{\c&HE7F1F6&}and {\c&HE7F1F6&}put {\c&HE7F1F6&}it {\c&H4AB0E8&}back.
+Dialogue: 0,0:04:01.79,0:04:02.00,Cap,,0,0,300,,{\fscx92\fscy92\t(0,120,\fscx100\fscy100)}{\c&H4AB0E8&}Of {\c&HE7F1F6&}course {\c&HE7F1F6&}he
+Dialogue: 0,0:04:02.00,0:04:02.82,Cap,,0,0,300,,{\c&HE7F1F6&}Of {\c&H4AB0E8&}course {\c&HE7F1F6&}he
+Dialogue: 0,0:04:02.82,0:04:02.92,Cap,,0,0,300,,{\c&HE7F1F6&}Of {\c&HE7F1F6&}course {\c&H4AB0E8&}he
+Dialogue: 0,0:04:02.92,0:04:03.18,Cap,,0,0,300,,{\fscx92\fscy92\t(0,120,\fscx100\fscy100)}{\c&H4AB0E8&}has {\c&HE7F1F6&}a {\c&HE7F1F6&}spare.
+Dialogue: 0,0:04:03.18,0:04:03.29,Cap,,0,0,300,,{\c&HE7F1F6&}has {\c&H4AB0E8&}a {\c&HE7F1F6&}spare.
+Dialogue: 0,0:04:03.29,0:04:03.52,Cap,,0,0,300,,{\c&HE7F1F6&}has {\c&HE7F1F6&}a {\c&H4AB0E8&}spare.
+Dialogue: 0,0:04:03.52,0:04:03.77,Cap,,0,0,300,,{\fscx92\fscy92\t(0,120,\fscx100\fscy100)}{\c&H4AB0E8&}He's {\c&HE7F1F6&}been {\c&HE7F1F6&}planning {\c&HE7F1F6&}this
+Dialogue: 0,0:04:03.77,0:04:04.41,Cap,,0,0,300,,{\c&HE7F1F6&}He's {\c&H4AB0E8&}been {\c&HE7F1F6&}planning {\c&HE7F1F6&}this
+Dialogue: 0,0:04:04.41,0:04:04.84,Cap,,0,0,300,,{\c&HE7F1F6&}He's {\c&HE7F1F6&}been {\c&H4AB0E8&}planning {\c&HE7F1F6&}this
+Dialogue: 0,0:04:04.84,0:04:05.03,Cap,,0,0,300,,{\c&HE7F1F6&}He's {\c&HE7F1F6&}been {\c&HE7F1F6&}planning {\c&H4AB0E8&}this
+Dialogue: 0,0:04:05.03,0:04:05.41,Cap,,0,0,300,,{\fscx92\fscy92\t(0,120,\fscx100\fscy100)}{\c&H4AB0E8&}longer {\c&HE7F1F6&}than {\c&HE7F1F6&}you've {\c&HE7F1F6&}been
+Dialogue: 0,0:04:05.41,0:04:05.66,Cap,,0,0,300,,{\c&HE7F1F6&}longer {\c&H4AB0E8&}than {\c&HE7F1F6&}you've {\c&HE7F1F6&}been
+Dialogue: 0,0:04:05.66,0:04:05.95,Cap,,0,0,300,,{\c&HE7F1F6&}longer {\c&HE7F1F6&}than {\c&H4AB0E8&}you've {\c&HE7F1F6&}been
+Dialogue: 0,0:04:05.95,0:04:06.14,Cap,,0,0,300,,{\c&HE7F1F6&}longer {\c&HE7F1F6&}than {\c&HE7F1F6&}you've {\c&H4AB0E8&}been
+Dialogue: 0,0:04:06.14,0:04:06.62,Cap,,0,0,96,,{\fscx92\fscy92\t(0,120,\fscx100\fscy100)}{\c&H4AB0E8&}planning {\c&HE7F1F6&}to {\c&HE7F1F6&}stop {\c&HE7F1F6&}it.
+Dialogue: 0,0:04:06.62,0:04:06.77,Cap,,0,0,96,,{\c&HE7F1F6&}planning {\c&H4AB0E8&}to {\c&HE7F1F6&}stop {\c&HE7F1F6&}it.
+Dialogue: 0,0:04:06.77,0:04:07.58,Cap,,0,0,96,,{\c&HE7F1F6&}planning {\c&HE7F1F6&}to {\c&H4AB0E8&}stop {\c&HE7F1F6&}it.
+Dialogue: 0,0:04:07.58,0:04:07.68,Cap,,0,0,96,,{\c&HE7F1F6&}planning {\c&HE7F1F6&}to {\c&HE7F1F6&}stop {\c&H4AB0E8&}it.
+Dialogue: 0,0:04:07.68,0:04:07.93,Cap,,0,0,96,,{\fscx92\fscy92\t(0,120,\fscx100\fscy100)}{\c&H4AB0E8&}You {\c&HE7F1F6&}find {\c&HE7F1F6&}your
+Dialogue: 0,0:04:07.93,0:04:08.18,Cap,,0,0,96,,{\c&HE7F1F6&}You {\c&H4AB0E8&}find {\c&HE7F1F6&}your
+Dialogue: 0,0:04:08.18,0:04:08.37,Cap,,0,0,96,,{\c&HE7F1F6&}You {\c&HE7F1F6&}find {\c&H4AB0E8&}your
+Dialogue: 0,0:04:08.37,0:04:08.62,Cap,,0,0,96,,{\fscx92\fscy92\t(0,120,\fscx100\fscy100)}{\c&H4AB0E8&}mom {\c&HE7F1F6&}at {\c&HE7F1F6&}the
+Dialogue: 0,0:04:08.62,0:04:08.78,Cap,,0,0,96,,{\c&HE7F1F6&}mom {\c&H4AB0E8&}at {\c&HE7F1F6&}the
+Dialogue: 0,0:04:08.78,0:04:08.93,Cap,,0,0,96,,{\c&HE7F1F6&}mom {\c&HE7F1F6&}at {\c&H4AB0E8&}the
+Dialogue: 0,0:04:08.93,0:04:09.36,Cap,,0,0,96,,{\fscx92\fscy92\t(0,120,\fscx100\fscy100)}{\c&H4AB0E8&}sink {\c&HE7F1F6&}and {\c&HE7F1F6&}ask,
+Dialogue: 0,0:04:09.36,0:04:09.56,Cap,,0,0,96,,{\c&HE7F1F6&}sink {\c&H4AB0E8&}and {\c&HE7F1F6&}ask,
+Dialogue: 0,0:04:09.56,0:04:09.71,Cap,,0,0,96,,{\c&HE7F1F6&}sink {\c&HE7F1F6&}and {\c&H4AB0E8&}ask,
+Dialogue: 0,0:04:09.71,0:04:09.91,Cap,,0,0,96,,{\fscx92\fscy92\t(0,120,\fscx100\fscy100)}{\c&H4AB0E8&}as {\c&HE7F1F6&}casually {\c&HE7F1F6&}as
+Dialogue: 0,0:04:09.91,0:04:10.33,Cap,,0,0,96,,{\c&HE7F1F6&}as {\c&H4AB0E8&}casually {\c&HE7F1F6&}as
+Dialogue: 0,0:04:10.33,0:04:10.44,Cap,,0,0,96,,{\c&HE7F1F6&}as {\c&HE7F1F6&}casually {\c&H4AB0E8&}as
+Dialogue: 0,0:04:10.44,0:04:10.60,Cap,,0,0,96,,{\fscx92\fscy92\t(0,120,\fscx100\fscy100)}{\c&H4AB0E8&}a {\c&HE7F1F6&}nine-year-old {\c&HE7F1F6&}can,
+Dialogue: 0,0:04:10.60,0:04:11.60,Cap,,0,0,96,,{\c&HE7F1F6&}a {\c&H4AB0E8&}nine-year-old {\c&HE7F1F6&}can,
+Dialogue: 0,0:04:11.60,0:04:11.75,Cap,,0,0,96,,{\c&HE7F1F6&}a {\c&HE7F1F6&}nine-year-old {\c&H4AB0E8&}can,
+Dialogue: 0,0:04:11.75,0:04:11.96,Cap,,0,0,96,,{\fscx92\fscy92\t(0,120,\fscx100\fscy100)}{\c&H4AB0E8&}"Is {\c&HE7F1F6&}Dad {\c&HE7F1F6&}okay?"
+Dialogue: 0,0:04:11.96,0:04:12.16,Cap,,0,0,96,,{\c&HE7F1F6&}"Is {\c&H4AB0E8&}Dad {\c&HE7F1F6&}okay?"
+Dialogue: 0,0:04:12.16,0:04:12.35,Cap,,0,0,96,,{\c&HE7F1F6&}"Is {\c&HE7F1F6&}Dad {\c&H4AB0E8&}okay?"
+Dialogue: 0,0:04:12.35,0:04:13.13,Cap,,0,0,96,,{\fscx92\fscy92\t(0,120,\fscx100\fscy100)}{\c&H4AB0E8&}She {\c&HE7F1F6&}keeps {\c&HE7F1F6&}washing
+Dialogue: 0,0:04:13.13,0:04:13.42,Cap,,0,0,96,,{\c&HE7F1F6&}She {\c&H4AB0E8&}keeps {\c&HE7F1F6&}washing
+Dialogue: 0,0:04:13.42,0:04:13.75,Cap,,0,0,96,,{\c&HE7F1F6&}She {\c&HE7F1F6&}keeps {\c&H4AB0E8&}washing
+Dialogue: 0,0:04:13.75,0:04:14.00,Cap,,0,0,96,,{\fscx92\fscy92\t(0,120,\fscx100\fscy100)}{\c&H4AB0E8&}the {\c&HE7F1F6&}same {\c&HE7F1F6&}plate.
+Dialogue: 0,0:04:14.00,0:04:14.24,Cap,,0,0,96,,{\c&HE7F1F6&}the {\c&H4AB0E8&}same {\c&HE7F1F6&}plate.
+Dialogue: 0,0:04:14.24,0:04:14.48,Cap,,0,0,96,,{\c&HE7F1F6&}the {\c&HE7F1F6&}same {\c&H4AB0E8&}plate.
+Dialogue: 0,0:04:14.48,0:04:15.17,Cap,,0,0,96,,{\fscx92\fscy92\t(0,120,\fscx100\fscy100)}{\c&H4AB0E8&}"He {\c&HE7F1F6&}hasn't {\c&HE7F1F6&}been {\c&HE7F1F6&}sleeping.
+Dialogue: 0,0:04:15.17,0:04:15.46,Cap,,0,0,96,,{\c&HE7F1F6&}"He {\c&H4AB0E8&}hasn't {\c&HE7F1F6&}been {\c&HE7F1F6&}sleeping.
+Dialogue: 0,0:04:15.46,0:04:15.70,Cap,,0,0,96,,{\c&HE7F1F6&}"He {\c&HE7F1F6&}hasn't {\c&H4AB0E8&}been {\c&HE7F1F6&}sleeping.
+Dialogue: 0,0:04:15.70,0:04:16.07,Cap,,0,0,96,,{\c&HE7F1F6&}"He {\c&HE7F1F6&}hasn't {\c&HE7F1F6&}been {\c&H4AB0E8&}sleeping.
+Dialogue: 0,0:04:16.07,0:04:16.28,Cap,,0,0,96,,{\fscx92\fscy92\t(0,120,\fscx100\fscy100)}{\c&H4AB0E8&}He {\c&HE7F1F6&}keeps {\c&HE7F1F6&}having
+Dialogue: 0,0:04:16.28,0:04:16.90,Cap,,0,0,96,,{\c&HE7F1F6&}He {\c&H4AB0E8&}keeps {\c&HE7F1F6&}having
+Dialogue: 0,0:04:16.90,0:04:17.18,Cap,,0,0,96,,{\c&HE7F1F6&}He {\c&HE7F1F6&}keeps {\c&H4AB0E8&}having
+Dialogue: 0,0:04:17.18,0:04:17.43,Cap,,0,0,96,,{\fscx92\fscy92\t(0,120,\fscx100\fscy100)}{\c&H4AB0E8&}the {\c&HE7F1F6&}same {\c&HE7F1F6&}dream.
+Dialogue: 0,0:04:17.43,0:04:17.68,Cap,,0,0,96,,{\c&HE7F1F6&}the {\c&H4AB0E8&}same {\c&HE7F1F6&}dream.
+Dialogue: 0,0:04:17.68,0:04:17.92,Cap,,0,0,96,,{\c&HE7F1F6&}the {\c&HE7F1F6&}same {\c&H4AB0E8&}dream.
+Dialogue: 0,0:04:17.92,0:04:18.08,Cap,,0,0,96,,{\fscx92\fscy92\t(0,120,\fscx100\fscy100)}{\c&H4AB0E8&}A {\c&HE7F1F6&}cave,
+Dialogue: 0,0:04:18.08,0:04:18.74,Cap,,0,0,96,,{\c&HE7F1F6&}A {\c&H4AB0E8&}cave,
+Dialogue: 0,0:04:18.74,0:04:19.03,Cap,,0,0,96,,{\fscx92\fscy92\t(0,120,\fscx100\fscy100)}{\c&H4AB0E8&}with {\c&HE7F1F6&}paintings {\c&HE7F1F6&}on
+Dialogue: 0,0:04:19.03,0:04:19.75,Cap,,0,0,96,,{\c&HE7F1F6&}with {\c&H4AB0E8&}paintings {\c&HE7F1F6&}on
+Dialogue: 0,0:04:19.75,0:04:19.86,Cap,,0,0,96,,{\c&HE7F1F6&}with {\c&HE7F1F6&}paintings {\c&H4AB0E8&}on
+Dialogue: 0,0:04:19.86,0:04:20.11,Cap,,0,0,96,,{\fscx92\fscy92\t(0,120,\fscx100\fscy100)}{\c&H4AB0E8&}the {\c&HE7F1F6&}walls."
+Dialogue: 0,0:04:20.11,0:04:20.35,Cap,,0,0,96,,{\c&HE7F1F6&}the {\c&H4AB0E8&}walls."
+Dialogue: 0,0:04:20.35,0:04:20.60,Cap,,0,0,96,,{\fscx92\fscy92\t(0,120,\fscx100\fscy100)}{\c&H4AB0E8&}She {\c&HE7F1F6&}laughs {\c&HE7F1F6&}a {\c&HE7F1F6&}little.
+Dialogue: 0,0:04:20.60,0:04:21.42,Cap,,0,0,96,,{\c&HE7F1F6&}She {\c&H4AB0E8&}laughs {\c&HE7F1F6&}a {\c&HE7F1F6&}little.
+Dialogue: 0,0:04:21.42,0:04:21.54,Cap,,0,0,96,,{\c&HE7F1F6&}She {\c&HE7F1F6&}laughs {\c&H4AB0E8&}a {\c&HE7F1F6&}little.
+Dialogue: 0,0:04:21.54,0:04:21.82,Cap,,0,0,96,,{\c&HE7F1F6&}She {\c&HE7F1F6&}laughs {\c&HE7F1F6&}a {\c&H4AB0E8&}little.
+Dialogue: 0,0:04:21.82,0:04:22.02,Cap,,0,0,96,,{\fscx92\fscy92\t(0,120,\fscx100\fscy100)}{\c&H4AB0E8&}"He {\c&HE7F1F6&}says {\c&HE7F1F6&}it {\c&HE7F1F6&}feels
+Dialogue: 0,0:04:22.02,0:04:22.69,Cap,,0,0,96,,{\c&HE7F1F6&}"He {\c&H4AB0E8&}says {\c&HE7F1F6&}it {\c&HE7F1F6&}feels
+Dialogue: 0,0:04:22.69,0:04:22.85,Cap,,0,0,96,,{\c&HE7F1F6&}"He {\c&HE7F1F6&}says {\c&H4AB0E8&}it {\c&HE7F1F6&}feels
+Dialogue: 0,0:04:22.85,0:04:23.09,Cap,,0,0,96,,{\c&HE7F1F6&}"He {\c&HE7F1F6&}says {\c&HE7F1F6&}it {\c&H4AB0E8&}feels
+Dialogue: 0,0:04:23.09,0:04:23.38,Cap,,0,0,96,,{\fscx92\fscy92\t(0,120,\fscx100\fscy100)}{\c&H4AB0E8&}like {\c&HE7F1F6&}someone {\c&HE7F1F6&}is {\c&HE7F1F6&}trying
+Dialogue: 0,0:04:23.38,0:04:23.76,Cap,,0,0,96,,{\c&HE7F1F6&}like {\c&H4AB0E8&}someone {\c&HE7F1F6&}is {\c&HE7F1F6&}trying
+Dialogue: 0,0:04:23.76,0:04:23.92,Cap,,0,0,96,,{\c&HE7F1F6&}like {\c&HE7F1F6&}someone {\c&H4AB0E8&}is {\c&HE7F1F6&}trying
+Dialogue: 0,0:04:23.92,0:04:24.20,Cap,,0,0,96,,{\c&HE7F1F6&}like {\c&HE7F1F6&}someone {\c&HE7F1F6&}is {\c&H4AB0E8&}trying
+Dialogue: 0,0:04:24.20,0:04:24.40,Cap,,0,0,96,,{\fscx92\fscy92\t(0,120,\fscx100\fscy100)}{\c&H4AB0E8&}to {\c&HE7F1F6&}tell {\c&HE7F1F6&}him {\c&HE7F1F6&}something."
+Dialogue: 0,0:04:24.40,0:04:24.65,Cap,,0,0,96,,{\c&HE7F1F6&}to {\c&H4AB0E8&}tell {\c&HE7F1F6&}him {\c&HE7F1F6&}something."
+Dialogue: 0,0:04:24.65,0:04:24.85,Cap,,0,0,96,,{\c&HE7F1F6&}to {\c&HE7F1F6&}tell {\c&H4AB0E8&}him {\c&HE7F1F6&}something."
+Dialogue: 0,0:04:24.85,0:04:25.80,Cap,,0,0,96,,{\c&HE7F1F6&}to {\c&HE7F1F6&}tell {\c&HE7F1F6&}him {\c&H4AB0E8&}something."
+Dialogue: 0,0:04:25.80,0:04:26.09,Cap,,0,0,96,,{\fscx92\fscy92\t(0,120,\fscx100\fscy100)}{\c&H4AB0E8&}Your {\c&HE7F1F6&}fork {\c&HE7F1F6&}stops {\c&HE7F1F6&}halfway
+Dialogue: 0,0:04:26.09,0:04:26.34,Cap,,0,0,96,,{\c&HE7F1F6&}Your {\c&H4AB0E8&}fork {\c&HE7F1F6&}stops {\c&HE7F1F6&}halfway
+Dialogue: 0,0:04:26.34,0:04:26.63,Cap,,0,0,96,,{\c&HE7F1F6&}Your {\c&HE7F1F6&}fork {\c&H4AB0E8&}stops {\c&HE7F1F6&}halfway
+Dialogue: 0,0:04:26.63,0:04:26.95,Cap,,0,0,96,,{\c&HE7F1F6&}Your {\c&HE7F1F6&}fork {\c&HE7F1F6&}stops {\c&H4AB0E8&}halfway
+Dialogue: 0,0:04:26.95,0:04:27.16,Cap,,0,0,96,,{\fscx92\fscy92\t(0,120,\fscx100\fscy100)}{\c&H4AB0E8&}to {\c&HE7F1F6&}your {\c&HE7F1F6&}mouth.
+Dialogue: 0,0:04:27.16,0:04:27.40,Cap,,0,0,96,,{\c&HE7F1F6&}to {\c&H4AB0E8&}your {\c&HE7F1F6&}mouth.
+Dialogue: 0,0:04:27.40,0:04:27.94,Cap,,0,0,96,,{\c&HE7F1F6&}to {\c&HE7F1F6&}your {\c&H4AB0E8&}mouth.
+Dialogue: 0,0:04:28.35,0:04:28.65,Cap,,0,0,96,,{\fscx92\fscy92\t(0,120,\fscx100\fscy100)}{\c&H4AB0E8&}That {\c&HE7F1F6&}night,
+Dialogue: 0,0:04:28.65,0:04:28.89,Cap,,0,0,96,,{\c&HE7F1F6&}That {\c&H4AB0E8&}night,
+Dialogue: 0,0:04:28.89,0:04:29.39,Cap,,0,0,96,,{\fscx92\fscy92\t(0,120,\fscx100\fscy100)}{\c&H4AB0E8&}the {\c&HE7F1F6&}whole {\c&HE7F1F6&}country {\c&HE7F1F6&}is
+Dialogue: 0,0:04:29.39,0:04:29.68,Cap,,0,0,96,,{\c&HE7F1F6&}the {\c&H4AB0E8&}whole {\c&HE7F1F6&}country {\c&HE7F1F6&}is
+Dialogue: 0,0:04:29.68,0:04:30.06,Cap,,0,0,96,,{\c&HE7F1F6&}the {\c&HE7F1F6&}whole {\c&H4AB0E8&}country {\c&HE7F1F6&}is
+Dialogue: 0,0:04:30.06,0:04:30.17,Cap,,0,0,96,,{\c&HE7F1F6&}the {\c&HE7F1F6&}whole {\c&HE7F1F6&}country {\c&H4AB0E8&}is
+Dialogue: 0,0:04:30.17,0:04:30.64,Cap,,0,0,96,,{\fscx92\fscy92\t(0,120,\fscx100\fscy100)}{\c&H4AB0E8&}watching {\c&HE7F1F6&}the {\c&HE7F1F6&}same {\c&HE7F1F6&}thing.
+Dialogue: 0,0:04:30.64,0:04:30.85,Cap,,0,0,96,,{\c&HE7F1F6&}watching {\c&H4AB0E8&}the {\c&HE7F1F6&}same {\c&HE7F1F6&}thing.
+Dialogue: 0,0:04:30.85,0:04:31.09,Cap,,0,0,96,,{\c&HE7F1F6&}watching {\c&HE7F1F6&}the {\c&H4AB0E8&}same {\c&HE7F1F6&}thing.
+Dialogue: 0,0:04:31.09,0:04:31.33,Cap,,0,0,96,,{\c&HE7F1F6&}watching {\c&HE7F1F6&}the {\c&HE7F1F6&}same {\c&H4AB0E8&}thing.
+Dialogue: 0,0:04:31.33,0:04:32.19,Cap,,0,0,96,,{\fscx92\fscy92\t(0,120,\fscx100\fscy100)}{\c&H4AB0E8&}Game {\c&HE7F1F6&}Seven {\c&HE7F1F6&}of
+Dialogue: 0,0:04:32.19,0:04:32.48,Cap,,0,0,96,,{\c&HE7F1F6&}Game {\c&H4AB0E8&}Seven {\c&HE7F1F6&}of
+Dialogue: 0,0:04:32.48,0:04:32.59,Cap,,0,0,96,,{\c&HE7F1F6&}Game {\c&HE7F1F6&}Seven {\c&H4AB0E8&}of
+Dialogue: 0,0:04:32.59,0:04:32.84,Cap,,0,0,96,,{\fscx92\fscy92\t(0,120,\fscx100\fscy100)}{\c&H4AB0E8&}the {\c&HE7F1F6&}World {\c&HE7F1F6&}Series.
+Dialogue: 0,0:04:32.84,0:04:33.13,Cap,,0,0,96,,{\c&HE7F1F6&}the {\c&H4AB0E8&}World {\c&HE7F1F6&}Series.
+Dialogue: 0,0:04:33.13,0:04:33.42,Cap,,0,0,96,,{\c&HE7F1F6&}the {\c&HE7F1F6&}World {\c&H4AB0E8&}Series.
+Dialogue: 0,0:04:33.42,0:04:33.67,Cap,,0,0,96,,{\fscx92\fscy92\t(0,120,\fscx100\fscy100)}{\c&H4AB0E8&}The {\c&HE7F1F6&}Chicago {\c&HE7F1F6&}Cubs
+Dialogue: 0,0:04:33.67,0:04:34.54,Cap,,0,0,96,,{\c&HE7F1F6&}The {\c&H4AB0E8&}Chicago {\c&HE7F1F6&}Cubs
+Dialogue: 0,0:04:34.54,0:04:34.74,Cap,,0,0,96,,{\c&HE7F1F6&}The {\c&HE7F1F6&}Chicago {\c&H4AB0E8&}Cubs
+Dialogue: 0,0:04:34.74,0:04:35.17,Cap,,0,0,96,,{\fscx92\fscy92\t(0,120,\fscx100\fscy100)}{\c&H4AB0E8&}against {\c&HE7F1F6&}Cleveland.
+Dialogue: 0,0:04:35.17,0:04:35.59,Cap,,0,0,96,,{\c&HE7F1F6&}against {\c&H4AB0E8&}Cleveland.
+Dialogue: 0,0:04:35.59,0:04:35.84,Cap,,0,0,96,,{\fscx92\fscy92\t(0,120,\fscx100\fscy100)}{\c&H4AB0E8&}The {\c&HE7F1F6&}Cubs {\c&HE7F1F6&}haven't {\c&HE7F1F6&}won
+Dialogue: 0,0:04:35.84,0:04:36.09,Cap,,0,0,96,,{\c&HE7F1F6&}The {\c&H4AB0E8&}Cubs {\c&HE7F1F6&}haven't {\c&HE7F1F6&}won
+Dialogue: 0,0:04:36.09,0:04:37.04,Cap,,0,0,96,,{\c&HE7F1F6&}The {\c&HE7F1F6&}Cubs {\c&H4AB0E8&}haven't {\c&HE7F1F6&}won
+Dialogue: 0,0:04:37.04,0:04:37.19,Cap,,0,0,96,,{\c&HE7F1F6&}The {\c&HE7F1F6&}Cubs {\c&HE7F1F6&}haven't {\c&H4AB0E8&}won
+Dialogue: 0,0:04:37.19,0:04:37.40,Cap,,0,0,96,,{\fscx92\fscy92\t(0,120,\fscx100\fscy100)}{\c&H4AB0E8&}it {\c&HE7F1F6&}all {\c&HE7F1F6&}in {\c&HE7F1F6&}a
+Dialogue: 0,0:04:37.40,0:04:37.60,Cap,,0,0,96,,{\c&HE7F1F6&}it {\c&H4AB0E8&}all {\c&HE7F1F6&}in {\c&HE7F1F6&}a
+Dialogue: 0,0:04:37.60,0:04:37.76,Cap,,0,0,96,,{\c&HE7F1F6&}it {\c&HE7F1F6&}all {\c&H4AB0E8&}in {\c&HE7F1F6&}a
+Dialogue: 0,0:04:37.76,0:04:37.82,Cap,,0,0,96,,{\c&HE7F1F6&}it {\c&HE7F1F6&}all {\c&HE7F1F6&}in {\c&H4AB0E8&}a
+Dialogue: 0,0:04:37.82,0:04:38.25,Cap,,0,0,96,,{\fscx92\fscy92\t(0,120,\fscx100\fscy100)}{\c&H4AB0E8&}hundred {\c&HE7F1F6&}and {\c&HE7F1F6&}eight {\c&HE7F1F6&}years.
+Dialogue: 0,0:04:38.25,0:04:38.46,Cap,,0,0,96,,{\c&HE7F1F6&}hundred {\c&H4AB0E8&}and {\c&HE7F1F6&}eight {\c&HE7F1F6&}years.
+Dialogue: 0,0:04:38.46,0:04:38.75,Cap,,0,0,96,,{\c&HE7F1F6&}hundred {\c&HE7F1F6&}and {\c&H4AB0E8&}eight {\c&HE7F1F6&}years.
+Dialogue: 0,0:04:38.75,0:04:38.99,Cap,,0,0,96,,{\c&HE7F1F6&}hundred {\c&HE7F1F6&}and {\c&HE7F1F6&}eight {\c&H4AB0E8&}years.
+Dialogue: 0,0:04:38.99,0:04:39.29,Cap,,0,0,96,,{\fscx92\fscy92\t(0,120,\fscx100\fscy100)}{\c&H4AB0E8&}Your {\c&HE7F1F6&}dad {\c&HE7F1F6&}loves {\c&HE7F1F6&}baseball.
+Dialogue: 0,0:04:39.29,0:04:39.49,Cap,,0,0,96,,{\c&HE7F1F6&}Your {\c&H4AB0E8&}dad {\c&HE7F1F6&}loves {\c&HE7F1F6&}baseball.
+Dialogue: 0,0:04:39.49,0:04:39.78,Cap,,0,0,96,,{\c&HE7F1F6&}Your {\c&HE7F1F6&}dad {\c&H4AB0E8&}loves {\c&HE7F1F6&}baseball.
+Dialogue: 0,0:04:39.78,0:04:40.72,Cap,,0,0,96,,{\c&HE7F1F6&}Your {\c&HE7F1F6&}dad {\c&HE7F1F6&}loves {\c&H4AB0E8&}baseball.
+Dialogue: 0,0:04:40.72,0:04:40.97,Cap,,0,0,96,,{\fscx92\fscy92\t(0,120,\fscx100\fscy100)}{\c&H4AB0E8&}He's {\c&HE7F1F6&}on {\c&HE7F1F6&}the
+Dialogue: 0,0:04:40.97,0:04:41.13,Cap,,0,0,96,,{\c&HE7F1F6&}He's {\c&H4AB0E8&}on {\c&HE7F1F6&}the
+Dialogue: 0,0:04:41.13,0:04:41.28,Cap,,0,0,96,,{\c&HE7F1F6&}He's {\c&HE7F1F6&}on {\c&H4AB0E8&}the
+Dialogue: 0,0:04:41.28,0:04:41.62,Cap,,0,0,96,,{\fscx92\fscy92\t(0,120,\fscx100\fscy100)}{\c&H4AB0E8&}couch {\c&HE7F1F6&}with {\c&HE7F1F6&}a
+Dialogue: 0,0:04:41.62,0:04:42.36,Cap,,0,0,96,,{\c&HE7F1F6&}couch {\c&H4AB0E8&}with {\c&HE7F1F6&}a
+Dialogue: 0,0:04:42.36,0:04:42.42,Cap,,0,0,96,,{\c&HE7F1F6&}couch {\c&HE7F1F6&}with {\c&H4AB0E8&}a
+Dialogue: 0,0:04:42.42,0:04:42.72,Cap,,0,0,96,,{\fscx92\fscy92\t(0,120,\fscx100\fscy100)}{\c&H4AB0E8&}bowl {\c&HE7F1F6&}of {\c&HE7F1F6&}popcorn,
+Dialogue: 0,0:04:42.72,0:04:42.87,Cap,,0,0,96,,{\c&HE7F1F6&}bowl {\c&H4AB0E8&}of {\c&HE7F1F6&}popcorn,
+Dialogue: 0,0:04:42.87,0:04:43.21,Cap,,0,0,96,,{\c&HE7F1F6&}bowl {\c&HE7F1F6&}of {\c&H4AB0E8&}popcorn,
+Dialogue: 0,0:04:43.21,0:04:43.77,Cap,,0,0,96,,{\fscx92\fscy92\t(0,120,\fscx100\fscy100)}{\c&H4AB0E8&}pretending {\c&HE7F1F6&}everything {\c&HE7F1F6&}is {\c&HE7F1F6&}fine.
+Dialogue: 0,0:04:43.77,0:04:44.29,Cap,,0,0,96,,{\c&HE7F1F6&}pretending {\c&H4AB0E8&}everything {\c&HE7F1F6&}is {\c&HE7F1F6&}fine.
+Dialogue: 0,0:04:44.29,0:04:44.44,Cap,,0,0,96,,{\c&HE7F1F6&}pretending {\c&HE7F1F6&}everything {\c&H4AB0E8&}is {\c&HE7F1F6&}fine.
+Dialogue: 0,0:04:44.44,0:04:44.64,Cap,,0,0,96,,{\c&HE7F1F6&}pretending {\c&HE7F1F6&}everything {\c&HE7F1F6&}is {\c&H4AB0E8&}fine.
+Dialogue: 0,0:04:44.64,0:04:44.85,Cap,,0,0,96,,{\fscx92\fscy92\t(0,120,\fscx100\fscy100)}{\c&H4AB0E8&}So {\c&HE7F1F6&}you {\c&HE7F1F6&}sit {\c&HE7F1F6&}next
+Dialogue: 0,0:04:44.85,0:04:45.05,Cap,,0,0,96,,{\c&HE7F1F6&}So {\c&H4AB0E8&}you {\c&HE7F1F6&}sit {\c&HE7F1F6&}next
+Dialogue: 0,0:04:45.05,0:04:45.25,Cap,,0,0,96,,{\c&HE7F1F6&}So {\c&HE7F1F6&}you {\c&H4AB0E8&}sit {\c&HE7F1F6&}next
+Dialogue: 0,0:04:45.25,0:04:46.03,Cap,,0,0,96,,{\c&HE7F1F6&}So {\c&HE7F1F6&}you {\c&HE7F1F6&}sit {\c&H4AB0E8&}next
+Dialogue: 0,0:04:46.03,0:04:46.24,Cap,,0,0,96,,{\fscx92\fscy92\t(0,120,\fscx100\fscy100)}{\c&H4AB0E8&}to {\c&HE7F1F6&}him {\c&HE7F1F6&}and {\c&HE7F1F6&}say,
+Dialogue: 0,0:04:46.24,0:04:46.44,Cap,,0,0,96,,{\c&HE7F1F6&}to {\c&H4AB0E8&}him {\c&HE7F1F6&}and {\c&HE7F1F6&}say,
+Dialogue: 0,0:04:46.44,0:04:46.64,Cap,,0,0,96,,{\c&HE7F1F6&}to {\c&HE7F1F6&}him {\c&H4AB0E8&}and {\c&HE7F1F6&}say,
+Dialogue: 0,0:04:46.64,0:04:46.79,Cap,,0,0,96,,{\c&HE7F1F6&}to {\c&HE7F1F6&}him {\c&HE7F1F6&}and {\c&H4AB0E8&}say,
+Dialogue: 0,0:04:46.79,0:04:47.09,Cap,,0,0,96,,{\fscx92\fscy92\t(0,120,\fscx100\fscy100)}{\c&H4AB0E8&}very {\c&HE7F1F6&}calmly,
+Dialogue: 0,0:04:47.09,0:04:47.37,Cap,,0,0,96,,{\c&HE7F1F6&}very {\c&H4AB0E8&}calmly,
+Dialogue: 0,0:04:47.37,0:04:47.86,Cap,,0,0,96,,{\fscx92\fscy92\t(0,120,\fscx100\fscy100)}{\c&H4AB0E8&}"It {\c&HE7F1F6&}goes {\c&HE7F1F6&}to
+Dialogue: 0,0:04:47.86,0:04:48.10,Cap,,0,0,96,,{\c&HE7F1F6&}"It {\c&H4AB0E8&}goes {\c&HE7F1F6&}to
+Dialogue: 0,0:04:48.10,0:04:48.21,Cap,,0,0,96,,{\c&HE7F1F6&}"It {\c&HE7F1F6&}goes {\c&H4AB0E8&}to
+Dialogue: 0,0:04:48.21,0:04:49.11,Cap,,0,0,96,,{\fscx92\fscy92\t(0,120,\fscx100\fscy100)}{\c&H4AB0E8&}extra {\c&HE7F1F6&}innings.
+Dialogue: 0,0:04:49.11,0:04:49.44,Cap,,0,0,96,,{\c&HE7F1F6&}extra {\c&H4AB0E8&}innings.
+Dialogue: 0,0:04:49.44,0:04:49.83,Cap,,0,0,96,,{\fscx92\fscy92\t(0,120,\fscx100\fscy100)}{\c&H4AB0E8&}There's {\c&HE7F1F6&}a {\c&HE7F1F6&}rain {\c&HE7F1F6&}delay.
+Dialogue: 0,0:04:49.83,0:04:49.94,Cap,,0,0,96,,{\c&HE7F1F6&}There's {\c&H4AB0E8&}a {\c&HE7F1F6&}rain {\c&HE7F1F6&}delay.
+Dialogue: 0,0:04:49.94,0:04:50.19,Cap,,0,0,96,,{\c&HE7F1F6&}There's {\c&HE7F1F6&}a {\c&H4AB0E8&}rain {\c&HE7F1F6&}delay.
+Dialogue: 0,0:04:50.19,0:04:50.82,Cap,,0,0,96,,{\c&HE7F1F6&}There's {\c&HE7F1F6&}a {\c&HE7F1F6&}rain {\c&H4AB0E8&}delay.
+Dialogue: 0,0:04:50.82,0:04:51.08,Cap,,0,0,96,,{\fscx92\fscy92\t(0,120,\fscx100\fscy100)}{\c&H4AB0E8&}The {\c&HE7F1F6&}Cubs {\c&HE7F1F6&}win,
+Dialogue: 0,0:04:51.08,0:04:51.32,Cap,,0,0,96,,{\c&HE7F1F6&}The {\c&H4AB0E8&}Cubs {\c&HE7F1F6&}win,
+Dialogue: 0,0:04:51.32,0:04:52.04,Cap,,0,0,96,,{\c&HE7F1F6&}The {\c&HE7F1F6&}Cubs {\c&H4AB0E8&}win,
+Dialogue: 0,0:04:52.04,0:04:52.38,Cap,,0,0,96,,{\fscx92\fscy92\t(0,120,\fscx100\fscy100)}{\c&H4AB0E8&}eight {\c&HE7F1F6&}to {\c&HE7F1F6&}seven."
+Dialogue: 0,0:04:52.38,0:04:52.54,Cap,,0,0,96,,{\c&HE7F1F6&}eight {\c&H4AB0E8&}to {\c&HE7F1F6&}seven."
+Dialogue: 0,0:04:52.54,0:04:53.15,Cap,,0,0,96,,{\c&HE7F1F6&}eight {\c&HE7F1F6&}to {\c&H4AB0E8&}seven."
+Dialogue: 0,0:04:53.15,0:04:53.36,Cap,,0,0,96,,{\fscx92\fscy92\t(0,120,\fscx100\fscy100)}{\c&H4AB0E8&}He {\c&HE7F1F6&}smiles.
+Dialogue: 0,0:04:53.36,0:04:53.94,Cap,,0,0,96,,{\c&HE7F1F6&}He {\c&H4AB0E8&}smiles.
+Dialogue: 0,0:04:54.23,0:04:54.45,Cap,,0,0,96,,{\fscx92\fscy92\t(0,120,\fscx100\fscy100)}{\c&HC8D6A9&}Oh {\c&HE7F1F6&}yeah?
+Dialogue: 0,0:04:54.45,0:04:54.66,Cap,,0,0,96,,{\c&HE7F1F6&}Oh {\c&HC8D6A9&}yeah?
+Dialogue: 0,0:04:54.66,0:04:55.28,Cap,,0,0,96,,{\fscx92\fscy92\t(0,120,\fscx100\fscy100)}{\c&HC8D6A9&}You {\c&HE7F1F6&}a {\c&HE7F1F6&}fortune
+Dialogue: 0,0:04:55.28,0:04:55.40,Cap,,0,0,96,,{\c&HE7F1F6&}You {\c&HC8D6A9&}a {\c&HE7F1F6&}fortune
+Dialogue: 0,0:04:55.40,0:04:55.76,Cap,,0,0,96,,{\c&HE7F1F6&}You {\c&HE7F1F6&}a {\c&HC8D6A9&}fortune
+Dialogue: 0,0:04:55.76,0:04:56.17,Cap,,0,0,96,,{\fscx92\fscy92\t(0,120,\fscx100\fscy100)}{\c&HC8D6A9&}teller {\c&HE7F1F6&}now?
+Dialogue: 0,0:04:56.17,0:04:56.64,Cap,,0,0,96,,{\c&HE7F1F6&}teller {\c&HC8D6A9&}now?
+Dialogue: 0,0:04:57.03,0:04:57.28,Cap,,0,0,96,,{\fscx92\fscy92\t(0,120,\fscx100\fscy100)}{\c&H4AB0E8&}The {\c&HE7F1F6&}game {\c&HE7F1F6&}is {\c&HE7F1F6&}tied
+Dialogue: 0,0:04:57.28,0:04:57.54,Cap,,0,0,96,,{\c&HE7F1F6&}The {\c&H4AB0E8&}game {\c&HE7F1F6&}is {\c&HE7F1F6&}tied
+Dialogue: 0,0:04:57.54,0:04:58.20,Cap,,0,0,96,,{\c&HE7F1F6&}The {\c&HE7F1F6&}game {\c&H4AB0E8&}is {\c&HE7F1F6&}tied
+Dialogue: 0,0:04:58.20,0:04:58.40,Cap,,0,0,96,,{\c&HE7F1F6&}The {\c&HE7F1F6&}game {\c&HE7F1F6&}is {\c&H4AB0E8&}tied
+Dialogue: 0,0:04:58.40,0:04:58.75,Cap,,0,0,96,,{\fscx92\fscy92\t(0,120,\fscx100\fscy100)}{\c&H4AB0E8&}after {\c&HE7F1F6&}nine {\c&HE7F1F6&}innings.
+Dialogue: 0,0:04:58.75,0:04:59.00,Cap,,0,0,96,,{\c&HE7F1F6&}after {\c&H4AB0E8&}nine {\c&HE7F1F6&}innings.
+Dialogue: 0,0:04:59.00,0:04:59.34,Cap,,0,0,96,,{\c&HE7F1F6&}after {\c&HE7F1F6&}nine {\c&H4AB0E8&}innings.
+Dialogue: 0,0:04:59.34,0:04:59.55,Cap,,0,0,96,,{\fscx92\fscy92\t(0,120,\fscx100\fscy100)}{\c&H4AB0E8&}He {\c&HE7F1F6&}stops {\c&HE7F1F6&}smiling.
+Dialogue: 0,0:04:59.55,0:04:59.85,Cap,,0,0,96,,{\c&HE7F1F6&}He {\c&H4AB0E8&}stops {\c&HE7F1F6&}smiling.
+Dialogue: 0,0:04:59.85,0:05:00.19,Cap,,0,0,96,,{\c&HE7F1F6&}He {\c&HE7F1F6&}stops {\c&H4AB0E8&}smiling.
+Dialogue: 0,0:05:00.19,0:05:01.06,Cap,,0,0,96,,{\fscx92\fscy92\t(0,120,\fscx100\fscy100)}{\c&H4AB0E8&}Then {\c&HE7F1F6&}it {\c&HE7F1F6&}starts
+Dialogue: 0,0:05:01.06,0:05:01.22,Cap,,0,0,96,,{\c&HE7F1F6&}Then {\c&H4AB0E8&}it {\c&HE7F1F6&}starts
+Dialogue: 0,0:05:01.22,0:05:01.51,Cap,,0,0,96,,{\c&HE7F1F6&}Then {\c&HE7F1F6&}it {\c&H4AB0E8&}starts
+Dialogue: 0,0:05:01.51,0:05:01.72,Cap,,0,0,96,,{\fscx92\fscy92\t(0,120,\fscx100\fscy100)}{\c&H4AB0E8&}to {\c&HE7F1F6&}rain,
+Dialogue: 0,0:05:01.72,0:05:02.48,Cap,,0,0,96,,{\c&HE7F1F6&}to {\c&H4AB0E8&}rain,
+Dialogue: 0,0:05:02.48,0:05:02.74,Cap,,0,0,96,,{\fscx92\fscy92\t(0,120,\fscx100\fscy100)}{\c&H4AB0E8&}and {\c&HE7F1F6&}the {\c&HE7F1F6&}game {\c&HE7F1F6&}stops.
+Dialogue: 0,0:05:02.74,0:05:02.94,Cap,,0,0,96,,{\c&HE7F1F6&}and {\c&H4AB0E8&}the {\c&HE7F1F6&}game {\c&HE7F1F6&}stops.
+Dialogue: 0,0:05:02.94,0:05:03.19,Cap,,0,0,96,,{\c&HE7F1F6&}and {\c&HE7F1F6&}the {\c&H4AB0E8&}game {\c&HE7F1F6&}stops.
+Dialogue: 0,0:05:03.19,0:05:03.44,Cap,,0,0,96,,{\c&HE7F1F6&}and {\c&HE7F1F6&}the {\c&HE7F1F6&}game {\c&H4AB0E8&}stops.
+Dialogue: 0,0:05:03.44,0:05:04.04,Cap,,0,0,96,,{\fscx92\fscy92\t(0,120,\fscx100\fscy100)}{\c&H4AB0E8&}Rain {\c&HE7F1F6&}delay.
+Dialogue: 0,0:05:04.04,0:05:04.28,Cap,,0,0,96,,{\c&HE7F1F6&}Rain {\c&H4AB0E8&}delay.
+Dialogue: 0,0:05:04.28,0:05:04.50,Cap,,0,0,96,,{\fscx92\fscy92\t(0,120,\fscx100\fscy100)}{\c&H4AB0E8&}He {\c&HE7F1F6&}puts {\c&HE7F1F6&}the
+Dialogue: 0,0:05:04.50,0:05:04.75,Cap,,0,0,96,,{\c&HE7F1F6&}He {\c&H4AB0E8&}puts {\c&HE7F1F6&}the
+Dialogue: 0,0:05:04.75,0:05:05.43,Cap,,0,0,96,,{\c&HE7F1F6&}He {\c&HE7F1F6&}puts {\c&H4AB0E8&}the
+Dialogue: 0,0:05:05.43,0:05:05.87,Cap,,0,0,96,,{\fscx92\fscy92\t(0,120,\fscx100\fscy100)}{\c&H4AB0E8&}popcorn {\c&HE7F1F6&}down.
+Dialogue: 0,0:05:05.87,0:05:06.68,Cap,,0,0,96,,{\c&HE7F1F6&}popcorn {\c&H4AB0E8&}down.
+Dialogue: 0,0:05:06.68,0:05:07.03,Cap,,0,0,96,,{\fscx92\fscy92\t(0,120,\fscx100\fscy100)}{\c&H4AB0E8&}Eight {\c&HE7F1F6&}to {\c&HE7F1F6&}seven.
+Dialogue: 0,0:05:07.03,0:05:07.19,Cap,,0,0,96,,{\c&HE7F1F6&}Eight {\c&H4AB0E8&}to {\c&HE7F1F6&}seven.
+Dialogue: 0,0:05:07.19,0:05:07.44,Cap,,0,0,96,,{\c&HE7F1F6&}Eight {\c&HE7F1F6&}to {\c&H4AB0E8&}seven.
+Dialogue: 0,0:05:07.44,0:05:08.33,Cap,,0,0,96,,{\fscx92\fscy92\t(0,120,\fscx100\fscy100)}{\c&H4AB0E8&}Cubs {\c&HE7F1F6&}win.
+Dialogue: 0,0:05:08.33,0:05:08.49,Cap,,0,0,96,,{\c&HE7F1F6&}Cubs {\c&H4AB0E8&}win.
+Dialogue: 0,0:05:08.49,0:05:08.97,Cap,,0,0,300,,{\fscx92\fscy92\t(0,120,\fscx100\fscy100)}{\c&H4AB0E8&}Everyone {\c&HE7F1F6&}in {\c&HE7F1F6&}the
+Dialogue: 0,0:05:08.97,0:05:09.54,Cap,,0,0,300,,{\c&HE7F1F6&}Everyone {\c&H4AB0E8&}in {\c&HE7F1F6&}the
+Dialogue: 0,0:05:09.54,0:05:09.69,Cap,,0,0,300,,{\c&HE7F1F6&}Everyone {\c&HE7F1F6&}in {\c&H4AB0E8&}the
+Dialogue: 0,0:05:09.69,0:05:10.71,Cap,,0,0,300,,{\fscx92\fscy92\t(0,120,\fscx100\fscy100)}{\c&H4AB0E8&}country {\c&HE7F1F6&}is {\c&HE7F1F6&}screaming.
+Dialogue: 0,0:05:10.71,0:05:10.88,Cap,,0,0,300,,{\c&HE7F1F6&}country {\c&H4AB0E8&}is {\c&HE7F1F6&}screaming.
+Dialogue: 0,0:05:10.88,0:05:11.31,Cap,,0,0,300,,{\c&HE7F1F6&}country {\c&HE7F1F6&}is {\c&H4AB0E8&}screaming.
+Dialogue: 0,0:05:11.31,0:05:11.61,Cap,,0,0,300,,{\fscx92\fscy92\t(0,120,\fscx100\fscy100)}{\c&H4AB0E8&}Your {\c&HE7F1F6&}dad {\c&HE7F1F6&}isn't.
+Dialogue: 0,0:05:11.61,0:05:11.81,Cap,,0,0,300,,{\c&HE7F1F6&}Your {\c&H4AB0E8&}dad {\c&HE7F1F6&}isn't.
+Dialogue: 0,0:05:11.81,0:05:12.02,Cap,,0,0,300,,{\c&HE7F1F6&}Your {\c&HE7F1F6&}dad {\c&H4AB0E8&}isn't.
+Dialogue: 0,0:05:12.02,0:05:12.27,Cap,,0,0,300,,{\fscx92\fscy92\t(0,120,\fscx100\fscy100)}{\c&H4AB0E8&}He's {\c&HE7F1F6&}staring {\c&HE7F1F6&}at {\c&HE7F1F6&}you
+Dialogue: 0,0:05:12.27,0:05:12.66,Cap,,0,0,300,,{\c&HE7F1F6&}He's {\c&H4AB0E8&}staring {\c&HE7F1F6&}at {\c&HE7F1F6&}you
+Dialogue: 0,0:05:12.66,0:05:13.38,Cap,,0,0,300,,{\c&HE7F1F6&}He's {\c&HE7F1F6&}staring {\c&H4AB0E8&}at {\c&HE7F1F6&}you
+Dialogue: 0,0:05:13.38,0:05:13.54,Cap,,0,0,300,,{\c&HE7F1F6&}He's {\c&HE7F1F6&}staring {\c&HE7F1F6&}at {\c&H4AB0E8&}you
+Dialogue: 0,0:05:13.54,0:05:13.84,Cap,,0,0,96,,{\fscx92\fscy92\t(0,120,\fscx100\fscy100)}{\c&H4AB0E8&}like {\c&HE7F1F6&}he's {\c&HE7F1F6&}seeing {\c&HE7F1F6&}you
+Dialogue: 0,0:05:13.84,0:05:14.61,Cap,,0,0,96,,{\c&HE7F1F6&}like {\c&H4AB0E8&}he's {\c&HE7F1F6&}seeing {\c&HE7F1F6&}you
+Dialogue: 0,0:05:14.61,0:05:14.96,Cap,,0,0,96,,{\c&HE7F1F6&}like {\c&HE7F1F6&}he's {\c&H4AB0E8&}seeing {\c&HE7F1F6&}you
+Dialogue: 0,0:05:14.96,0:05:15.11,Cap,,0,0,96,,{\c&HE7F1F6&}like {\c&HE7F1F6&}he's {\c&HE7F1F6&}seeing {\c&H4AB0E8&}you
+Dialogue: 0,0:05:15.11,0:05:15.37,Cap,,0,0,96,,{\fscx92\fscy92\t(0,120,\fscx100\fscy100)}{\c&H4AB0E8&}for {\c&HE7F1F6&}the {\c&HE7F1F6&}first {\c&HE7F1F6&}time.
+Dialogue: 0,0:05:15.37,0:05:15.58,Cap,,0,0,96,,{\c&HE7F1F6&}for {\c&H4AB0E8&}the {\c&HE7F1F6&}first {\c&HE7F1F6&}time.
+Dialogue: 0,0:05:15.58,0:05:15.88,Cap,,0,0,96,,{\c&HE7F1F6&}for {\c&HE7F1F6&}the {\c&H4AB0E8&}first {\c&HE7F1F6&}time.
+Dialogue: 0,0:05:15.88,0:05:16.08,Cap,,0,0,96,,{\c&HE7F1F6&}for {\c&HE7F1F6&}the {\c&HE7F1F6&}first {\c&H4AB0E8&}time.
+Dialogue: 0,0:05:16.08,0:05:16.29,Cap,,0,0,96,,{\fscx92\fscy92\t(0,120,\fscx100\fscy100)}{\c&H4AB0E8&}At {\c&HE7F1F6&}eleven {\c&HE7F1F6&}forty,
+Dialogue: 0,0:05:16.29,0:05:16.63,Cap,,0,0,96,,{\c&HE7F1F6&}At {\c&H4AB0E8&}eleven {\c&HE7F1F6&}forty,
+Dialogue: 0,0:05:16.63,0:05:16.88,Cap,,0,0,96,,{\c&HE7F1F6&}At {\c&HE7F1F6&}eleven {\c&H4AB0E8&}forty,
+Dialogue: 0,0:05:16.88,0:05:17.81,Cap,,0,0,96,,{\fscx92\fscy92\t(0,120,\fscx100\fscy100)}{\c&H4AB0E8&}you {\c&HE7F1F6&}hear {\c&HE7F1F6&}the
+Dialogue: 0,0:05:17.81,0:05:18.06,Cap,,0,0,96,,{\c&HE7F1F6&}you {\c&H4AB0E8&}hear {\c&HE7F1F6&}the
+Dialogue: 0,0:05:18.06,0:05:18.22,Cap,,0,0,96,,{\c&HE7F1F6&}you {\c&HE7F1F6&}hear {\c&H4AB0E8&}the
+Dialogue: 0,0:05:18.22,0:05:18.61,Cap,,0,0,96,,{\fscx92\fscy92\t(0,120,\fscx100\fscy100)}{\c&H4AB0E8&}garage {\c&HE7F1F6&}door.
+Dialogue: 0,0:05:18.61,0:05:18.96,Cap,,0,0,96,,{\c&HE7F1F6&}garage {\c&H4AB0E8&}door.
+Dialogue: 0,0:05:18.96,0:05:19.17,Cap,,0,0,96,,{\fscx92\fscy92\t(0,120,\fscx100\fscy100)}{\c&H4AB0E8&}He {\c&HE7F1F6&}has {\c&HE7F1F6&}the {\c&HE7F1F6&}bag
+Dialogue: 0,0:05:19.17,0:05:19.38,Cap,,0,0,96,,{\c&HE7F1F6&}He {\c&H4AB0E8&}has {\c&HE7F1F6&}the {\c&HE7F1F6&}bag
+Dialogue: 0,0:05:19.38,0:05:19.58,Cap,,0,0,96,,{\c&HE7F1F6&}He {\c&HE7F1F6&}has {\c&H4AB0E8&}the {\c&HE7F1F6&}bag
+Dialogue: 0,0:05:19.58,0:05:19.74,Cap,,0,0,96,,{\c&HE7F1F6&}He {\c&HE7F1F6&}has {\c&HE7F1F6&}the {\c&H4AB0E8&}bag
+Dialogue: 0,0:05:19.74,0:05:20.51,Cap,,0,0,96,,{\fscx92\fscy92\t(0,120,\fscx100\fscy100)}{\c&H4AB0E8&}on {\c&HE7F1F6&}his {\c&HE7F1F6&}shoulder {\c&HE7F1F6&}and
+Dialogue: 0,0:05:20.51,0:05:20.72,Cap,,0,0,96,,{\c&HE7F1F6&}on {\c&H4AB0E8&}his {\c&HE7F1F6&}shoulder {\c&HE7F1F6&}and
+Dialogue: 0,0:05:20.72,0:05:21.15,Cap,,0,0,96,,{\c&HE7F1F6&}on {\c&HE7F1F6&}his {\c&H4AB0E8&}shoulder {\c&HE7F1F6&}and
+Dialogue: 0,0:05:21.15,0:05:21.31,Cap,,0,0,96,,{\c&HE7F1F6&}on {\c&HE7F1F6&}his {\c&HE7F1F6&}shoulder {\c&H4AB0E8&}and
+Dialogue: 0,0:05:21.31,0:05:21.57,Cap,,0,0,96,,{\fscx92\fscy92\t(0,120,\fscx100\fscy100)}{\c&H4AB0E8&}the {\c&HE7F1F6&}gray {\c&HE7F1F6&}jacket {\c&HE7F1F6&}on.
+Dialogue: 0,0:05:21.57,0:05:21.82,Cap,,0,0,96,,{\c&HE7F1F6&}the {\c&H4AB0E8&}gray {\c&HE7F1F6&}jacket {\c&HE7F1F6&}on.
+Dialogue: 0,0:05:21.82,0:05:22.16,Cap,,0,0,96,,{\c&HE7F1F6&}the {\c&HE7F1F6&}gray {\c&H4AB0E8&}jacket {\c&HE7F1F6&}on.
+Dialogue: 0,0:05:22.16,0:05:22.27,Cap,,0,0,96,,{\c&HE7F1F6&}the {\c&HE7F1F6&}gray {\c&HE7F1F6&}jacket {\c&H4AB0E8&}on.
+Dialogue: 0,0:05:22.27,0:05:22.53,Cap,,0,0,96,,{\fscx92\fscy92\t(0,120,\fscx100\fscy100)}{\c&H4AB0E8&}You {\c&HE7F1F6&}run {\c&HE7F1F6&}out {\c&HE7F1F6&}in
+Dialogue: 0,0:05:22.53,0:05:22.74,Cap,,0,0,96,,{\c&HE7F1F6&}You {\c&H4AB0E8&}run {\c&HE7F1F6&}out {\c&HE7F1F6&}in
+Dialogue: 0,0:05:22.74,0:05:23.51,Cap,,0,0,96,,{\c&HE7F1F6&}You {\c&HE7F1F6&}run {\c&H4AB0E8&}out {\c&HE7F1F6&}in
+Dialogue: 0,0:05:23.51,0:05:23.62,Cap,,0,0,96,,{\c&HE7F1F6&}You {\c&HE7F1F6&}run {\c&HE7F1F6&}out {\c&H4AB0E8&}in
+Dialogue: 0,0:05:23.62,0:05:23.92,Cap,,0,0,96,,{\fscx92\fscy92\t(0,120,\fscx100\fscy100)}{\c&H4AB0E8&}your {\c&HE7F1F6&}pajamas {\c&HE7F1F6&}and
+Dialogue: 0,0:05:23.92,0:05:24.31,Cap,,0,0,96,,{\c&HE7F1F6&}your {\c&H4AB0E8&}pajamas {\c&HE7F1F6&}and
+Dialogue: 0,0:05:24.31,0:05:24.46,Cap,,0,0,96,,{\c&HE7F1F6&}your {\c&HE7F1F6&}pajamas {\c&H4AB0E8&}and
+Dialogue: 0,0:05:24.46,0:05:24.81,Cap,,0,0,96,,{\fscx92\fscy92\t(0,120,\fscx100\fscy100)}{\c&H4AB0E8&}stand {\c&HE7F1F6&}in {\c&HE7F1F6&}front
+Dialogue: 0,0:05:24.81,0:05:24.97,Cap,,0,0,96,,{\c&HE7F1F6&}stand {\c&H4AB0E8&}in {\c&HE7F1F6&}front
+Dialogue: 0,0:05:24.97,0:05:25.22,Cap,,0,0,96,,{\c&HE7F1F6&}stand {\c&HE7F1F6&}in {\c&H4AB0E8&}front
+Dialogue: 0,0:05:25.22,0:05:25.43,Cap,,0,0,96,,{\fscx92\fscy92\t(0,120,\fscx100\fscy100)}{\c&H4AB0E8&}of {\c&HE7F1F6&}the {\c&HE7F1F6&}car.
+Dialogue: 0,0:05:25.43,0:05:25.64,Cap,,0,0,96,,{\c&HE7F1F6&}of {\c&H4AB0E8&}the {\c&HE7F1F6&}car.
+Dialogue: 0,0:05:25.64,0:05:25.80,Cap,,0,0,96,,{\c&HE7F1F6&}of {\c&HE7F1F6&}the {\c&H4AB0E8&}car.
+Dialogue: 0,0:05:25.80,0:05:26.62,Cap,,0,0,96,,{\fscx92\fscy92\t(0,120,\fscx100\fscy100)}{\c&H4AB0E8&}"Don't {\c&HE7F1F6&}go."
+Dialogue: 0,0:05:26.62,0:05:26.74,Cap,,0,0,96,,{\c&HE7F1F6&}"Don't {\c&H4AB0E8&}go."
+Dialogue: 0,0:05:26.74,0:05:26.95,Cap,,0,0,96,,{\fscx92\fscy92\t(0,120,\fscx100\fscy100)}{\c&H4AB0E8&}He {\c&HE7F1F6&}kneels {\c&HE7F1F6&}down {\c&HE7F1F6&}so
+Dialogue: 0,0:05:26.95,0:05:27.82,Cap,,0,0,96,,{\c&HE7F1F6&}He {\c&H4AB0E8&}kneels {\c&HE7F1F6&}down {\c&HE7F1F6&}so
+Dialogue: 0,0:05:27.82,0:05:28.07,Cap,,0,0,96,,{\c&HE7F1F6&}He {\c&HE7F1F6&}kneels {\c&H4AB0E8&}down {\c&HE7F1F6&}so
+Dialogue: 0,0:05:28.07,0:05:28.18,Cap,,0,0,96,,{\c&HE7F1F6&}He {\c&HE7F1F6&}kneels {\c&HE7F1F6&}down {\c&H4AB0E8&}so
+Dialogue: 0,0:05:28.18,0:05:28.53,Cap,,0,0,96,,{\fscx92\fscy92\t(0,120,\fscx100\fscy100)}{\c&H4AB0E8&}you're {\c&HE7F1F6&}eye {\c&HE7F1F6&}to {\c&HE7F1F6&}eye.
+Dialogue: 0,0:05:28.53,0:05:28.74,Cap,,0,0,96,,{\c&HE7F1F6&}you're {\c&H4AB0E8&}eye {\c&HE7F1F6&}to {\c&HE7F1F6&}eye.
+Dialogue: 0,0:05:28.74,0:05:28.90,Cap,,0,0,96,,{\c&HE7F1F6&}you're {\c&HE7F1F6&}eye {\c&H4AB0E8&}to {\c&HE7F1F6&}eye.
+Dialogue: 0,0:05:28.90,0:05:29.36,Cap,,0,0,96,,{\c&HE7F1F6&}you're {\c&HE7F1F6&}eye {\c&HE7F1F6&}to {\c&H4AB0E8&}eye.
+Dialogue: 0,0:05:29.76,0:05:30.16,Cap,,0,0,96,,{\fscx92\fscy92\t(0,120,\fscx100\fscy100)}{\c&HC8D6A9&}Max.
+Dialogue: 0,0:05:30.00,0:05:30.28,Cap,,0,0,96,,{\fscx92\fscy92\t(0,120,\fscx100\fscy100)}{\c&HC8D6A9&}How {\c&HE7F1F6&}did {\c&HE7F1F6&}you {\c&HE7F1F6&}know
+Dialogue: 0,0:05:30.28,0:05:31.06,Cap,,0,0,96,,{\c&HE7F1F6&}How {\c&HC8D6A9&}did {\c&HE7F1F6&}you {\c&HE7F1F6&}know
+Dialogue: 0,0:05:31.06,0:05:31.30,Cap,,0,0,96,,{\c&HE7F1F6&}How {\c&HE7F1F6&}did {\c&HC8D6A9&}you {\c&HE7F1F6&}know
+Dialogue: 0,0:05:31.30,0:05:31.53,Cap,,0,0,96,,{\c&HE7F1F6&}How {\c&HE7F1F6&}did {\c&HE7F1F6&}you {\c&HC8D6A9&}know
+Dialogue: 0,0:05:31.53,0:05:31.92,Cap,,0,0,96,,{\fscx92\fscy92\t(0,120,\fscx100\fscy100)}{\c&HC8D6A9&}about {\c&HE7F1F6&}the {\c&HE7F1F6&}game?
+Dialogue: 0,0:05:31.92,0:05:32.15,Cap,,0,0,96,,{\c&HE7F1F6&}about {\c&HC8D6A9&}the {\c&HE7F1F6&}game?
+Dialogue: 0,0:05:32.15,0:05:32.69,Cap,,0,0,96,,{\c&HE7F1F6&}about {\c&HE7F1F6&}the {\c&HC8D6A9&}game?
+Dialogue: 0,0:05:32.82,0:05:33.02,Cap,,0,0,96,,{\fscx92\fscy92\t(0,120,\fscx100\fscy100)}{\c&H4AB0E8&}So {\c&HE7F1F6&}you {\c&HE7F1F6&}tell {\c&HE7F1F6&}him.
+Dialogue: 0,0:05:33.02,0:05:33.22,Cap,,0,0,96,,{\c&HE7F1F6&}So {\c&H4AB0E8&}you {\c&HE7F1F6&}tell {\c&HE7F1F6&}him.
+Dialogue: 0,0:05:33.22,0:05:33.46,Cap,,0,0,96,,{\c&HE7F1F6&}So {\c&HE7F1F6&}you {\c&H4AB0E8&}tell {\c&HE7F1F6&}him.
+Dialogue: 0,0:05:33.46,0:05:33.61,Cap,,0,0,96,,{\c&HE7F1F6&}So {\c&HE7F1F6&}you {\c&HE7F1F6&}tell {\c&H4AB0E8&}him.
+Dialogue: 0,0:05:33.61,0:05:34.31,Cap,,0,0,96,,{\fscx92\fscy92\t(0,120,\fscx100\fscy100)}{\c&H4AB0E8&}All {\c&HE7F1F6&}of {\c&HE7F1F6&}it.
+Dialogue: 0,0:05:34.31,0:05:34.46,Cap,,0,0,96,,{\c&HE7F1F6&}All {\c&H4AB0E8&}of {\c&HE7F1F6&}it.
+Dialogue: 0,0:05:34.46,0:05:34.57,Cap,,0,0,96,,{\c&HE7F1F6&}All {\c&HE7F1F6&}of {\c&H4AB0E8&}it.
+Dialogue: 0,0:05:34.57,0:05:35.30,Cap,,0,0,96,,{\fscx92\fscy92\t(0,120,\fscx100\fscy100)}{\c&H4AB0E8&}That {\c&HE7F1F6&}you're {\c&HE7F1F6&}nineteen.
+Dialogue: 0,0:05:35.30,0:05:35.59,Cap,,0,0,96,,{\c&HE7F1F6&}That {\c&H4AB0E8&}you're {\c&HE7F1F6&}nineteen.
+Dialogue: 0,0:05:35.59,0:05:35.95,Cap,,0,0,96,,{\c&HE7F1F6&}That {\c&HE7F1F6&}you're {\c&H4AB0E8&}nineteen.
+Dialogue: 0,0:05:35.95,0:05:36.43,Cap,,0,0,96,,{\fscx92\fscy92\t(0,120,\fscx100\fscy100)}{\c&H4AB0E8&}That {\c&HE7F1F6&}you're {\c&HE7F1F6&}from
+Dialogue: 0,0:05:36.43,0:05:36.71,Cap,,0,0,96,,{\c&HE7F1F6&}That {\c&H4AB0E8&}you're {\c&HE7F1F6&}from
+Dialogue: 0,0:05:36.71,0:05:36.90,Cap,,0,0,96,,{\c&HE7F1F6&}That {\c&HE7F1F6&}you're {\c&H4AB0E8&}from
+Dialogue: 0,0:05:36.90,0:05:37.15,Cap,,0,0,96,,{\fscx92\fscy92\t(0,120,\fscx100\fscy100)}{\c&H4AB0E8&}two {\c&HE7F1F6&}thousand {\c&HE7F1F6&}twenty-six.
+Dialogue: 0,0:05:37.15,0:05:37.57,Cap,,0,0,96,,{\c&HE7F1F6&}two {\c&H4AB0E8&}thousand {\c&HE7F1F6&}twenty-six.
+Dialogue: 0,0:05:37.57,0:05:38.33,Cap,,0,0,96,,{\c&HE7F1F6&}two {\c&HE7F1F6&}thousand {\c&H4AB0E8&}twenty-six.
+Dialogue: 0,0:05:38.33,0:05:38.62,Cap,,0,0,96,,{\fscx92\fscy92\t(0,120,\fscx100\fscy100)}{\c&H4AB0E8&}That {\c&HE7F1F6&}he {\c&HE7F1F6&}leaves {\c&HE7F1F6&}tonight
+Dialogue: 0,0:05:38.62,0:05:38.77,Cap,,0,0,96,,{\c&HE7F1F6&}That {\c&H4AB0E8&}he {\c&HE7F1F6&}leaves {\c&HE7F1F6&}tonight
+Dialogue: 0,0:05:38.77,0:05:39.10,Cap,,0,0,96,,{\c&HE7F1F6&}That {\c&HE7F1F6&}he {\c&H4AB0E8&}leaves {\c&HE7F1F6&}tonight
+Dialogue: 0,0:05:39.10,0:05:39.42,Cap,,0,0,96,,{\c&HE7F1F6&}That {\c&HE7F1F6&}he {\c&HE7F1F6&}leaves {\c&H4AB0E8&}tonight
+Dialogue: 0,0:05:39.42,0:05:39.67,Cap,,0,0,96,,{\fscx92\fscy92\t(0,120,\fscx100\fscy100)}{\c&H4AB0E8&}and {\c&HE7F1F6&}never {\c&HE7F1F6&}comes {\c&HE7F1F6&}back.
+Dialogue: 0,0:05:39.67,0:05:39.96,Cap,,0,0,96,,{\c&HE7F1F6&}and {\c&H4AB0E8&}never {\c&HE7F1F6&}comes {\c&HE7F1F6&}back.
+Dialogue: 0,0:05:39.96,0:05:40.24,Cap,,0,0,96,,{\c&HE7F1F6&}and {\c&HE7F1F6&}never {\c&H4AB0E8&}comes {\c&HE7F1F6&}back.
+Dialogue: 0,0:05:40.24,0:05:40.90,Cap,,0,0,96,,{\c&HE7F1F6&}and {\c&HE7F1F6&}never {\c&HE7F1F6&}comes {\c&H4AB0E8&}back.
+Dialogue: 0,0:05:40.90,0:05:41.20,Cap,,0,0,96,,{\fscx92\fscy92\t(0,120,\fscx100\fscy100)}{\c&H4AB0E8&}That {\c&HE7F1F6&}Mom {\c&HE7F1F6&}cries {\c&HE7F1F6&}in
+Dialogue: 0,0:05:41.20,0:05:41.39,Cap,,0,0,96,,{\c&HE7F1F6&}That {\c&H4AB0E8&}Mom {\c&HE7F1F6&}cries {\c&HE7F1F6&}in
+Dialogue: 0,0:05:41.39,0:05:41.68,Cap,,0,0,96,,{\c&HE7F1F6&}That {\c&HE7F1F6&}Mom {\c&H4AB0E8&}cries {\c&HE7F1F6&}in
+Dialogue: 0,0:05:41.68,0:05:41.78,Cap,,0,0,96,,{\c&HE7F1F6&}That {\c&HE7F1F6&}Mom {\c&HE7F1F6&}cries {\c&H4AB0E8&}in
+Dialogue: 0,0:05:41.78,0:05:42.03,Cap,,0,0,96,,{\fscx92\fscy92\t(0,120,\fscx100\fscy100)}{\c&H4AB0E8&}the {\c&HE7F1F6&}kitchen {\c&HE7F1F6&}when {\c&HE7F1F6&}she
+Dialogue: 0,0:05:42.03,0:05:42.40,Cap,,0,0,96,,{\c&HE7F1F6&}the {\c&H4AB0E8&}kitchen {\c&HE7F1F6&}when {\c&HE7F1F6&}she
+Dialogue: 0,0:05:42.40,0:05:42.64,Cap,,0,0,96,,{\c&HE7F1F6&}the {\c&HE7F1F6&}kitchen {\c&H4AB0E8&}when {\c&HE7F1F6&}she
+Dialogue: 0,0:05:42.64,0:05:42.79,Cap,,0,0,96,,{\c&HE7F1F6&}the {\c&HE7F1F6&}kitchen {\c&HE7F1F6&}when {\c&H4AB0E8&}she
+Dialogue: 0,0:05:42.79,0:05:43.17,Cap,,0,0,96,,{\fscx92\fscy92\t(0,120,\fscx100\fscy100)}{\c&H4AB0E8&}thinks {\c&HE7F1F6&}you're {\c&HE7F1F6&}asleep.
+Dialogue: 0,0:05:43.17,0:05:44.00,Cap,,0,0,96,,{\c&HE7F1F6&}thinks {\c&H4AB0E8&}you're {\c&HE7F1F6&}asleep.
+Dialogue: 0,0:05:44.00,0:05:44.28,Cap,,0,0,96,,{\c&HE7F1F6&}thinks {\c&HE7F1F6&}you're {\c&H4AB0E8&}asleep.
+Dialogue: 0,0:05:44.28,0:05:44.57,Cap,,0,0,96,,{\fscx92\fscy92\t(0,120,\fscx100\fscy100)}{\c&H4AB0E8&}That {\c&HE7F1F6&}you {\c&HE7F1F6&}went {\c&HE7F1F6&}back
+Dialogue: 0,0:05:44.57,0:05:44.77,Cap,,0,0,96,,{\c&HE7F1F6&}That {\c&H4AB0E8&}you {\c&HE7F1F6&}went {\c&HE7F1F6&}back
+Dialogue: 0,0:05:44.77,0:05:45.01,Cap,,0,0,96,,{\c&HE7F1F6&}That {\c&HE7F1F6&}you {\c&H4AB0E8&}went {\c&HE7F1F6&}back
+Dialogue: 0,0:05:45.01,0:05:45.20,Cap,,0,0,96,,{\c&HE7F1F6&}That {\c&HE7F1F6&}you {\c&HE7F1F6&}went {\c&H4AB0E8&}back
+Dialogue: 0,0:05:45.20,0:05:45.58,Cap,,0,0,96,,{\fscx92\fscy92\t(0,120,\fscx100\fscy100)}{\c&H4AB0E8&}twenty {\c&HE7F1F6&}thousand {\c&HE7F1F6&}years {\c&HE7F1F6&}and
+Dialogue: 0,0:05:45.58,0:05:46.00,Cap,,0,0,96,,{\c&HE7F1F6&}twenty {\c&H4AB0E8&}thousand {\c&HE7F1F6&}years {\c&HE7F1F6&}and
+Dialogue: 0,0:05:46.00,0:05:46.28,Cap,,0,0,96,,{\c&HE7F1F6&}twenty {\c&HE7F1F6&}thousand {\c&H4AB0E8&}years {\c&HE7F1F6&}and
+Dialogue: 0,0:05:46.28,0:05:46.43,Cap,,0,0,96,,{\c&HE7F1F6&}twenty {\c&HE7F1F6&}thousand {\c&HE7F1F6&}years {\c&H4AB0E8&}and
+Dialogue: 0,0:05:46.43,0:05:46.76,Cap,,0,0,96,,{\fscx92\fscy92\t(0,120,\fscx100\fscy100)}{\c&H4AB0E8&}saved {\c&HE7F1F6&}a {\c&HE7F1F6&}girl {\c&HE7F1F6&}from
+Dialogue: 0,0:05:46.76,0:05:46.87,Cap,,0,0,96,,{\c&HE7F1F6&}saved {\c&H4AB0E8&}a {\c&HE7F1F6&}girl {\c&HE7F1F6&}from
+Dialogue: 0,0:05:46.87,0:05:47.11,Cap,,0,0,96,,{\c&HE7F1F6&}saved {\c&HE7F1F6&}a {\c&H4AB0E8&}girl {\c&HE7F1F6&}from
+Dialogue: 0,0:05:47.11,0:05:47.30,Cap,,0,0,96,,{\c&HE7F1F6&}saved {\c&HE7F1F6&}a {\c&HE7F1F6&}girl {\c&H4AB0E8&}from
+Dialogue: 0,0:05:47.30,0:05:47.46,Cap,,0,0,96,,{\fscx92\fscy92\t(0,120,\fscx100\fscy100)}{\c&H4AB0E8&}a {\c&HE7F1F6&}saber-toothed {\c&HE7F1F6&}cat.
+Dialogue: 0,0:05:47.46,0:05:48.57,Cap,,0,0,96,,{\c&HE7F1F6&}a {\c&H4AB0E8&}saber-toothed {\c&HE7F1F6&}cat.
+Dialogue: 0,0:05:48.57,0:05:48.72,Cap,,0,0,96,,{\c&HE7F1F6&}a {\c&HE7F1F6&}saber-toothed {\c&H4AB0E8&}cat.
+Dialogue: 0,0:05:48.72,0:05:48.97,Cap,,0,0,96,,{\fscx92\fscy92\t(0,120,\fscx100\fscy100)}{\c&H4AB0E8&}And {\c&HE7F1F6&}that {\c&HE7F1F6&}you
+Dialogue: 0,0:05:48.97,0:05:49.21,Cap,,0,0,96,,{\c&HE7F1F6&}And {\c&H4AB0E8&}that {\c&HE7F1F6&}you
+Dialogue: 0,0:05:49.21,0:05:49.35,Cap,,0,0,96,,{\c&HE7F1F6&}And {\c&HE7F1F6&}that {\c&H4AB0E8&}you
+Dialogue: 0,0:05:49.35,0:05:49.69,Cap,,0,0,96,,{\fscx92\fscy92\t(0,120,\fscx100\fscy100)}{\c&H4AB0E8&}heard {\c&HE7F1F6&}his {\c&HE7F1F6&}voice
+Dialogue: 0,0:05:49.69,0:05:49.89,Cap,,0,0,96,,{\c&HE7F1F6&}heard {\c&H4AB0E8&}his {\c&HE7F1F6&}voice
+Dialogue: 0,0:05:49.89,0:05:50.12,Cap,,0,0,96,,{\c&HE7F1F6&}heard {\c&HE7F1F6&}his {\c&H4AB0E8&}voice
+Dialogue: 0,0:05:50.12,0:05:50.32,Cap,,0,0,96,,{\fscx92\fscy92\t(0,120,\fscx100\fscy100)}{\c&H4AB0E8&}in {\c&HE7F1F6&}your {\c&HE7F1F6&}head.
+Dialogue: 0,0:05:50.32,0:05:51.21,Cap,,0,0,96,,{\c&HE7F1F6&}in {\c&H4AB0E8&}your {\c&HE7F1F6&}head.
+Dialogue: 0,0:05:51.21,0:05:51.40,Cap,,0,0,96,,{\c&HE7F1F6&}in {\c&HE7F1F6&}your {\c&H4AB0E8&}head.
+Dialogue: 0,0:05:51.40,0:05:51.61,Cap,,0,0,96,,{\fscx92\fscy92\t(0,120,\fscx100\fscy100)}{\c&H4AB0E8&}He {\c&HE7F1F6&}doesn't {\c&HE7F1F6&}laugh.
+Dialogue: 0,0:05:51.61,0:05:52.45,Cap,,0,0,96,,{\c&HE7F1F6&}He {\c&H4AB0E8&}doesn't {\c&HE7F1F6&}laugh.
+Dialogue: 0,0:05:52.45,0:05:52.69,Cap,,0,0,96,,{\c&HE7F1F6&}He {\c&HE7F1F6&}doesn't {\c&H4AB0E8&}laugh.
+Dialogue: 0,0:05:52.69,0:05:52.89,Cap,,0,0,96,,{\fscx92\fscy92\t(0,120,\fscx100\fscy100)}{\c&H4AB0E8&}He {\c&HE7F1F6&}doesn't {\c&HE7F1F6&}call
+Dialogue: 0,0:05:52.89,0:05:53.22,Cap,,0,0,96,,{\c&HE7F1F6&}He {\c&H4AB0E8&}doesn't {\c&HE7F1F6&}call
+Dialogue: 0,0:05:53.22,0:05:53.99,Cap,,0,0,96,,{\c&HE7F1F6&}He {\c&HE7F1F6&}doesn't {\c&H4AB0E8&}call
+Dialogue: 0,0:05:53.99,0:05:54.24,Cap,,0,0,96,,{\fscx92\fscy92\t(0,120,\fscx100\fscy100)}{\c&H4AB0E8&}you {\c&HE7F1F6&}crazy.
+Dialogue: 0,0:05:54.24,0:05:54.47,Cap,,0,0,96,,{\c&HE7F1F6&}you {\c&H4AB0E8&}crazy.
+Dialogue: 0,0:05:54.47,0:05:54.68,Cap,,0,0,96,,{\fscx92\fscy92\t(0,120,\fscx100\fscy100)}{\c&H4AB0E8&}He {\c&HE7F1F6&}just {\c&HE7F1F6&}listens.
+Dialogue: 0,0:05:54.68,0:05:55.39,Cap,,0,0,96,,{\c&HE7F1F6&}He {\c&H4AB0E8&}just {\c&HE7F1F6&}listens.
+Dialogue: 0,0:05:55.39,0:05:55.71,Cap,,0,0,96,,{\c&HE7F1F6&}He {\c&HE7F1F6&}just {\c&H4AB0E8&}listens.
+Dialogue: 0,0:05:55.71,0:05:56.01,Cap,,0,0,96,,{\fscx92\fscy92\t(0,120,\fscx100\fscy100)}{\c&H4AB0E8&}Like {\c&HE7F1F6&}it's {\c&HE7F1F6&}the {\c&HE7F1F6&}most
+Dialogue: 0,0:05:56.01,0:05:56.20,Cap,,0,0,96,,{\c&HE7F1F6&}Like {\c&H4AB0E8&}it's {\c&HE7F1F6&}the {\c&HE7F1F6&}most
+Dialogue: 0,0:05:56.20,0:05:56.40,Cap,,0,0,96,,{\c&HE7F1F6&}Like {\c&HE7F1F6&}it's {\c&H4AB0E8&}the {\c&HE7F1F6&}most
+Dialogue: 0,0:05:56.40,0:05:56.59,Cap,,0,0,96,,{\c&HE7F1F6&}Like {\c&HE7F1F6&}it's {\c&HE7F1F6&}the {\c&H4AB0E8&}most
+Dialogue: 0,0:05:56.59,0:05:57.10,Cap,,0,0,96,,{\fscx92\fscy92\t(0,120,\fscx100\fscy100)}{\c&H4AB0E8&}important {\c&HE7F1F6&}thing {\c&HE7F1F6&}anyone {\c&HE7F1F6&}has
+Dialogue: 0,0:05:57.10,0:05:57.39,Cap,,0,0,96,,{\c&HE7F1F6&}important {\c&H4AB0E8&}thing {\c&HE7F1F6&}anyone {\c&HE7F1F6&}has
+Dialogue: 0,0:05:57.39,0:05:57.71,Cap,,0,0,96,,{\c&HE7F1F6&}important {\c&HE7F1F6&}thing {\c&H4AB0E8&}anyone {\c&HE7F1F6&}has
+Dialogue: 0,0:05:57.71,0:05:57.86,Cap,,0,0,96,,{\c&HE7F1F6&}important {\c&HE7F1F6&}thing {\c&HE7F1F6&}anyone {\c&H4AB0E8&}has
+Dialogue: 0,0:05:57.86,0:05:58.15,Cap,,0,0,96,,{\fscx92\fscy92\t(0,120,\fscx100\fscy100)}{\c&H4AB0E8&}ever {\c&HE7F1F6&}told {\c&HE7F1F6&}him.
+Dialogue: 0,0:05:58.15,0:05:58.39,Cap,,0,0,96,,{\c&HE7F1F6&}ever {\c&H4AB0E8&}told {\c&HE7F1F6&}him.
+Dialogue: 0,0:05:58.39,0:05:59.24,Cap,,0,0,96,,{\c&HE7F1F6&}ever {\c&HE7F1F6&}told {\c&H4AB0E8&}him.
+Dialogue: 0,0:05:59.24,0:05:59.53,Cap,,0,0,96,,{\fscx92\fscy92\t(0,120,\fscx100\fscy100)}{\c&H4AB0E8&}When {\c&HE7F1F6&}you {\c&HE7F1F6&}finally {\c&HE7F1F6&}stop,
+Dialogue: 0,0:05:59.53,0:05:59.73,Cap,,0,0,96,,{\c&HE7F1F6&}When {\c&H4AB0E8&}you {\c&HE7F1F6&}finally {\c&HE7F1F6&}stop,
+Dialogue: 0,0:05:59.73,0:06:00.10,Cap,,0,0,96,,{\c&HE7F1F6&}When {\c&HE7F1F6&}you {\c&H4AB0E8&}finally {\c&HE7F1F6&}stop,
+Dialogue: 0,0:06:00.10,0:06:00.69,Cap,,0,0,96,,{\c&HE7F1F6&}When {\c&HE7F1F6&}you {\c&HE7F1F6&}finally {\c&H4AB0E8&}stop,
+Dialogue: 0,0:06:00.69,0:06:00.90,Cap,,0,0,96,,{\fscx92\fscy92\t(0,120,\fscx100\fscy100)}{\c&H4AB0E8&}he {\c&HE7F1F6&}lets {\c&HE7F1F6&}out
+Dialogue: 0,0:06:00.90,0:06:01.14,Cap,,0,0,96,,{\c&HE7F1F6&}he {\c&H4AB0E8&}lets {\c&HE7F1F6&}out
+Dialogue: 0,0:06:01.14,0:06:01.29,Cap,,0,0,96,,{\c&HE7F1F6&}he {\c&HE7F1F6&}lets {\c&H4AB0E8&}out
+Dialogue: 0,0:06:01.29,0:06:01.45,Cap,,0,0,96,,{\fscx92\fscy92\t(0,120,\fscx100\fscy100)}{\c&H4AB0E8&}a {\c&HE7F1F6&}long {\c&HE7F1F6&}breath.
+Dialogue: 0,0:06:01.45,0:06:01.69,Cap,,0,0,96,,{\c&HE7F1F6&}a {\c&H4AB0E8&}long {\c&HE7F1F6&}breath.
+Dialogue: 0,0:06:01.69,0:06:02.26,Cap,,0,0,96,,{\c&HE7F1F6&}a {\c&HE7F1F6&}long {\c&H4AB0E8&}breath.
+Dialogue: 0,0:06:02.46,0:06:02.72,Cap,,0,0,96,,{\fscx92\fscy92\t(0,120,\fscx100\fscy100)}{\c&HC8D6A9&}The {\c&HE7F1F6&}cave.
+Dialogue: 0,0:06:02.72,0:06:02.92,Cap,,0,0,96,,{\c&HE7F1F6&}The {\c&HC8D6A9&}cave.
+Dialogue: 0,0:06:02.92,0:06:03.66,Cap,,0,0,96,,{\fscx92\fscy92\t(0,120,\fscx100\fscy100)}{\c&HC8D6A9&}With {\c&HE7F1F6&}the {\c&HE7F1F6&}paintings.
+Dialogue: 0,0:06:03.66,0:06:03.87,Cap,,0,0,96,,{\c&HE7F1F6&}With {\c&HC8D6A9&}the {\c&HE7F1F6&}paintings.
+Dialogue: 0,0:06:03.87,0:06:04.30,Cap,,0,0,96,,{\c&HE7F1F6&}With {\c&HE7F1F6&}the {\c&HC8D6A9&}paintings.
+Dialogue: 0,0:06:04.30,0:06:05.09,Cap,,0,0,96,,{\fscx92\fscy92\t(0,120,\fscx100\fscy100)}{\c&HC8D6A9&}I've {\c&HE7F1F6&}been {\c&HE7F1F6&}dreaming {\c&HE7F1F6&}about
+Dialogue: 0,0:06:05.09,0:06:05.34,Cap,,0,0,96,,{\c&HE7F1F6&}I've {\c&HC8D6A9&}been {\c&HE7F1F6&}dreaming {\c&HE7F1F6&}about
+Dialogue: 0,0:06:05.34,0:06:05.78,Cap,,0,0,96,,{\c&HE7F1F6&}I've {\c&HE7F1F6&}been {\c&HC8D6A9&}dreaming {\c&HE7F1F6&}about
+Dialogue: 0,0:06:05.78,0:06:06.03,Cap,,0,0,96,,{\c&HE7F1F6&}I've {\c&HE7F1F6&}been {\c&HE7F1F6&}dreaming {\c&HC8D6A9&}about
+Dialogue: 0,0:06:06.03,0:06:06.25,Cap,,0,0,96,,{\fscx92\fscy92\t(0,120,\fscx100\fscy100)}{\c&HC8D6A9&}it {\c&HE7F1F6&}every {\c&HE7F1F6&}night
+Dialogue: 0,0:06:06.25,0:06:06.55,Cap,,0,0,96,,{\c&HE7F1F6&}it {\c&HC8D6A9&}every {\c&HE7F1F6&}night
+Dialogue: 0,0:06:06.55,0:06:06.80,Cap,,0,0,96,,{\c&HE7F1F6&}it {\c&HE7F1F6&}every {\c&HC8D6A9&}night
+Dialogue: 0,0:06:06.80,0:06:07.06,Cap,,0,0,96,,{\fscx92\fscy92\t(0,120,\fscx100\fscy100)}{\c&HC8D6A9&}for {\c&HE7F1F6&}a {\c&HE7F1F6&}month.
+Dialogue: 0,0:06:07.06,0:06:07.18,Cap,,0,0,96,,{\c&HE7F1F6&}for {\c&HC8D6A9&}a {\c&HE7F1F6&}month.
+Dialogue: 0,0:06:07.18,0:06:07.73,Cap,,0,0,96,,{\c&HE7F1F6&}for {\c&HE7F1F6&}a {\c&HC8D6A9&}month.
+Dialogue: 0,0:06:08.02,0:06:08.29,Cap,,0,0,96,,{\fscx92\fscy92\t(0,120,\fscx100\fscy100)}{\c&H4AB0E8&}He {\c&HE7F1F6&}looks {\c&HE7F1F6&}at {\c&HE7F1F6&}the
+Dialogue: 0,0:06:08.29,0:06:08.71,Cap,,0,0,96,,{\c&HE7F1F6&}He {\c&H4AB0E8&}looks {\c&HE7F1F6&}at {\c&HE7F1F6&}the
+Dialogue: 0,0:06:08.71,0:06:08.94,Cap,,0,0,96,,{\c&HE7F1F6&}He {\c&HE7F1F6&}looks {\c&H4AB0E8&}at {\c&HE7F1F6&}the
+Dialogue: 0,0:06:08.94,0:06:09.18,Cap,,0,0,96,,{\c&HE7F1F6&}He {\c&HE7F1F6&}looks {\c&HE7F1F6&}at {\c&H4AB0E8&}the
+Dialogue: 0,0:06:09.18,0:06:09.58,Cap,,0,0,96,,{\fscx92\fscy92\t(0,120,\fscx100\fscy100)}{\c&H4AB0E8&}gray {\c&HE7F1F6&}jacket {\c&HE7F1F6&}on
+Dialogue: 0,0:06:09.58,0:06:10.32,Cap,,0,0,96,,{\c&HE7F1F6&}gray {\c&H4AB0E8&}jacket {\c&HE7F1F6&}on
+Dialogue: 0,0:06:10.32,0:06:10.49,Cap,,0,0,96,,{\c&HE7F1F6&}gray {\c&HE7F1F6&}jacket {\c&H4AB0E8&}on
+Dialogue: 0,0:06:10.49,0:06:10.83,Cap,,0,0,96,,{\fscx92\fscy92\t(0,120,\fscx100\fscy100)}{\c&H4AB0E8&}his {\c&HE7F1F6&}own {\c&HE7F1F6&}arm,
+Dialogue: 0,0:06:10.83,0:06:11.12,Cap,,0,0,96,,{\c&HE7F1F6&}his {\c&H4AB0E8&}own {\c&HE7F1F6&}arm,
+Dialogue: 0,0:06:11.12,0:06:11.36,Cap,,0,0,96,,{\c&HE7F1F6&}his {\c&HE7F1F6&}own {\c&H4AB0E8&}arm,
+Dialogue: 0,0:06:11.36,0:06:11.77,Cap,,0,0,96,,{\fscx92\fscy92\t(0,120,\fscx100\fscy100)}{\c&H4AB0E8&}like {\c&HE7F1F6&}he's {\c&HE7F1F6&}only {\c&HE7F1F6&}now
+Dialogue: 0,0:06:11.77,0:06:12.06,Cap,,0,0,96,,{\c&HE7F1F6&}like {\c&H4AB0E8&}he's {\c&HE7F1F6&}only {\c&HE7F1F6&}now
+Dialogue: 0,0:06:12.06,0:06:12.78,Cap,,0,0,96,,{\c&HE7F1F6&}like {\c&HE7F1F6&}he's {\c&H4AB0E8&}only {\c&HE7F1F6&}now
+Dialogue: 0,0:06:12.78,0:06:13.02,Cap,,0,0,96,,{\c&HE7F1F6&}like {\c&HE7F1F6&}he's {\c&HE7F1F6&}only {\c&H4AB0E8&}now
+Dialogue: 0,0:06:13.02,0:06:13.88,Cap,,0,0,96,,{\fscx92\fscy92\t(0,120,\fscx100\fscy100)}{\c&H4AB0E8&}realizing {\c&HE7F1F6&}what {\c&HE7F1F6&}it {\c&HE7F1F6&}is.
+Dialogue: 0,0:06:13.88,0:06:14.24,Cap,,0,0,96,,{\c&HE7F1F6&}realizing {\c&H4AB0E8&}what {\c&HE7F1F6&}it {\c&HE7F1F6&}is.
+Dialogue: 0,0:06:14.24,0:06:14.46,Cap,,0,0,96,,{\c&HE7F1F6&}realizing {\c&HE7F1F6&}what {\c&H4AB0E8&}it {\c&HE7F1F6&}is.
+Dialogue: 0,0:06:14.46,0:06:14.94,Cap,,0,0,96,,{\c&HE7F1F6&}realizing {\c&HE7F1F6&}what {\c&HE7F1F6&}it {\c&H4AB0E8&}is.
+Dialogue: 0,0:06:15.12,0:06:15.28,Cap,,0,0,96,,{\fscx92\fscy92\t(0,120,\fscx100\fscy100)}{\c&HC8D6A9&}I {\c&HE7F1F6&}thought {\c&HE7F1F6&}I {\c&HE7F1F6&}was
+Dialogue: 0,0:06:15.28,0:06:15.67,Cap,,0,0,96,,{\c&HE7F1F6&}I {\c&HC8D6A9&}thought {\c&HE7F1F6&}I {\c&HE7F1F6&}was
+Dialogue: 0,0:06:15.67,0:06:15.78,Cap,,0,0,96,,{\c&HE7F1F6&}I {\c&HE7F1F6&}thought {\c&HC8D6A9&}I {\c&HE7F1F6&}was
+Dialogue: 0,0:06:15.78,0:06:15.94,Cap,,0,0,96,,{\c&HE7F1F6&}I {\c&HE7F1F6&}thought {\c&HE7F1F6&}I {\c&HC8D6A9&}was
+Dialogue: 0,0:06:15.94,0:06:16.33,Cap,,0,0,96,,{\fscx92\fscy92\t(0,120,\fscx100\fscy100)}{\c&HC8D6A9&}losing {\c&HE7F1F6&}my {\c&HE7F1F6&}mind,
+Dialogue: 0,0:06:16.33,0:06:16.49,Cap,,0,0,96,,{\c&HE7F1F6&}losing {\c&HC8D6A9&}my {\c&HE7F1F6&}mind,
+Dialogue: 0,0:06:16.49,0:06:16.69,Cap,,0,0,96,,{\c&HE7F1F6&}losing {\c&HE7F1F6&}my {\c&HC8D6A9&}mind,
+Dialogue: 0,0:06:16.69,0:06:17.43,Cap,,0,0,96,,{\fscx92\fscy92\t(0,120,\fscx100\fscy100)}{\c&HC8D6A9&}buddy.
+Dialogue: 0,0:06:17.43,0:06:17.59,Cap,,0,0,96,,{\fscx92\fscy92\t(0,120,\fscx100\fscy100)}{\c&HC8D6A9&}I {\c&HE7F1F6&}didn't {\c&HE7F1F6&}know
+Dialogue: 0,0:06:17.59,0:06:17.89,Cap,,0,0,96,,{\c&HE7F1F6&}I {\c&HC8D6A9&}didn't {\c&HE7F1F6&}know
+Dialogue: 0,0:06:17.89,0:06:18.09,Cap,,0,0,96,,{\c&HE7F1F6&}I {\c&HE7F1F6&}didn't {\c&HC8D6A9&}know
+Dialogue: 0,0:06:18.09,0:06:18.30,Cap,,0,0,96,,{\fscx92\fscy92\t(0,120,\fscx100\fscy100)}{\c&HC8D6A9&}it {\c&HE7F1F6&}was {\c&HE7F1F6&}real.
+Dialogue: 0,0:06:18.30,0:06:18.50,Cap,,0,0,96,,{\c&HE7F1F6&}it {\c&HC8D6A9&}was {\c&HE7F1F6&}real.
+Dialogue: 0,0:06:18.50,0:06:19.01,Cap,,0,0,96,,{\c&HE7F1F6&}it {\c&HE7F1F6&}was {\c&HC8D6A9&}real.
+Dialogue: 0,0:06:19.30,0:06:19.53,Cap,,0,0,96,,{\fscx92\fscy92\t(0,120,\fscx100\fscy100)}{\c&H4AB0E8&}Then {\c&HE7F1F6&}he {\c&HE7F1F6&}asks
+Dialogue: 0,0:06:19.53,0:06:19.64,Cap,,0,0,96,,{\c&HE7F1F6&}Then {\c&H4AB0E8&}he {\c&HE7F1F6&}asks
+Dialogue: 0,0:06:19.64,0:06:19.76,Cap,,0,0,96,,{\c&HE7F1F6&}Then {\c&HE7F1F6&}he {\c&H4AB0E8&}asks
+Dialogue: 0,0:06:19.76,0:06:19.95,Cap,,0,0,96,,{\fscx92\fscy92\t(0,120,\fscx100\fscy100)}{\c&H4AB0E8&}one {\c&HE7F1F6&}question.
+Dialogue: 0,0:06:19.95,0:06:20.50,Cap,,0,0,96,,{\c&HE7F1F6&}one {\c&H4AB0E8&}question.
+Dialogue: 0,0:06:20.74,0:06:20.90,Cap,,0,0,96,,{\fscx92\fscy92\t(0,120,\fscx100\fscy100)}{\c&HC8D6A9&}Do {\c&HE7F1F6&}you {\c&HE7F1F6&}still
+Dialogue: 0,0:06:20.90,0:06:21.05,Cap,,0,0,96,,{\c&HE7F1F6&}Do {\c&HC8D6A9&}you {\c&HE7F1F6&}still
+Dialogue: 0,0:06:21.05,0:06:21.22,Cap,,0,0,96,,{\c&HE7F1F6&}Do {\c&HE7F1F6&}you {\c&HC8D6A9&}still
+Dialogue: 0,0:06:21.22,0:06:21.45,Cap,,0,0,96,,{\fscx92\fscy92\t(0,120,\fscx100\fscy100)}{\c&HC8D6A9&}have {\c&HE7F1F6&}the {\c&HE7F1F6&}stone?
+Dialogue: 0,0:06:21.45,0:06:21.60,Cap,,0,0,96,,{\c&HE7F1F6&}have {\c&HC8D6A9&}the {\c&HE7F1F6&}stone?
+Dialogue: 0,0:06:21.60,0:06:21.77,Cap,,0,0,96,,{\c&HE7F1F6&}have {\c&HE7F1F6&}the {\c&HC8D6A9&}stone?
+Dialogue: 0,0:06:21.77,0:06:22.41,Cap,,0,0,96,,{\fscx92\fscy92\t(0,120,\fscx100\fscy100)}{\c&HC8D6A9&}The {\c&HE7F1F6&}one {\c&HE7F1F6&}with
+Dialogue: 0,0:06:22.41,0:06:22.56,Cap,,0,0,96,,{\c&HE7F1F6&}The {\c&HC8D6A9&}one {\c&HE7F1F6&}with
+Dialogue: 0,0:06:22.56,0:06:22.69,Cap,,0,0,96,,{\c&HE7F1F6&}The {\c&HE7F1F6&}one {\c&HC8D6A9&}with
+Dialogue: 0,0:06:22.69,0:06:22.89,Cap,,0,0,96,,{\fscx92\fscy92\t(0,120,\fscx100\fscy100)}{\c&HC8D6A9&}the {\c&HE7F1F6&}spiral?
+Dialogue: 0,0:06:22.89,0:06:23.39,Cap,,0,0,96,,{\c&HE7F1F6&}the {\c&HC8D6A9&}spiral?
+Dialogue: 0,0:06:23.72,0:06:23.96,Cap,,0,0,96,,{\fscx92\fscy92\t(0,120,\fscx100\fscy100)}{\c&H4AB0E8&}You {\c&HE7F1F6&}open {\c&HE7F1F6&}your {\c&HE7F1F6&}hand.
+Dialogue: 0,0:06:23.96,0:06:24.18,Cap,,0,0,96,,{\c&HE7F1F6&}You {\c&H4AB0E8&}open {\c&HE7F1F6&}your {\c&HE7F1F6&}hand.
+Dialogue: 0,0:06:24.18,0:06:24.94,Cap,,0,0,96,,{\c&HE7F1F6&}You {\c&HE7F1F6&}open {\c&H4AB0E8&}your {\c&HE7F1F6&}hand.
+Dialogue: 0,0:06:24.94,0:06:25.11,Cap,,0,0,96,,{\c&HE7F1F6&}You {\c&HE7F1F6&}open {\c&HE7F1F6&}your {\c&H4AB0E8&}hand.
+Dialogue: 0,0:06:25.11,0:06:25.34,Cap,,0,0,96,,{\fscx92\fscy92\t(0,120,\fscx100\fscy100)}{\c&H4AB0E8&}It's {\c&HE7F1F6&}there.
+Dialogue: 0,0:06:25.34,0:06:25.56,Cap,,0,0,96,,{\c&HE7F1F6&}It's {\c&H4AB0E8&}there.
+Dialogue: 0,0:06:25.56,0:06:25.79,Cap,,0,0,96,,{\fscx92\fscy92\t(0,120,\fscx100\fscy100)}{\c&H4AB0E8&}You {\c&HE7F1F6&}didn't {\c&HE7F1F6&}even {\c&HE7F1F6&}know
+Dialogue: 0,0:06:25.79,0:06:26.05,Cap,,0,0,96,,{\c&HE7F1F6&}You {\c&H4AB0E8&}didn't {\c&HE7F1F6&}even {\c&HE7F1F6&}know
+Dialogue: 0,0:06:26.05,0:06:26.27,Cap,,0,0,96,,{\c&HE7F1F6&}You {\c&HE7F1F6&}didn't {\c&H4AB0E8&}even {\c&HE7F1F6&}know
+Dialogue: 0,0:06:26.27,0:06:27.04,Cap,,0,0,96,,{\c&HE7F1F6&}You {\c&HE7F1F6&}didn't {\c&HE7F1F6&}even {\c&H4AB0E8&}know
+Dialogue: 0,0:06:27.04,0:06:27.27,Cap,,0,0,96,,{\fscx92\fscy92\t(0,120,\fscx100\fscy100)}{\c&H4AB0E8&}you {\c&HE7F1F6&}were {\c&HE7F1F6&}holding {\c&HE7F1F6&}it.
+Dialogue: 0,0:06:27.27,0:06:27.50,Cap,,0,0,96,,{\c&HE7F1F6&}you {\c&H4AB0E8&}were {\c&HE7F1F6&}holding {\c&HE7F1F6&}it.
+Dialogue: 0,0:06:27.50,0:06:27.84,Cap,,0,0,96,,{\c&HE7F1F6&}you {\c&HE7F1F6&}were {\c&H4AB0E8&}holding {\c&HE7F1F6&}it.
+Dialogue: 0,0:06:27.84,0:06:27.93,Cap,,0,0,96,,{\c&HE7F1F6&}you {\c&HE7F1F6&}were {\c&HE7F1F6&}holding {\c&H4AB0E8&}it.
+Dialogue: 0,0:06:27.93,0:06:28.12,Cap,,0,0,96,,{\fscx92\fscy92\t(0,120,\fscx100\fscy100)}{\c&H4AB0E8&}He {\c&HE7F1F6&}closes {\c&HE7F1F6&}your
+Dialogue: 0,0:06:28.12,0:06:28.83,Cap,,0,0,96,,{\c&HE7F1F6&}He {\c&H4AB0E8&}closes {\c&HE7F1F6&}your
+Dialogue: 0,0:06:28.83,0:06:29.00,Cap,,0,0,96,,{\c&HE7F1F6&}He {\c&HE7F1F6&}closes {\c&H4AB0E8&}your
+Dialogue: 0,0:06:29.00,0:06:29.55,Cap,,0,0,96,,{\fscx92\fscy92\t(0,120,\fscx100\fscy100)}{\c&H4AB0E8&}fingers {\c&HE7F1F6&}around {\c&HE7F1F6&}it.
+Dialogue: 0,0:06:29.55,0:06:29.85,Cap,,0,0,96,,{\c&HE7F1F6&}fingers {\c&H4AB0E8&}around {\c&HE7F1F6&}it.
+Dialogue: 0,0:06:29.85,0:06:30.24,Cap,,0,0,96,,{\c&HE7F1F6&}fingers {\c&HE7F1F6&}around {\c&H4AB0E8&}it.
+Dialogue: 0,0:06:30.44,0:06:30.83,Cap,,0,0,96,,{\fscx92\fscy92\t(0,120,\fscx100\fscy100)}{\c&HC8D6A9&}Keep {\c&HE7F1F6&}it.
+Dialogue: 0,0:06:30.83,0:06:31.50,Cap,,0,0,96,,{\c&HE7F1F6&}Keep {\c&HC8D6A9&}it.
+Dialogue: 0,0:06:31.50,0:06:32.27,Cap,,0,0,96,,{\fscx92\fscy92\t(0,120,\fscx100\fscy100)}{\c&HC8D6A9&}Always.
+Dialogue: 0,0:06:32.78,0:06:33.08,Cap,,0,0,96,,{\fscx92\fscy92\t(0,120,\fscx100\fscy100)}{\c&H4AB0E8&}Then {\c&HE7F1F6&}he {\c&HE7F1F6&}hugs {\c&HE7F1F6&}you.
+Dialogue: 0,0:06:33.08,0:06:33.24,Cap,,0,0,96,,{\c&HE7F1F6&}Then {\c&H4AB0E8&}he {\c&HE7F1F6&}hugs {\c&HE7F1F6&}you.
+Dialogue: 0,0:06:33.24,0:06:33.48,Cap,,0,0,96,,{\c&HE7F1F6&}Then {\c&HE7F1F6&}he {\c&H4AB0E8&}hugs {\c&HE7F1F6&}you.
+Dialogue: 0,0:06:33.48,0:06:33.63,Cap,,0,0,96,,{\c&HE7F1F6&}Then {\c&HE7F1F6&}he {\c&HE7F1F6&}hugs {\c&H4AB0E8&}you.
+Dialogue: 0,0:06:33.63,0:06:34.24,Cap,,0,0,96,,{\fscx92\fscy92\t(0,120,\fscx100\fscy100)}{\c&H4AB0E8&}A {\c&HE7F1F6&}real {\c&HE7F1F6&}hug.
+Dialogue: 0,0:06:34.24,0:06:34.48,Cap,,0,0,96,,{\c&HE7F1F6&}A {\c&H4AB0E8&}real {\c&HE7F1F6&}hug.
+Dialogue: 0,0:06:34.48,0:06:34.63,Cap,,0,0,96,,{\c&HE7F1F6&}A {\c&HE7F1F6&}real {\c&H4AB0E8&}hug.
+Dialogue: 0,0:06:34.63,0:06:34.88,Cap,,0,0,96,,{\fscx92\fscy92\t(0,120,\fscx100\fscy100)}{\c&H4AB0E8&}The {\c&HE7F1F6&}kind {\c&HE7F1F6&}you
+Dialogue: 0,0:06:34.88,0:06:35.13,Cap,,0,0,96,,{\c&HE7F1F6&}The {\c&H4AB0E8&}kind {\c&HE7F1F6&}you
+Dialogue: 0,0:06:35.13,0:06:35.28,Cap,,0,0,96,,{\c&HE7F1F6&}The {\c&HE7F1F6&}kind {\c&H4AB0E8&}you
+Dialogue: 0,0:06:35.28,0:06:36.19,Cap,,0,0,96,,{\fscx92\fscy92\t(0,120,\fscx100\fscy100)}{\c&H4AB0E8&}forgot {\c&HE7F1F6&}existed.
+Dialogue: 0,0:06:36.19,0:06:36.51,Cap,,0,0,96,,{\c&HE7F1F6&}forgot {\c&H4AB0E8&}existed.
+Dialogue: 0,0:06:36.51,0:06:36.76,Cap,,0,0,96,,{\fscx92\fscy92\t(0,120,\fscx100\fscy100)}{\c&H4AB0E8&}The {\c&HE7F1F6&}clock {\c&HE7F1F6&}in {\c&HE7F1F6&}the
+Dialogue: 0,0:06:36.76,0:06:37.06,Cap,,0,0,96,,{\c&HE7F1F6&}The {\c&H4AB0E8&}clock {\c&HE7F1F6&}in {\c&HE7F1F6&}the
+Dialogue: 0,0:06:37.06,0:06:37.21,Cap,,0,0,96,,{\c&HE7F1F6&}The {\c&HE7F1F6&}clock {\c&H4AB0E8&}in {\c&HE7F1F6&}the
+Dialogue: 0,0:06:37.21,0:06:37.36,Cap,,0,0,96,,{\c&HE7F1F6&}The {\c&HE7F1F6&}clock {\c&HE7F1F6&}in {\c&H4AB0E8&}the
+Dialogue: 0,0:06:37.36,0:06:37.75,Cap,,0,0,96,,{\fscx92\fscy92\t(0,120,\fscx100\fscy100)}{\c&H4AB0E8&}garage {\c&HE7F1F6&}says {\c&HE7F1F6&}eleven {\c&HE7F1F6&}fifty-nine.
+Dialogue: 0,0:06:37.75,0:06:37.99,Cap,,0,0,96,,{\c&HE7F1F6&}garage {\c&H4AB0E8&}says {\c&HE7F1F6&}eleven {\c&HE7F1F6&}fifty-nine.
+Dialogue: 0,0:06:37.99,0:06:38.33,Cap,,0,0,96,,{\c&HE7F1F6&}garage {\c&HE7F1F6&}says {\c&H4AB0E8&}eleven {\c&HE7F1F6&}fifty-nine.
+Dialogue: 0,0:06:38.33,0:06:39.18,Cap,,0,0,96,,{\c&HE7F1F6&}garage {\c&HE7F1F6&}says {\c&HE7F1F6&}eleven {\c&H4AB0E8&}fifty-nine.
+Dialogue: 0,0:06:39.18,0:06:39.43,Cap,,0,0,96,,{\fscx92\fscy92\t(0,120,\fscx100\fscy100)}{\c&H4AB0E8&}The {\c&HE7F1F6&}stone {\c&HE7F1F6&}starts
+Dialogue: 0,0:06:39.43,0:06:39.72,Cap,,0,0,96,,{\c&HE7F1F6&}The {\c&H4AB0E8&}stone {\c&HE7F1F6&}starts
+Dialogue: 0,0:06:39.72,0:06:40.00,Cap,,0,0,96,,{\c&HE7F1F6&}The {\c&HE7F1F6&}stone {\c&H4AB0E8&}starts
+Dialogue: 0,0:06:40.00,0:06:40.62,Cap,,0,0,96,,{\fscx92\fscy92\t(0,120,\fscx100\fscy100)}{\c&H4AB0E8&}to {\c&HE7F1F6&}glow.
+Dialogue: 0,0:06:40.62,0:06:40.82,Cap,,0,0,96,,{\c&HE7F1F6&}to {\c&H4AB0E8&}glow.
+Dialogue: 0,0:06:40.82,0:06:41.07,Cap,,0,0,96,,{\fscx92\fscy92\t(0,120,\fscx100\fscy100)}{\c&H4AB0E8&}And {\c&HE7F1F6&}you {\c&HE7F1F6&}think:
+Dialogue: 0,0:06:41.07,0:06:41.73,Cap,,0,0,96,,{\c&HE7F1F6&}And {\c&H4AB0E8&}you {\c&HE7F1F6&}think:
+Dialogue: 0,0:06:41.73,0:06:41.97,Cap,,0,0,96,,{\c&HE7F1F6&}And {\c&HE7F1F6&}you {\c&H4AB0E8&}think:
+Dialogue: 0,0:06:41.97,0:06:42.13,Cap,,0,0,96,,{\fscx92\fscy92\t(0,120,\fscx100\fscy100)}{\c&H4AB0E8&}I {\c&HE7F1F6&}did {\c&HE7F1F6&}it.
+Dialogue: 0,0:06:42.13,0:06:42.73,Cap,,0,0,96,,{\c&HE7F1F6&}I {\c&H4AB0E8&}did {\c&HE7F1F6&}it.
+Dialogue: 0,0:06:42.73,0:06:42.83,Cap,,0,0,96,,{\c&HE7F1F6&}I {\c&HE7F1F6&}did {\c&H4AB0E8&}it.
+Dialogue: 0,0:06:42.83,0:06:42.99,Cap,,0,0,96,,{\fscx92\fscy92\t(0,120,\fscx100\fscy100)}{\c&H4AB0E8&}I {\c&HE7F1F6&}told {\c&HE7F1F6&}him.
+Dialogue: 0,0:06:42.99,0:06:43.24,Cap,,0,0,96,,{\c&HE7F1F6&}I {\c&H4AB0E8&}told {\c&HE7F1F6&}him.
+Dialogue: 0,0:06:43.24,0:06:43.78,Cap,,0,0,96,,{\c&HE7F1F6&}I {\c&HE7F1F6&}told {\c&H4AB0E8&}him.
+Dialogue: 0,0:06:43.78,0:06:44.08,Cap,,0,0,96,,{\fscx92\fscy92\t(0,120,\fscx100\fscy100)}{\c&H4AB0E8&}He'll {\c&HE7F1F6&}stay.
+Dialogue: 0,0:06:44.08,0:06:44.57,Cap,,0,0,96,,{\c&HE7F1F6&}He'll {\c&H4AB0E8&}stay.
+Dialogue: 0,0:06:44.99,0:06:45.25,Cap,,0,0,300,,{\fscx92\fscy92\t(0,120,\fscx100\fscy100)}{\c&H4AB0E8&}You {\c&HE7F1F6&}wake {\c&HE7F1F6&}up {\c&HE7F1F6&}in
+Dialogue: 0,0:06:45.25,0:06:45.50,Cap,,0,0,300,,{\c&HE7F1F6&}You {\c&H4AB0E8&}wake {\c&HE7F1F6&}up {\c&HE7F1F6&}in
+Dialogue: 0,0:06:45.50,0:06:45.65,Cap,,0,0,300,,{\c&HE7F1F6&}You {\c&HE7F1F6&}wake {\c&H4AB0E8&}up {\c&HE7F1F6&}in
+Dialogue: 0,0:06:45.65,0:06:45.76,Cap,,0,0,300,,{\c&HE7F1F6&}You {\c&HE7F1F6&}wake {\c&HE7F1F6&}up {\c&H4AB0E8&}in
+Dialogue: 0,0:06:45.76,0:06:46.01,Cap,,0,0,300,,{\fscx92\fscy92\t(0,120,\fscx100\fscy100)}{\c&H4AB0E8&}two {\c&HE7F1F6&}thousand {\c&HE7F1F6&}twenty-six.
+Dialogue: 0,0:06:46.01,0:06:46.44,Cap,,0,0,300,,{\c&HE7F1F6&}two {\c&H4AB0E8&}thousand {\c&HE7F1F6&}twenty-six.
+Dialogue: 0,0:06:46.44,0:06:46.87,Cap,,0,0,300,,{\c&HE7F1F6&}two {\c&HE7F1F6&}thousand {\c&H4AB0E8&}twenty-six.
+Dialogue: 0,0:06:46.87,0:06:47.81,Cap,,0,0,300,,{\fscx92\fscy92\t(0,120,\fscx100\fscy100)}{\c&H4AB0E8&}Nineteen {\c&HE7F1F6&}again.
+Dialogue: 0,0:06:47.81,0:06:48.06,Cap,,0,0,300,,{\c&HE7F1F6&}Nineteen {\c&H4AB0E8&}again.
+Dialogue: 0,0:06:48.06,0:06:48.31,Cap,,0,0,300,,{\fscx92\fscy92\t(0,120,\fscx100\fscy100)}{\c&H4AB0E8&}Big {\c&HE7F1F6&}hands.
+Dialogue: 0,0:06:48.31,0:06:48.56,Cap,,0,0,300,,{\c&HE7F1F6&}Big {\c&H4AB0E8&}hands.
+Dialogue: 0,0:06:48.56,0:06:49.38,Cap,,0,0,96,,{\fscx92\fscy92\t(0,120,\fscx100\fscy100)}{\c&H4AB0E8&}Small {\c&HE7F1F6&}room.
+Dialogue: 0,0:06:49.38,0:06:49.58,Cap,,0,0,96,,{\c&HE7F1F6&}Small {\c&H4AB0E8&}room.
+Dialogue: 0,0:06:49.58,0:06:50.10,Cap,,0,0,96,,{\fscx92\fscy92\t(0,120,\fscx100\fscy100)}{\c&H4AB0E8&}You {\c&HE7F1F6&}run {\c&HE7F1F6&}downstairs.
+Dialogue: 0,0:06:50.10,0:06:50.30,Cap,,0,0,96,,{\c&HE7F1F6&}You {\c&H4AB0E8&}run {\c&HE7F1F6&}downstairs.
+Dialogue: 0,0:06:50.30,0:06:51.22,Cap,,0,0,96,,{\c&HE7F1F6&}You {\c&HE7F1F6&}run {\c&H4AB0E8&}downstairs.
+Dialogue: 0,0:06:51.22,0:06:51.52,Cap,,0,0,96,,{\fscx92\fscy92\t(0,120,\fscx100\fscy100)}{\c&H4AB0E8&}Your {\c&HE7F1F6&}mom {\c&HE7F1F6&}is
+Dialogue: 0,0:06:51.52,0:06:51.73,Cap,,0,0,96,,{\c&HE7F1F6&}Your {\c&H4AB0E8&}mom {\c&HE7F1F6&}is
+Dialogue: 0,0:06:51.73,0:06:51.83,Cap,,0,0,96,,{\c&HE7F1F6&}Your {\c&HE7F1F6&}mom {\c&H4AB0E8&}is
+Dialogue: 0,0:06:51.83,0:06:52.23,Cap,,0,0,96,,{\fscx92\fscy92\t(0,120,\fscx100\fscy100)}{\c&H4AB0E8&}making {\c&HE7F1F6&}coffee.
+Dialogue: 0,0:06:52.23,0:06:52.84,Cap,,0,0,96,,{\c&HE7F1F6&}making {\c&H4AB0E8&}coffee.
+Dialogue: 0,0:06:52.84,0:06:53.24,Cap,,0,0,96,,{\fscx92\fscy92\t(0,120,\fscx100\fscy100)}{\c&H4AB0E8&}Alone.
+Dialogue: 0,0:06:53.14,0:06:53.39,Cap,,0,0,96,,{\fscx92\fscy92\t(0,120,\fscx100\fscy100)}{\c&H4AB0E8&}You {\c&HE7F1F6&}ask {\c&HE7F1F6&}her,
+Dialogue: 0,0:06:53.39,0:06:53.59,Cap,,0,0,96,,{\c&HE7F1F6&}You {\c&H4AB0E8&}ask {\c&HE7F1F6&}her,
+Dialogue: 0,0:06:53.59,0:06:54.14,Cap,,0,0,96,,{\c&HE7F1F6&}You {\c&HE7F1F6&}ask {\c&H4AB0E8&}her,
+Dialogue: 0,0:06:54.14,0:06:54.34,Cap,,0,0,96,,{\fscx92\fscy92\t(0,120,\fscx100\fscy100)}{\c&H4AB0E8&}"Is {\c&HE7F1F6&}Dad {\c&HE7F1F6&}here?"
+Dialogue: 0,0:06:54.34,0:06:54.55,Cap,,0,0,96,,{\c&HE7F1F6&}"Is {\c&H4AB0E8&}Dad {\c&HE7F1F6&}here?"
+Dialogue: 0,0:06:54.55,0:06:55.19,Cap,,0,0,96,,{\c&HE7F1F6&}"Is {\c&HE7F1F6&}Dad {\c&H4AB0E8&}here?"
+Dialogue: 0,0:06:55.19,0:06:55.44,Cap,,0,0,96,,{\fscx92\fscy92\t(0,120,\fscx100\fscy100)}{\c&H4AB0E8&}She {\c&HE7F1F6&}looks {\c&HE7F1F6&}at {\c&HE7F1F6&}you
+Dialogue: 0,0:06:55.44,0:06:56.03,Cap,,0,0,96,,{\c&HE7F1F6&}She {\c&H4AB0E8&}looks {\c&HE7F1F6&}at {\c&HE7F1F6&}you
+Dialogue: 0,0:06:56.03,0:06:56.19,Cap,,0,0,96,,{\c&HE7F1F6&}She {\c&HE7F1F6&}looks {\c&H4AB0E8&}at {\c&HE7F1F6&}you
+Dialogue: 0,0:06:56.19,0:06:56.34,Cap,,0,0,96,,{\c&HE7F1F6&}She {\c&HE7F1F6&}looks {\c&HE7F1F6&}at {\c&H4AB0E8&}you
+Dialogue: 0,0:06:56.34,0:06:56.99,Cap,,0,0,96,,{\fscx92\fscy92\t(0,120,\fscx100\fscy100)}{\c&H4AB0E8&}the {\c&HE7F1F6&}way {\c&HE7F1F6&}she {\c&HE7F1F6&}always
+Dialogue: 0,0:06:56.99,0:06:57.20,Cap,,0,0,96,,{\c&HE7F1F6&}the {\c&H4AB0E8&}way {\c&HE7F1F6&}she {\c&HE7F1F6&}always
+Dialogue: 0,0:06:57.20,0:06:57.40,Cap,,0,0,96,,{\c&HE7F1F6&}the {\c&HE7F1F6&}way {\c&H4AB0E8&}she {\c&HE7F1F6&}always
+Dialogue: 0,0:06:57.40,0:06:57.69,Cap,,0,0,96,,{\c&HE7F1F6&}the {\c&HE7F1F6&}way {\c&HE7F1F6&}she {\c&H4AB0E8&}always
+Dialogue: 0,0:06:57.69,0:06:57.99,Cap,,0,0,96,,{\fscx92\fscy92\t(0,120,\fscx100\fscy100)}{\c&H4AB0E8&}does {\c&HE7F1F6&}when {\c&HE7F1F6&}you
+Dialogue: 0,0:06:57.99,0:06:58.24,Cap,,0,0,96,,{\c&HE7F1F6&}does {\c&H4AB0E8&}when {\c&HE7F1F6&}you
+Dialogue: 0,0:06:58.24,0:06:58.39,Cap,,0,0,96,,{\c&HE7F1F6&}does {\c&HE7F1F6&}when {\c&H4AB0E8&}you
+Dialogue: 0,0:06:58.39,0:06:58.64,Cap,,0,0,96,,{\fscx92\fscy92\t(0,120,\fscx100\fscy100)}{\c&H4AB0E8&}ask {\c&HE7F1F6&}about {\c&HE7F1F6&}him.
+Dialogue: 0,0:06:58.64,0:06:58.94,Cap,,0,0,96,,{\c&HE7F1F6&}ask {\c&H4AB0E8&}about {\c&HE7F1F6&}him.
+Dialogue: 0,0:06:58.94,0:06:59.09,Cap,,0,0,96,,{\c&HE7F1F6&}ask {\c&HE7F1F6&}about {\c&H4AB0E8&}him.
+Dialogue: 0,0:06:59.09,0:06:59.85,Cap,,0,0,96,,{\fscx92\fscy92\t(0,120,\fscx100\fscy100)}{\c&H4AB0E8&}"Honey,
+Dialogue: 0,0:06:59.85,0:07:00.11,Cap,,0,0,96,,{\fscx92\fscy92\t(0,120,\fscx100\fscy100)}{\c&H4AB0E8&}you {\c&HE7F1F6&}know {\c&HE7F1F6&}he {\c&HE7F1F6&}left.
+Dialogue: 0,0:07:00.11,0:07:00.36,Cap,,0,0,96,,{\c&HE7F1F6&}you {\c&H4AB0E8&}know {\c&HE7F1F6&}he {\c&HE7F1F6&}left.
+Dialogue: 0,0:07:00.36,0:07:00.73,Cap,,0,0,96,,{\c&HE7F1F6&}you {\c&HE7F1F6&}know {\c&H4AB0E8&}he {\c&HE7F1F6&}left.
+Dialogue: 0,0:07:00.73,0:07:00.93,Cap,,0,0,96,,{\c&HE7F1F6&}you {\c&HE7F1F6&}know {\c&HE7F1F6&}he {\c&H4AB0E8&}left.
+Dialogue: 0,0:07:00.93,0:07:01.18,Cap,,0,0,300,,{\fscx92\fscy92\t(0,120,\fscx100\fscy100)}{\c&H4AB0E8&}Ten {\c&HE7F1F6&}years {\c&HE7F1F6&}ago."
+Dialogue: 0,0:07:01.18,0:07:01.48,Cap,,0,0,300,,{\c&HE7F1F6&}Ten {\c&H4AB0E8&}years {\c&HE7F1F6&}ago."
+Dialogue: 0,0:07:01.48,0:07:02.02,Cap,,0,0,300,,{\c&HE7F1F6&}Ten {\c&HE7F1F6&}years {\c&H4AB0E8&}ago."
+Dialogue: 0,0:07:02.02,0:07:02.46,Cap,,0,0,300,,{\fscx92\fscy92\t(0,120,\fscx100\fscy100)}{\c&H4AB0E8&}Nothing {\c&HE7F1F6&}changed.
+Dialogue: 0,0:07:02.46,0:07:03.30,Cap,,0,0,300,,{\c&HE7F1F6&}Nothing {\c&H4AB0E8&}changed.
+Dialogue: 0,0:07:03.30,0:07:03.56,Cap,,0,0,300,,{\fscx92\fscy92\t(0,120,\fscx100\fscy100)}{\c&H4AB0E8&}You {\c&HE7F1F6&}pull {\c&HE7F1F6&}out
+Dialogue: 0,0:07:03.56,0:07:03.81,Cap,,0,0,300,,{\c&HE7F1F6&}You {\c&H4AB0E8&}pull {\c&HE7F1F6&}out
+Dialogue: 0,0:07:03.81,0:07:03.96,Cap,,0,0,300,,{\c&HE7F1F6&}You {\c&HE7F1F6&}pull {\c&H4AB0E8&}out
+Dialogue: 0,0:07:03.96,0:07:04.64,Cap,,0,0,96,,{\fscx92\fscy92\t(0,120,\fscx100\fscy100)}{\c&H4AB0E8&}the {\c&HE7F1F6&}shoebox {\c&HE7F1F6&}from
+Dialogue: 0,0:07:04.64,0:07:05.02,Cap,,0,0,96,,{\c&HE7F1F6&}the {\c&H4AB0E8&}shoebox {\c&HE7F1F6&}from
+Dialogue: 0,0:07:05.02,0:07:05.22,Cap,,0,0,96,,{\c&HE7F1F6&}the {\c&HE7F1F6&}shoebox {\c&H4AB0E8&}from
+Dialogue: 0,0:07:05.22,0:07:05.48,Cap,,0,0,96,,{\fscx92\fscy92\t(0,120,\fscx100\fscy100)}{\c&H4AB0E8&}the {\c&HE7F1F6&}hall {\c&HE7F1F6&}closet.
+Dialogue: 0,0:07:05.48,0:07:05.73,Cap,,0,0,96,,{\c&HE7F1F6&}the {\c&H4AB0E8&}hall {\c&HE7F1F6&}closet.
+Dialogue: 0,0:07:05.73,0:07:06.01,Cap,,0,0,96,,{\c&HE7F1F6&}the {\c&HE7F1F6&}hall {\c&H4AB0E8&}closet.
+Dialogue: 0,0:07:06.01,0:07:06.27,Cap,,0,0,96,,{\fscx92\fscy92\t(0,120,\fscx100\fscy100)}{\c&H4AB0E8&}The {\c&HE7F1F6&}note {\c&HE7F1F6&}is
+Dialogue: 0,0:07:06.27,0:07:06.88,Cap,,0,0,96,,{\c&HE7F1F6&}The {\c&H4AB0E8&}note {\c&HE7F1F6&}is
+Dialogue: 0,0:07:06.88,0:07:06.99,Cap,,0,0,96,,{\c&HE7F1F6&}The {\c&HE7F1F6&}note {\c&H4AB0E8&}is
+Dialogue: 0,0:07:06.99,0:07:07.33,Cap,,0,0,96,,{\fscx92\fscy92\t(0,120,\fscx100\fscy100)}{\c&H4AB0E8&}still {\c&HE7F1F6&}there.
+Dialogue: 0,0:07:07.33,0:07:07.58,Cap,,0,0,96,,{\c&HE7F1F6&}still {\c&H4AB0E8&}there.
+Dialogue: 0,0:07:07.58,0:07:07.83,Cap,,0,0,96,,{\fscx92\fscy92\t(0,120,\fscx100\fscy100)}{\c&H4AB0E8&}The {\c&HE7F1F6&}one {\c&HE7F1F6&}he {\c&HE7F1F6&}left
+Dialogue: 0,0:07:07.83,0:07:08.37,Cap,,0,0,96,,{\c&HE7F1F6&}The {\c&H4AB0E8&}one {\c&HE7F1F6&}he {\c&HE7F1F6&}left
+Dialogue: 0,0:07:08.37,0:07:08.53,Cap,,0,0,96,,{\c&HE7F1F6&}The {\c&HE7F1F6&}one {\c&H4AB0E8&}he {\c&HE7F1F6&}left
+Dialogue: 0,0:07:08.53,0:07:08.73,Cap,,0,0,96,,{\c&HE7F1F6&}The {\c&HE7F1F6&}one {\c&HE7F1F6&}he {\c&H4AB0E8&}left
+Dialogue: 0,0:07:08.73,0:07:08.93,Cap,,0,0,96,,{\fscx92\fscy92\t(0,120,\fscx100\fscy100)}{\c&H4AB0E8&}on {\c&HE7F1F6&}the {\c&HE7F1F6&}kitchen {\c&HE7F1F6&}table
+Dialogue: 0,0:07:08.93,0:07:09.14,Cap,,0,0,96,,{\c&HE7F1F6&}on {\c&H4AB0E8&}the {\c&HE7F1F6&}kitchen {\c&HE7F1F6&}table
+Dialogue: 0,0:07:09.14,0:07:09.52,Cap,,0,0,96,,{\c&HE7F1F6&}on {\c&HE7F1F6&}the {\c&H4AB0E8&}kitchen {\c&HE7F1F6&}table
+Dialogue: 0,0:07:09.52,0:07:09.77,Cap,,0,0,96,,{\c&HE7F1F6&}on {\c&HE7F1F6&}the {\c&HE7F1F6&}kitchen {\c&H4AB0E8&}table
+Dialogue: 0,0:07:09.77,0:07:10.02,Cap,,0,0,96,,{\fscx92\fscy92\t(0,120,\fscx100\fscy100)}{\c&H4AB0E8&}ten {\c&HE7F1F6&}years {\c&HE7F1F6&}ago.
+Dialogue: 0,0:07:10.02,0:07:10.31,Cap,,0,0,96,,{\c&HE7F1F6&}ten {\c&H4AB0E8&}years {\c&HE7F1F6&}ago.
+Dialogue: 0,0:07:10.31,0:07:10.47,Cap,,0,0,96,,{\c&HE7F1F6&}ten {\c&HE7F1F6&}years {\c&H4AB0E8&}ago.
+Dialogue: 0,0:07:10.47,0:07:11.15,Cap,,0,0,96,,{\fscx92\fscy92\t(0,120,\fscx100\fscy100)}{\c&H4AB0E8&}You've {\c&HE7F1F6&}read {\c&HE7F1F6&}it
+Dialogue: 0,0:07:11.15,0:07:11.40,Cap,,0,0,96,,{\c&HE7F1F6&}You've {\c&H4AB0E8&}read {\c&HE7F1F6&}it
+Dialogue: 0,0:07:11.40,0:07:11.51,Cap,,0,0,96,,{\c&HE7F1F6&}You've {\c&HE7F1F6&}read {\c&H4AB0E8&}it
+Dialogue: 0,0:07:11.51,0:07:11.68,Cap,,0,0,96,,{\fscx92\fscy92\t(0,120,\fscx100\fscy100)}{\c&H4AB0E8&}a {\c&HE7F1F6&}hundred {\c&HE7F1F6&}times.
+Dialogue: 0,0:07:11.68,0:07:12.06,Cap,,0,0,96,,{\c&HE7F1F6&}a {\c&H4AB0E8&}hundred {\c&HE7F1F6&}times.
+Dialogue: 0,0:07:12.06,0:07:12.30,Cap,,0,0,96,,{\c&HE7F1F6&}a {\c&HE7F1F6&}hundred {\c&H4AB0E8&}times.
+Dialogue: 0,0:07:12.30,0:07:12.47,Cap,,0,0,96,,{\fscx92\fscy92\t(0,120,\fscx100\fscy100)}{\c&H4AB0E8&}I {\c&HE7F1F6&}have {\c&HE7F1F6&}to {\c&HE7F1F6&}go.
+Dialogue: 0,0:07:12.47,0:07:13.15,Cap,,0,0,96,,{\c&HE7F1F6&}I {\c&H4AB0E8&}have {\c&HE7F1F6&}to {\c&HE7F1F6&}go.
+Dialogue: 0,0:07:13.15,0:07:13.31,Cap,,0,0,96,,{\c&HE7F1F6&}I {\c&HE7F1F6&}have {\c&H4AB0E8&}to {\c&HE7F1F6&}go.
+Dialogue: 0,0:07:13.31,0:07:13.41,Cap,,0,0,96,,{\c&HE7F1F6&}I {\c&HE7F1F6&}have {\c&HE7F1F6&}to {\c&H4AB0E8&}go.
+Dialogue: 0,0:07:13.41,0:07:14.06,Cap,,0,0,96,,{\fscx92\fscy92\t(0,120,\fscx100\fscy100)}{\c&H4AB0E8&}One {\c&HE7F1F6&}day {\c&HE7F1F6&}you'll {\c&HE7F1F6&}understand.
+Dialogue: 0,0:07:14.06,0:07:14.26,Cap,,0,0,96,,{\c&HE7F1F6&}One {\c&H4AB0E8&}day {\c&HE7F1F6&}you'll {\c&HE7F1F6&}understand.
+Dialogue: 0,0:07:14.26,0:07:14.56,Cap,,0,0,96,,{\c&HE7F1F6&}One {\c&HE7F1F6&}day {\c&H4AB0E8&}you'll {\c&HE7F1F6&}understand.
+Dialogue: 0,0:07:14.56,0:07:15.03,Cap,,0,0,96,,{\c&HE7F1F6&}One {\c&HE7F1F6&}day {\c&HE7F1F6&}you'll {\c&H4AB0E8&}understand.
+Dialogue: 0,0:07:15.03,0:07:15.70,Cap,,0,0,96,,{\fscx92\fscy92\t(0,120,\fscx100\fscy100)}{\c&H4AB0E8&}Take {\c&HE7F1F6&}care {\c&HE7F1F6&}of
+Dialogue: 0,0:07:15.70,0:07:15.94,Cap,,0,0,96,,{\c&HE7F1F6&}Take {\c&H4AB0E8&}care {\c&HE7F1F6&}of
+Dialogue: 0,0:07:15.94,0:07:16.05,Cap,,0,0,96,,{\c&HE7F1F6&}Take {\c&HE7F1F6&}care {\c&H4AB0E8&}of
+Dialogue: 0,0:07:16.05,0:07:16.35,Cap,,0,0,96,,{\fscx92\fscy92\t(0,120,\fscx100\fscy100)}{\c&H4AB0E8&}your {\c&HE7F1F6&}mom.
+Dialogue: 0,0:07:16.35,0:07:16.96,Cap,,0,0,96,,{\c&HE7F1F6&}your {\c&H4AB0E8&}mom.
+Dialogue: 0,0:07:16.96,0:07:17.22,Cap,,0,0,96,,{\fscx92\fscy92\t(0,120,\fscx100\fscy100)}{\c&H4AB0E8&}And {\c&HE7F1F6&}then {\c&HE7F1F6&}the
+Dialogue: 0,0:07:17.22,0:07:17.47,Cap,,0,0,96,,{\c&HE7F1F6&}And {\c&H4AB0E8&}then {\c&HE7F1F6&}the
+Dialogue: 0,0:07:17.47,0:07:17.78,Cap,,0,0,96,,{\c&HE7F1F6&}And {\c&HE7F1F6&}then {\c&H4AB0E8&}the
+Dialogue: 0,0:07:17.78,0:07:18.08,Cap,,0,0,96,,{\fscx92\fscy92\t(0,120,\fscx100\fscy100)}{\c&H4AB0E8&}last {\c&HE7F1F6&}line.
+Dialogue: 0,0:07:18.08,0:07:18.28,Cap,,0,0,96,,{\c&HE7F1F6&}last {\c&H4AB0E8&}line.
+Dialogue: 0,0:07:18.28,0:07:18.88,Cap,,0,0,96,,{\fscx92\fscy92\t(0,120,\fscx100\fscy100)}{\c&H4AB0E8&}The {\c&HE7F1F6&}one {\c&HE7F1F6&}nobody
+Dialogue: 0,0:07:18.88,0:07:19.09,Cap,,0,0,96,,{\c&HE7F1F6&}The {\c&H4AB0E8&}one {\c&HE7F1F6&}nobody
+Dialogue: 0,0:07:19.09,0:07:19.38,Cap,,0,0,96,,{\c&HE7F1F6&}The {\c&HE7F1F6&}one {\c&H4AB0E8&}nobody
+Dialogue: 0,0:07:19.38,0:07:19.72,Cap,,0,0,96,,{\fscx92\fscy92\t(0,120,\fscx100\fscy100)}{\c&H4AB0E8&}could {\c&HE7F1F6&}ever {\c&HE7F1F6&}explain.
+Dialogue: 0,0:07:19.72,0:07:19.97,Cap,,0,0,96,,{\c&HE7F1F6&}could {\c&H4AB0E8&}ever {\c&HE7F1F6&}explain.
+Dialogue: 0,0:07:19.97,0:07:20.30,Cap,,0,0,96,,{\c&HE7F1F6&}could {\c&HE7F1F6&}ever {\c&H4AB0E8&}explain.
+Dialogue: 0,0:07:20.30,0:07:21.09,Cap,,0,0,96,,{\fscx92\fscy92\t(0,120,\fscx100\fscy100)}{\c&H4AB0E8&}Thank {\c&HE7F1F6&}you {\c&HE7F1F6&}for
+Dialogue: 0,0:07:21.09,0:07:21.29,Cap,,0,0,96,,{\c&HE7F1F6&}Thank {\c&H4AB0E8&}you {\c&HE7F1F6&}for
+Dialogue: 0,0:07:21.29,0:07:21.45,Cap,,0,0,96,,{\c&HE7F1F6&}Thank {\c&HE7F1F6&}you {\c&H4AB0E8&}for
+Dialogue: 0,0:07:21.45,0:07:21.88,Cap,,0,0,96,,{\fscx92\fscy92\t(0,120,\fscx100\fscy100)}{\c&H4AB0E8&}telling {\c&HE7F1F6&}me,
+Dialogue: 0,0:07:21.88,0:07:21.99,Cap,,0,0,96,,{\c&HE7F1F6&}telling {\c&H4AB0E8&}me,
+Dialogue: 0,0:07:21.99,0:07:22.39,Cap,,0,0,96,,{\fscx92\fscy92\t(0,120,\fscx100\fscy100)}{\c&H4AB0E8&}Max.
+Dialogue: 0,0:07:22.19,0:07:22.98,Cap,,0,0,96,,{\fscx92\fscy92\t(0,120,\fscx100\fscy100)}{\c&H4AB0E8&}You {\c&HE7F1F6&}read {\c&HE7F1F6&}it {\c&HE7F1F6&}again.
+Dialogue: 0,0:07:22.98,0:07:23.23,Cap,,0,0,96,,{\c&HE7F1F6&}You {\c&H4AB0E8&}read {\c&HE7F1F6&}it {\c&HE7F1F6&}again.
+Dialogue: 0,0:07:23.23,0:07:23.39,Cap,,0,0,96,,{\c&HE7F1F6&}You {\c&HE7F1F6&}read {\c&H4AB0E8&}it {\c&HE7F1F6&}again.
+Dialogue: 0,0:07:23.39,0:07:23.63,Cap,,0,0,96,,{\c&HE7F1F6&}You {\c&HE7F1F6&}read {\c&HE7F1F6&}it {\c&H4AB0E8&}again.
+Dialogue: 0,0:07:23.63,0:07:24.21,Cap,,0,0,96,,{\fscx92\fscy92\t(0,120,\fscx100\fscy100)}{\c&H4AB0E8&}And {\c&HE7F1F6&}for {\c&HE7F1F6&}the
+Dialogue: 0,0:07:24.21,0:07:24.41,Cap,,0,0,96,,{\c&HE7F1F6&}And {\c&H4AB0E8&}for {\c&HE7F1F6&}the
+Dialogue: 0,0:07:24.41,0:07:24.56,Cap,,0,0,96,,{\c&HE7F1F6&}And {\c&HE7F1F6&}for {\c&H4AB0E8&}the
+Dialogue: 0,0:07:24.56,0:07:24.91,Cap,,0,0,96,,{\fscx92\fscy92\t(0,120,\fscx100\fscy100)}{\c&H4AB0E8&}first {\c&HE7F1F6&}time,
+Dialogue: 0,0:07:24.91,0:07:25.32,Cap,,0,0,96,,{\c&HE7F1F6&}first {\c&H4AB0E8&}time,
+Dialogue: 0,0:07:25.32,0:07:25.57,Cap,,0,0,96,,{\fscx92\fscy92\t(0,120,\fscx100\fscy100)}{\c&H4AB0E8&}you {\c&HE7F1F6&}understand.
+Dialogue: 0,0:07:25.57,0:07:26.04,Cap,,0,0,96,,{\c&HE7F1F6&}you {\c&H4AB0E8&}understand.
+Dialogue: 0,0:07:26.04,0:07:26.66,Cap,,0,0,96,,{\fscx92\fscy92\t(0,120,\fscx100\fscy100)}{\c&H4AB0E8&}You {\c&HE7F1F6&}didn't {\c&HE7F1F6&}fail
+Dialogue: 0,0:07:26.66,0:07:26.95,Cap,,0,0,96,,{\c&HE7F1F6&}You {\c&H4AB0E8&}didn't {\c&HE7F1F6&}fail
+Dialogue: 0,0:07:26.95,0:07:27.15,Cap,,0,0,96,,{\c&HE7F1F6&}You {\c&HE7F1F6&}didn't {\c&H4AB0E8&}fail
+Dialogue: 0,0:07:27.15,0:07:27.36,Cap,,0,0,96,,{\fscx92\fscy92\t(0,120,\fscx100\fscy100)}{\c&H4AB0E8&}to {\c&HE7F1F6&}stop {\c&HE7F1F6&}him.
+Dialogue: 0,0:07:27.36,0:07:27.61,Cap,,0,0,96,,{\c&HE7F1F6&}to {\c&H4AB0E8&}stop {\c&HE7F1F6&}him.
+Dialogue: 0,0:07:27.61,0:07:27.76,Cap,,0,0,96,,{\c&HE7F1F6&}to {\c&HE7F1F6&}stop {\c&H4AB0E8&}him.
+Dialogue: 0,0:07:27.76,0:07:28.38,Cap,,0,0,96,,{\fscx92\fscy92\t(0,120,\fscx100\fscy100)}{\c&H4AB0E8&}You're {\c&HE7F1F6&}the {\c&HE7F1F6&}reason
+Dialogue: 0,0:07:28.38,0:07:28.58,Cap,,0,0,96,,{\c&HE7F1F6&}You're {\c&H4AB0E8&}the {\c&HE7F1F6&}reason
+Dialogue: 0,0:07:28.58,0:07:28.87,Cap,,0,0,96,,{\c&HE7F1F6&}You're {\c&HE7F1F6&}the {\c&H4AB0E8&}reason
+Dialogue: 0,0:07:28.87,0:07:29.08,Cap,,0,0,96,,{\fscx92\fscy92\t(0,120,\fscx100\fscy100)}{\c&H4AB0E8&}he {\c&HE7F1F6&}left.
+Dialogue: 0,0:07:29.08,0:07:29.28,Cap,,0,0,96,,{\c&HE7F1F6&}he {\c&H4AB0E8&}left.
+Dialogue: 0,0:07:29.28,0:07:30.17,Cap,,0,0,300,,{\fscx92\fscy92\t(0,120,\fscx100\fscy100)}{\c&H4AB0E8&}Everything {\c&HE7F1F6&}you {\c&HE7F1F6&}told {\c&HE7F1F6&}him,
+Dialogue: 0,0:07:30.17,0:07:30.37,Cap,,0,0,300,,{\c&HE7F1F6&}Everything {\c&H4AB0E8&}you {\c&HE7F1F6&}told {\c&HE7F1F6&}him,
+Dialogue: 0,0:07:30.37,0:07:30.62,Cap,,0,0,300,,{\c&HE7F1F6&}Everything {\c&HE7F1F6&}you {\c&H4AB0E8&}told {\c&HE7F1F6&}him,
+Dialogue: 0,0:07:30.62,0:07:30.78,Cap,,0,0,300,,{\c&HE7F1F6&}Everything {\c&HE7F1F6&}you {\c&HE7F1F6&}told {\c&H4AB0E8&}him,
+Dialogue: 0,0:07:30.78,0:07:31.29,Cap,,0,0,300,,{\fscx92\fscy92\t(0,120,\fscx100\fscy100)}{\c&H4AB0E8&}the {\c&HE7F1F6&}cave,
+Dialogue: 0,0:07:31.29,0:07:31.49,Cap,,0,0,300,,{\c&HE7F1F6&}the {\c&H4AB0E8&}cave,
+Dialogue: 0,0:07:31.49,0:07:31.74,Cap,,0,0,300,,{\fscx92\fscy92\t(0,120,\fscx100\fscy100)}{\c&H4AB0E8&}the {\c&HE7F1F6&}cat,
+Dialogue: 0,0:07:31.74,0:07:31.89,Cap,,0,0,300,,{\c&HE7F1F6&}the {\c&H4AB0E8&}cat,
+Dialogue: 0,0:07:31.89,0:07:32.15,Cap,,0,0,300,,{\fscx92\fscy92\t(0,120,\fscx100\fscy100)}{\c&H4AB0E8&}the {\c&HE7F1F6&}voice,
+Dialogue: 0,0:07:32.15,0:07:32.39,Cap,,0,0,300,,{\c&HE7F1F6&}the {\c&H4AB0E8&}voice,
+Dialogue: 0,0:07:32.39,0:07:32.79,Cap,,0,0,300,,{\fscx92\fscy92\t(0,120,\fscx100\fscy100)}{\c&H4AB0E8&}the {\c&HE7F1F6&}girl,
+Dialogue: 0,0:07:32.79,0:07:32.99,Cap,,0,0,300,,{\c&HE7F1F6&}the {\c&H4AB0E8&}girl,
+Dialogue: 0,0:07:32.99,0:07:33.33,Cap,,0,0,300,,{\fscx92\fscy92\t(0,120,\fscx100\fscy100)}{\c&H4AB0E8&}that's {\c&HE7F1F6&}how {\c&HE7F1F6&}he {\c&HE7F1F6&}knew
+Dialogue: 0,0:07:33.33,0:07:33.53,Cap,,0,0,300,,{\c&HE7F1F6&}that's {\c&H4AB0E8&}how {\c&HE7F1F6&}he {\c&HE7F1F6&}knew
+Dialogue: 0,0:07:33.53,0:07:33.69,Cap,,0,0,300,,{\c&HE7F1F6&}that's {\c&HE7F1F6&}how {\c&H4AB0E8&}he {\c&HE7F1F6&}knew
+Dialogue: 0,0:07:33.69,0:07:34.23,Cap,,0,0,300,,{\c&HE7F1F6&}that's {\c&HE7F1F6&}how {\c&HE7F1F6&}he {\c&H4AB0E8&}knew
+Dialogue: 0,0:07:34.23,0:07:34.58,Cap,,0,0,300,,{\fscx92\fscy92\t(0,120,\fscx100\fscy100)}{\c&H4AB0E8&}where {\c&HE7F1F6&}to {\c&HE7F1F6&}go.
+Dialogue: 0,0:07:34.58,0:07:34.74,Cap,,0,0,300,,{\c&HE7F1F6&}where {\c&H4AB0E8&}to {\c&HE7F1F6&}go.
+Dialogue: 0,0:07:34.74,0:07:34.84,Cap,,0,0,300,,{\c&HE7F1F6&}where {\c&HE7F1F6&}to {\c&H4AB0E8&}go.
+Dialogue: 0,0:07:34.84,0:07:35.10,Cap,,0,0,300,,{\fscx92\fscy92\t(0,120,\fscx100\fscy100)}{\c&H4AB0E8&}You {\c&HE7F1F6&}gave {\c&HE7F1F6&}him
+Dialogue: 0,0:07:35.10,0:07:35.35,Cap,,0,0,300,,{\c&HE7F1F6&}You {\c&H4AB0E8&}gave {\c&HE7F1F6&}him
+Dialogue: 0,0:07:35.35,0:07:35.81,Cap,,0,0,300,,{\c&HE7F1F6&}You {\c&HE7F1F6&}gave {\c&H4AB0E8&}him
+Dialogue: 0,0:07:35.81,0:07:36.06,Cap,,0,0,300,,{\fscx92\fscy92\t(0,120,\fscx100\fscy100)}{\c&H4AB0E8&}the {\c&HE7F1F6&}map.
+Dialogue: 0,0:07:36.06,0:07:36.21,Cap,,0,0,300,,{\c&HE7F1F6&}the {\c&H4AB0E8&}map.
+Dialogue: 0,0:07:36.21,0:07:36.47,Cap,,0,0,300,,{\fscx92\fscy92\t(0,120,\fscx100\fscy100)}{\c&H4AB0E8&}Mom {\c&HE7F1F6&}says {\c&HE7F1F6&}he {\c&HE7F1F6&}kept
+Dialogue: 0,0:07:36.47,0:07:36.72,Cap,,0,0,300,,{\c&HE7F1F6&}Mom {\c&H4AB0E8&}says {\c&HE7F1F6&}he {\c&HE7F1F6&}kept
+Dialogue: 0,0:07:36.72,0:07:36.88,Cap,,0,0,300,,{\c&HE7F1F6&}Mom {\c&HE7F1F6&}says {\c&H4AB0E8&}he {\c&HE7F1F6&}kept
+Dialogue: 0,0:07:36.88,0:07:37.40,Cap,,0,0,300,,{\c&HE7F1F6&}Mom {\c&HE7F1F6&}says {\c&HE7F1F6&}he {\c&H4AB0E8&}kept
+Dialogue: 0,0:07:37.40,0:07:37.92,Cap,,0,0,96,,{\fscx92\fscy92\t(0,120,\fscx100\fscy100)}{\c&H4AB0E8&}repeating {\c&HE7F1F6&}it {\c&HE7F1F6&}that {\c&HE7F1F6&}night.
+Dialogue: 0,0:07:37.92,0:07:38.08,Cap,,0,0,96,,{\c&HE7F1F6&}repeating {\c&H4AB0E8&}it {\c&HE7F1F6&}that {\c&HE7F1F6&}night.
+Dialogue: 0,0:07:38.08,0:07:38.33,Cap,,0,0,96,,{\c&HE7F1F6&}repeating {\c&HE7F1F6&}it {\c&H4AB0E8&}that {\c&HE7F1F6&}night.
+Dialogue: 0,0:07:38.33,0:07:38.57,Cap,,0,0,96,,{\c&HE7F1F6&}repeating {\c&HE7F1F6&}it {\c&HE7F1F6&}that {\c&H4AB0E8&}night.
+Dialogue: 0,0:07:38.57,0:07:39.01,Cap,,0,0,96,,{\fscx92\fscy92\t(0,120,\fscx100\fscy100)}{\c&H4AB0E8&}Someone {\c&HE7F1F6&}told {\c&HE7F1F6&}him.
+Dialogue: 0,0:07:39.01,0:07:39.57,Cap,,0,0,96,,{\c&HE7F1F6&}Someone {\c&H4AB0E8&}told {\c&HE7F1F6&}him.
+Dialogue: 0,0:07:39.57,0:07:39.72,Cap,,0,0,96,,{\c&HE7F1F6&}Someone {\c&HE7F1F6&}told {\c&H4AB0E8&}him.
+Dialogue: 0,0:07:39.72,0:07:39.93,Cap,,0,0,96,,{\fscx92\fscy92\t(0,120,\fscx100\fscy100)}{\c&H4AB0E8&}It {\c&HE7F1F6&}was {\c&HE7F1F6&}you.
+Dialogue: 0,0:07:39.93,0:07:40.13,Cap,,0,0,96,,{\c&HE7F1F6&}It {\c&H4AB0E8&}was {\c&HE7F1F6&}you.
+Dialogue: 0,0:07:40.13,0:07:40.29,Cap,,0,0,96,,{\c&HE7F1F6&}It {\c&HE7F1F6&}was {\c&H4AB0E8&}you.
+Dialogue: 0,0:07:40.29,0:07:40.91,Cap,,0,0,96,,{\fscx92\fscy92\t(0,120,\fscx100\fscy100)}{\c&H4AB0E8&}Your {\c&HE7F1F6&}phone {\c&HE7F1F6&}buzzes.
+Dialogue: 0,0:07:40.91,0:07:41.20,Cap,,0,0,96,,{\c&HE7F1F6&}Your {\c&H4AB0E8&}phone {\c&HE7F1F6&}buzzes.
+Dialogue: 0,0:07:41.20,0:07:42.01,Cap,,0,0,96,,{\c&HE7F1F6&}Your {\c&HE7F1F6&}phone {\c&H4AB0E8&}buzzes.
+Dialogue: 0,0:07:42.01,0:07:42.44,Cap,,0,0,96,,{\fscx92\fscy92\t(0,120,\fscx100\fscy100)}{\c&H4AB0E8&}Unknown {\c&HE7F1F6&}number.
+Dialogue: 0,0:07:42.44,0:07:43.12,Cap,,0,0,96,,{\c&HE7F1F6&}Unknown {\c&H4AB0E8&}number.
+Dialogue: 0,0:07:43.12,0:07:43.42,Cap,,0,0,96,,{\fscx92\fscy92\t(0,120,\fscx100\fscy100)}{\c&H4AB0E8&}Nice {\c&HE7F1F6&}call {\c&HE7F1F6&}on
+Dialogue: 0,0:07:43.42,0:07:43.66,Cap,,0,0,96,,{\c&HE7F1F6&}Nice {\c&H4AB0E8&}call {\c&HE7F1F6&}on
+Dialogue: 0,0:07:43.66,0:07:43.77,Cap,,0,0,96,,{\c&HE7F1F6&}Nice {\c&HE7F1F6&}call {\c&H4AB0E8&}on
+Dialogue: 0,0:07:43.77,0:07:44.41,Cap,,0,0,96,,{\fscx92\fscy92\t(0,120,\fscx100\fscy100)}{\c&H4AB0E8&}the {\c&HE7F1F6&}Cubs.
+Dialogue: 0,0:07:44.41,0:07:44.61,Cap,,0,0,96,,{\c&HE7F1F6&}the {\c&H4AB0E8&}Cubs.
+Dialogue: 0,0:07:44.61,0:07:45.01,Cap,,0,0,96,,{\fscx92\fscy92\t(0,120,\fscx100\fscy100)}{\c&H4AB0E8&}D.
+Dialogue: 0,0:07:44.72,0:07:45.12,Cap,,0,0,96,,{\fscx92\fscy92\t(0,120,\fscx100\fscy100)}{\c&H4AB0E8&}So,

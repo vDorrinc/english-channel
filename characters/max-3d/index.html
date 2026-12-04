@@ -1,0 +1,220 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=1920, height=1080" />
+    <script src="https://cdn.jsdelivr.net/npm/gsap@3.15.0/dist/gsap.min.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/three@0.160.0/build/three.min.js"></script>
+    <style>
+      * { margin: 0; padding: 0; box-sizing: border-box; }
+      html, body { width: 1920px; height: 1080px; overflow: hidden; background: #121a36; }
+      #root { position: relative; width: 1920px; height: 1080px; }
+      #stage { position: absolute; left: 0; top: 0; width: 1920px; height: 1080px; }
+    </style>
+  </head>
+  <body>
+    <div id="root" data-composition-id="main" data-start="0" data-duration="8" data-width="1920" data-height="1080">
+      <canvas id="stage" width="1920" height="1080"></canvas>
+    </div>
+    <script>
+      // ================= MAX 3D (toon) =================
+      const C = {
+        skin: 0xE9A77A, hair: 0x5A3D2B, hairH: 0x7A5640, hairS: 0x47301F, eye: 0x4A2E1E, ink: 0x1B1A1F,
+        jak: 0x1F2F5E, jakS: 0x16224A, hood: 0xA9C8F0, patch: 0xE8B04A, watch: 0xC9CCD1,
+        jean: 0x5C6170, shoe: 0xF3EFE6, mouth: 0x4A1E1E, white: 0xFFFFFF,
+      };
+      const renderer = new THREE.WebGLRenderer({ canvas: document.getElementById("stage"), antialias: true, preserveDrawingBuffer: true });
+      renderer.setPixelRatio(1);
+      renderer.setSize(1920, 1080, false);
+      renderer.outputColorSpace = THREE.SRGBColorSpace;
+      const scene = new THREE.Scene();
+
+      // background: brand navy studio gradient
+      const bgc = document.createElement("canvas"); bgc.width = 64; bgc.height = 512;
+      const bg = bgc.getContext("2d"); const gr = bg.createLinearGradient(0, 0, 0, 512);
+      gr.addColorStop(0, "#0f1630"); gr.addColorStop(0.55, "#22346a"); gr.addColorStop(1, "#141d3c");
+      bg.fillStyle = gr; bg.fillRect(0, 0, 64, 512);
+      const bgTex = new THREE.CanvasTexture(bgc); bgTex.colorSpace = THREE.SRGBColorSpace; scene.background = bgTex;
+
+      const camera = new THREE.PerspectiveCamera(30, 1920 / 1080, 0.05, 100);
+
+      // toon ramp
+      const ramp = new THREE.DataTexture(new Uint8Array([70, 140, 205, 255]), 4, 1, THREE.RedFormat);
+      ramp.minFilter = ramp.magFilter = THREE.NearestFilter; ramp.needsUpdate = true;
+      const matCache = {};
+      const toon = (c) => matCache[c] || (matCache[c] = new THREE.MeshStandardMaterial({ color: c, roughness: 0.78, metalness: 0, side: THREE.DoubleSide }));
+      const inkMat = new THREE.MeshBasicMaterial({ color: C.ink, side: THREE.BackSide });
+
+      function mk(geo, color, o = {}) {
+        const m = new THREE.Mesh(geo, o.basic ? new THREE.MeshBasicMaterial({ color }) : toon(color));
+        if (o.p) m.position.set(...o.p);
+        if (o.r) m.rotation.set(...o.r);
+        if (o.s) m.scale.set(...o.s);
+        if (o.line !== false) {
+          const hull = new THREE.Mesh(geo, inkMat);
+          hull.scale.setScalar(o.line || 1.045);
+          m.add(hull);
+        }
+        return m;
+      }
+      const sph = (r, ws = 32, hs = 20) => new THREE.SphereGeometry(r, ws, hs);
+      const cap = (r, l) => new THREE.CapsuleGeometry(r, l, 8, 20);
+
+      // ---------- build ----------
+      const max = new THREE.Group(); scene.add(max);
+
+      // legs (hip pivots)
+      function leg(side) {
+        const hip = new THREE.Group(); hip.position.set(0.1 * side, 0.95, 0);
+        hip.add(mk(cap(0.086, 0.36), C.jean, { p: [0, -0.22, 0] }));
+        const knee = new THREE.Group(); knee.position.set(0, -0.42, 0); hip.add(knee);
+        knee.add(mk(cap(0.082, 0.34), C.jean, { p: [0, -0.2, 0] }));
+        const shoe = mk(cap(0.062, 0.15), C.shoe, { p: [0, -0.47, 0.045], r: [Math.PI / 2, 0, 0], s: [1.35, 1, 1] });
+        knee.add(shoe);
+        knee.add(mk(new THREE.BoxGeometry(0.012, 0.03, 0.17), C.jak, { p: [0.083 * side, -0.47, 0.04], line: false }));
+        max.add(hip); return { hip, knee };
+      }
+      const legL = leg(-1), legR = leg(1);
+      max.add(mk(cap(0.105, 0.13), C.jean, { p: [0, 0.97, 0], r: [0, 0, Math.PI / 2] }));
+
+      // torso: hoodie core
+      max.add(mk(cap(0.17, 0.3), C.hood, { p: [0, 1.18, 0], s: [1.25, 1, 0.85] }));
+      // open bomber jacket
+      const gap = 0.32;
+      max.add(mk(new THREE.CylinderGeometry(0.226, 0.236, 0.46, 40, 1, true, gap, Math.PI * 2 - gap * 2), C.jak, { p: [0, 1.17, 0], s: [1.18, 1, 0.9], line: 1.03 }));
+      max.add(mk(new THREE.CylinderGeometry(0.24, 0.24, 0.07, 40, 1, true, gap, Math.PI * 2 - gap * 2), C.jakS, { p: [0, 0.94, 0], s: [1.18, 1, 0.9], line: 1.03 }));
+      max.add(mk(sph(0.1), C.jak, { p: [-0.225, 1.36, 0] }));
+      max.add(mk(sph(0.1), C.jak, { p: [0.225, 1.36, 0] }));
+      max.add(mk(new THREE.SphereGeometry(0.232, 40, 12, 0, Math.PI * 2, 0, 0.55), C.jak, { p: [0, 1.25, 0], s: [1.18, 1, 0.9], line: 1.03 }));
+      const zx = 0.226 * Math.sin(gap) * 1.18, zz = 0.226 * Math.cos(gap) * 0.9;
+      [-1, 1].forEach(s => max.add(mk(new THREE.CylinderGeometry(0.006, 0.006, 0.44, 6), C.watch, { p: [zx * s, 1.17, zz + 0.004], line: false })));
+      // hood + collar
+      max.add(mk(new THREE.TorusGeometry(0.12, 0.045, 12, 32), C.hood, { p: [0, 1.41, -0.02], r: [Math.PI / 2 + 0.25, 0, 0] }));
+      max.add(mk(sph(0.13), C.hood, { p: [0, 1.3, -0.19], s: [1.25, 1.05, 0.3] }));
+      // drawstrings
+      [-1, 1].forEach(s => {
+        max.add(mk(new THREE.CylinderGeometry(0.008, 0.008, 0.13, 6), C.white, { p: [0.04 * s, 1.31, 0.165], line: false }));
+        max.add(mk(sph(0.014, 10, 8), C.white, { p: [0.04 * s, 1.24, 0.168] }));
+      });
+      // "?" patch
+      const pc = document.createElement("canvas"); pc.width = pc.height = 128; const pg = pc.getContext("2d");
+      pg.fillStyle = "#E8B04A"; pg.beginPath(); pg.arc(64, 64, 62, 0, Math.PI * 2); pg.fill();
+      pg.fillStyle = "#1B1A1F"; pg.font = "900 92px Arial Black, Arial, sans-serif"; pg.textAlign = "center"; pg.textBaseline = "middle"; pg.fillText("?", 64, 70);
+      const pTex = new THREE.CanvasTexture(pc); pTex.colorSpace = THREE.SRGBColorSpace;
+      const patch = new THREE.Mesh(new THREE.CircleGeometry(0.042, 32), new THREE.MeshBasicMaterial({ map: pTex }));
+      patch.position.set(0.15, 1.29, 0.176); patch.rotation.set(0, 0.62, 0); max.add(patch);
+      const patchRim = new THREE.Mesh(new THREE.CircleGeometry(0.048, 32), new THREE.MeshBasicMaterial({ color: C.ink }));
+      patchRim.position.set(0.149, 1.29, 0.175); patchRim.rotation.set(0, 0.62, 0); max.add(patchRim);
+      // neck
+      max.add(mk(new THREE.CylinderGeometry(0.055, 0.06, 0.12, 16), C.skin, { p: [0, 1.46, 0] }));
+
+      // arms (shoulder pivots) with 3D hands
+      function handGeo(side, watch) {
+        const h = new THREE.Group();
+        h.add(mk(sph(0.05, 20, 14), C.skin, { p: [0, -0.04, 0], s: [0.55, 1, 0.95] }));
+        [-0.03, -0.01, 0.01, 0.03].forEach((z, i) => {
+          const len = [0.04, 0.048, 0.045, 0.036][i];
+          const f = new THREE.Group(); f.position.set(0, -0.085, z); f.rotation.z = 0.12 * side; f.rotation.x = z * 2; h.add(f);
+          f.add(mk(cap(0.0105, len), C.skin, { p: [0, -len / 2 - 0.005, 0] }));
+        });
+        const th = new THREE.Group(); th.position.set(0.01 * side, -0.035, 0.036); th.rotation.set(-0.5, 0, 0.35 * side); h.add(th);
+        th.add(mk(cap(0.012, 0.032), C.skin, { p: [0, -0.025, 0] }));
+        return h;
+      }
+      function arm(side) {
+        const sh = new THREE.Group(); sh.position.set(0.255 * side, 1.34, 0); sh.rotation.z = 0.13 * side;
+        sh.add(mk(cap(0.062, 0.19), C.jak, { p: [0, -0.13, 0] }));
+        const el = new THREE.Group(); el.position.set(0, -0.27, 0); sh.add(el);
+        el.add(mk(cap(0.057, 0.17), C.jak, { p: [0, -0.11, 0] }));
+        el.add(mk(new THREE.TorusGeometry(0.055, 0.02, 10, 24), C.jakS, { p: [0, -0.235, 0], r: [Math.PI / 2, 0, 0] }));
+        if (side > 0) {
+          el.add(mk(new THREE.TorusGeometry(0.047, 0.013, 8, 24), C.watch, { p: [0, -0.262, 0], r: [Math.PI / 2, 0, 0] }));
+          el.add(mk(new THREE.CylinderGeometry(0.022, 0.022, 0.012, 20), C.jak, { p: [0.05, -0.262, 0], r: [0, 0, Math.PI / 2] }));
+        }
+        const wr = new THREE.Group(); wr.position.set(0, -0.265, 0); el.add(wr);
+        const hg = handGeo(side); hg.scale.setScalar(1.45); wr.add(hg);
+        max.add(sh); return { sh, el, wr };
+      }
+      const armL = arm(-1), armR = arm(1);
+
+      // head
+      const head = new THREE.Group(); head.position.set(0, 1.64, 0); max.add(head);
+      head.add(mk(sph(0.2, 48, 32), C.skin, { s: [1, 1.08, 0.98] }));
+      [-1, 1].forEach(s => head.add(mk(sph(0.045), C.skin, { p: [0.198 * s, -0.01, -0.01], s: [0.55, 1, 0.9] })));
+      head.add(mk(sph(0.03), C.skin, { p: [0, -0.035, 0.198], s: [1, 0.9, 0.9] }));
+      const eyes = new THREE.Group(); head.add(eyes);
+      [-1, 1].forEach(s => {
+        const e = new THREE.Group(); e.position.set(0.072 * s, 0.025, 0.17); eyes.add(e);
+        e.add(mk(sph(0.045), C.white, { s: [1, 1.05, 0.55], line: 1.08 }));
+        e.add(mk(sph(0.026), C.eye, { p: [0.003, -0.003, 0.02], s: [1, 1, 0.5], line: false }));
+        e.add(mk(sph(0.008, 8, 6), C.white, { p: [0.012, 0.01, 0.034], basic: true, line: false }));
+      });
+      // glasses
+      function frame() {
+        const sh = new THREE.Shape(); const w = 0.058, h = 0.044, r = 0.016;
+        sh.moveTo(-w + r, -h); sh.lineTo(w - r, -h); sh.quadraticCurveTo(w, -h, w, -h + r); sh.lineTo(w, h - r);
+        sh.quadraticCurveTo(w, h, w - r, h); sh.lineTo(-w + r, h); sh.quadraticCurveTo(-w, h, -w, h - r); sh.lineTo(-w, -h + r); sh.quadraticCurveTo(-w, -h, -w + r, -h);
+        const hole = new THREE.Path(); const iw = 0.045, ih = 0.031, ir = 0.01;
+        hole.moveTo(-iw + ir, -ih); hole.lineTo(iw - ir, -ih); hole.quadraticCurveTo(iw, -ih, iw, -ih + ir); hole.lineTo(iw, ih - ir);
+        hole.quadraticCurveTo(iw, ih, iw - ir, ih); hole.lineTo(-iw + ir, ih); hole.quadraticCurveTo(-iw, ih, -iw, ih - ir); hole.lineTo(-iw, -ih + ir); hole.quadraticCurveTo(-iw, -ih, -iw + ir, -ih);
+        sh.holes.push(hole);
+        return new THREE.ExtrudeGeometry(sh, { depth: 0.014, bevelEnabled: false, curveSegments: 6 });
+      }
+      const fg = frame();
+      [-1, 1].forEach(s => head.add(mk(fg, C.ink, { p: [0.074 * s, 0.028, 0.196], r: [0, 0.16 * s, 0], line: false })));
+      head.add(mk(new THREE.BoxGeometry(0.035, 0.01, 0.01), C.ink, { p: [0, 0.04, 0.214], line: false }));
+      [-1, 1].forEach(s => head.add(mk(new THREE.BoxGeometry(0.008, 0.012, 0.19), C.ink, { p: [0.133 * s, 0.036, 0.1], r: [0, -0.12 * s, 0], line: false })));
+      // brows + mouth
+      [-1, 1].forEach(s => head.add(mk(cap(0.011, 0.05), C.hairS, { p: [0.072 * s, 0.098, 0.183], r: [0, 0, Math.PI / 2 + 0.08 * s], line: false })));
+      const mouth = mk(new THREE.TorusGeometry(0.036, 0.0055, 8, 24, Math.PI), C.mouth, { p: [0, -0.098, 0.18], r: [0.2, 0, Math.PI], line: false });
+      head.add(mouth);
+      // hair: back/side fade, top cap, quiff, sideburns
+      head.add(mk(new THREE.SphereGeometry(0.213, 40, 24, Math.PI, Math.PI, 0, Math.PI * 0.74), C.hairS, { s: [1, 1.08, 0.98], line: 1.03 }));
+      head.add(mk(new THREE.SphereGeometry(0.216, 40, 24, 0, Math.PI * 2, 0, Math.PI * 0.5), C.hair, { p: [0, 0.02, -0.012], r: [-0.42, 0, 0], s: [1, 1.08, 0.98], line: 1.03 }));
+      [-1, 1].forEach(s => head.add(mk(sph(0.13), C.hairS, { p: [0.16 * s, 0.05, -0.02], s: [0.42, 0.85, 1], line: 1.04 })));
+      head.add(mk(sph(0.1), C.hair, { p: [0.02, 0.19, 0.1], r: [-0.55, 0, -0.3], s: [1.45, 0.62, 1], line: 1.05 }));
+      head.add(mk(sph(0.09), C.hairH, { p: [0.06, 0.225, 0.07], r: [-0.4, 0, -0.35], s: [1.3, 0.55, 1], line: 1.05 }));
+      head.add(mk(sph(0.07), C.hair, { p: [-0.07, 0.19, 0.12], r: [-0.6, 0, -0.1], s: [1.2, 0.6, 1], line: 1.05 }));
+      [-1, 1].forEach(s => head.add(mk(new THREE.BoxGeometry(0.022, 0.075, 0.035), C.hairS, { p: [0.188 * s, -0.005, 0.055], r: [0, 0.3 * s, 0], line: false })));
+
+      // contact shadow + floor disc
+      const sc = document.createElement("canvas"); sc.width = sc.height = 128; const sg = sc.getContext("2d");
+      const rg = sg.createRadialGradient(64, 64, 4, 64, 64, 62); rg.addColorStop(0, "rgba(0,0,0,0.55)"); rg.addColorStop(1, "rgba(0,0,0,0)");
+      sg.fillStyle = rg; sg.fillRect(0, 0, 128, 128);
+      const shadow = new THREE.Mesh(new THREE.PlaneGeometry(0.9, 0.9), new THREE.MeshBasicMaterial({ map: new THREE.CanvasTexture(sc), transparent: true, depthWrite: false }));
+      shadow.rotation.x = -Math.PI / 2; shadow.position.y = 0.002; scene.add(shadow);
+      const floor = new THREE.Mesh(new THREE.CircleGeometry(3, 64), new THREE.MeshToonMaterial({ color: 0x1a2650, gradientMap: ramp }));
+      floor.rotation.x = -Math.PI / 2; scene.add(floor);
+
+      // lights: warm key, cool rim, amber accent
+      scene.add(new THREE.HemisphereLight(0xc9d8ff, 0x1a2040, 1.1));
+      const key = new THREE.DirectionalLight(0xffe2bd, 2.2); key.position.set(2.5, 3.5, 3.5); scene.add(key);
+      const rim = new THREE.DirectionalLight(0x8fb4ff, 2.0); rim.position.set(-2.5, 2.5, -3); scene.add(rim);
+      const amber = new THREE.DirectionalLight(0xffb347, 0.8); amber.position.set(3, 1, -2); scene.add(amber);
+
+      // ---------- animation (pure function of t) ----------
+      const lerp = (a, b, k) => a + (b - a) * k;
+      const ease = (k) => k < 0 ? 0 : k > 1 ? 1 : k * k * (3 - 2 * k);
+      function render(t) {
+        const turn = t < 6 ? (t / 6) * Math.PI * 2 : 0.35;
+        max.rotation.y = turn;
+        // idle breathing + small arm sway
+        const br = Math.sin(t * 2.4) * 0.006;
+        head.position.y = 1.64 + br; head.rotation.z = Math.sin(t * 1.3) * 0.03;
+        armL.sh.rotation.z = -0.13 - Math.sin(t * 2.4) * 0.02; armR.sh.rotation.z = 0.13 + Math.sin(t * 2.4) * 0.02;
+        armL.el.rotation.x = -0.12; armR.el.rotation.x = -0.12;
+        // blink
+        const bl = (t % 3.1) > 2.95 ? 0.12 : 1; eyes.scale.y = bl;
+        // camera: full body turntable, then push to face
+        const k = ease((t - 6) / 1.2);
+        camera.position.set(lerp(0, 0.18, k), lerp(1.0, 1.66, k), lerp(4.6, 1.15, k));
+        camera.lookAt(0, lerp(0.95, 1.63, k), 0);
+        renderer.render(scene, camera);
+      }
+      window.addEventListener("hf-seek", (e) => render(e.detail.time));
+      render(0);
+      window.__timelines = window.__timelines || {};
+      window.__timelines["main"] = gsap.timeline({ paused: true });
+    </script>
+  </body>
+</html>

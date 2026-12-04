@@ -1,0 +1,18 @@
+{
+ "video": "C:/English Channel/studio/episodes/video04/renders/v04_clean_nosubs.mp4",
+ "audio": "C:/English Channel/studio/episodes/video04/audio/mix_full.wav",
+ "words": "C:/English Channel/studio/public/episodes/video04/words.json",
+ "endcard": "FULL STORY ON THE CHANNEL",
+ "caps_to_end": true,
+ "start": 61.05,
+ "end": 82.1,
+ "hook": "What if you could solve your professor's 30-year problem in 9 seconds?",
+ "keywords": [
+  "nine",
+  "thirty",
+  "floor",
+  "job"
+ ],
+ "out": "episodes/shorts/v04_s1_professor.mp4",
+ "fade_in": 0.02
+}

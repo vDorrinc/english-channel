@@ -1,0 +1,45 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=800, height=800" />
+    <script src="https://cdn.jsdelivr.net/npm/gsap@3.15.0/dist/gsap.min.js"></script>
+    <style>
+      * { margin: 0; padding: 0; box-sizing: border-box; }
+      html, body { width: 800px; height: 800px; overflow: hidden; background: #1F2F5E; }
+      #root { position: relative; width: 800px; height: 800px; }
+      #logo { position: absolute; left: 0; top: 0; width: 800px; height: 800px; }
+    </style>
+  </head>
+  <body>
+    <div id="root" data-composition-id="main" data-start="0" data-duration="1" data-width="800" data-height="800">
+      <svg id="logo" viewBox="0 0 800 800">
+        <defs>
+          <radialGradient id="bg" cx="50%" cy="42%" r="62%">
+            <stop offset="0" stop-color="#2D4382"/><stop offset="1" stop-color="#16224A"/>
+          </radialGradient>
+        </defs>
+        <rect width="800" height="800" fill="url(#bg)"/>
+        <!-- soft amber ring (shows inside the round crop) -->
+        <circle cx="400" cy="400" r="372" fill="none" stroke="#E8B04A" stroke-width="14" opacity=".9"/>
+        <!-- question mark body: ink outline then amber -->
+        <path d="M268 360 Q268 205 400 205 Q532 205 532 330 Q532 410 452 446 Q404 468 404 520 L404 548" fill="none" stroke="#1B1A1F" stroke-width="122" stroke-linecap="round" stroke-linejoin="round"/>
+        <path d="M268 360 Q268 205 400 205 Q532 205 532 330 Q532 410 452 446 Q404 468 404 520 L404 548" fill="none" stroke="#E8B04A" stroke-width="92" stroke-linecap="round" stroke-linejoin="round"/>
+        <circle cx="404" cy="664" r="60" fill="#E8B04A" stroke="#1B1A1F" stroke-width="15"/>
+        <!-- Max's quiff on top -->
+        <path d="M262 236 Q250 120 380 104 Q520 92 560 196 Q520 168 482 182 Q452 146 404 170 Q356 140 318 182 Q290 196 262 236 Z" fill="#5A3D2B" stroke="#1B1A1F" stroke-width="14" stroke-linejoin="round"/>
+        <path d="M330 140 Q400 110 486 130 Q450 128 420 146 Q380 126 330 140 Z" fill="#7A5640"/>
+        <!-- Max's glasses + eyes -->
+        <rect x="262" y="250" width="124" height="92" rx="22" fill="#FFFFFF" stroke="#1B1A1F" stroke-width="18"/>
+        <rect x="414" y="250" width="124" height="92" rx="22" fill="#FFFFFF" stroke="#1B1A1F" stroke-width="18"/>
+        <path d="M386 290 Q400 278 414 290" fill="none" stroke="#1B1A1F" stroke-width="16" stroke-linecap="round"/>
+        <circle cx="332" cy="300" r="22" fill="#4A2E1E"/><circle cx="484" cy="300" r="22" fill="#4A2E1E"/>
+        <circle cx="340" cy="291" r="7" fill="#fff"/><circle cx="492" cy="291" r="7" fill="#fff"/>
+      </svg>
+    </div>
+    <script>
+      window.__timelines = window.__timelines || {};
+      window.__timelines["main"] = gsap.timeline({ paused: true });
+    </script>
+  </body>
+</html>

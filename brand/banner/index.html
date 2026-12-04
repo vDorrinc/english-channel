@@ -1,0 +1,81 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=2560, height=1440" />
+    <script src="https://cdn.jsdelivr.net/npm/gsap@3.15.0/dist/gsap.min.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/three@0.160.0/build/three.min.js"></script>
+    <script src="assets/max3d.js"></script>
+    <style>
+      * { margin: 0; padding: 0; box-sizing: border-box; }
+      html, body { width: 2560px; height: 1440px; overflow: hidden; background: #16224A; }
+      #root { position: relative; width: 2560px; height: 1440px; font-family: "Archivo Black", sans-serif; }
+      #bg { position: absolute; left: 0; top: 0; width: 2560px; height: 1440px; }
+      #stage { position: absolute; left: 0; top: 0; width: 2560px; height: 1440px; }
+      .t { position: absolute; white-space: nowrap; }
+      #t1 { left: 560px; top: 548px; font-size: 150px; line-height: 1; color: #E8B04A; text-shadow: 9px 9px 0 #1B1A1F; letter-spacing: -2px; }
+      #t2 { left: 566px; top: 706px; font-size: 96px; line-height: 1; color: #F6F1E7; text-shadow: 7px 7px 0 #1B1A1F; }
+      #t3 { left: 570px; top: 832px; font-family: "Nunito", sans-serif; font-weight: 800; font-size: 40px; color: #A9C8F0; }
+      #t3 b { color: #E8B04A; }
+    </style>
+  </head>
+  <body>
+    <div id="root" data-composition-id="main" data-start="0" data-duration="1" data-width="2560" data-height="1440">
+      <svg id="bg" viewBox="0 0 2560 1440">
+        <defs>
+          <radialGradient id="g" cx="62%" cy="50%" r="70%">
+            <stop offset="0" stop-color="#2D4382"/><stop offset="0.6" stop-color="#1F2F5E"/><stop offset="1" stop-color="#121a38"/>
+          </radialGradient>
+          <pattern id="grid" width="80" height="80" patternUnits="userSpaceOnUse">
+            <path d="M80 0 L0 0 0 80" fill="none" stroke="#ffffff" stroke-opacity=".05" stroke-width="2"/>
+          </pattern>
+        </defs>
+        <rect width="2560" height="1440" fill="url(#g)"/>
+        <rect width="2560" height="1440" fill="url(#grid)"/>
+        <!-- big faint question marks (visible on TV / wide crops) -->
+        <g font-family="Archivo Black" fill="#E8B04A" opacity=".08">
+          <text x="120" y="1080" font-size="760">?</text>
+          <text x="2140" y="520" font-size="520" transform="rotate(14 2300 400)">?</text>
+          <text x="1340" y="1420" font-size="360" transform="rotate(-10 1420 1300)">?</text>
+        </g>
+        <!-- amber spotlight pool behind Max -->
+        <ellipse cx="1880" cy="720" rx="360" ry="300" fill="#E8B04A" opacity=".12"/>
+      </svg>
+      <canvas id="stage" width="2560" height="1440"></canvas>
+      <div id="t1" class="t">MAXED OUT</div>
+      <div id="t2" class="t">WHAT IF…?</div>
+      <div id="t3" class="t">Animated "What If" stories · <b>New video every week</b></div>
+    </div>
+    <script>
+      const renderer = new THREE.WebGLRenderer({ canvas: document.getElementById("stage"), antialias: true, alpha: true, preserveDrawingBuffer: true });
+      renderer.setPixelRatio(1); renderer.setSize(2560, 1440, false);
+      renderer.outputColorSpace = THREE.SRGBColorSpace; renderer.setClearColor(0x000000, 0);
+      const scene = new THREE.Scene();
+      const M = buildMax(THREE, scene);
+
+      // pose: friendly wave with the viewer-right arm, slight turn toward the title
+      M.max.position.set(0.9, 0, 0);
+      M.max.rotation.y = -0.38;
+      M.armR.sh.rotation.set(0.15, 0, 0.85);
+      M.armR.el.rotation.set(0, 0, 2.05);
+      M.armR.wr.rotation.set(0, 0.4, 0.15);
+      M.armL.sh.rotation.set(0.05, 0, -0.16);
+      M.armL.el.rotation.set(-0.25, 0, 0);
+      M.head.rotation.set(0.04, 0.12, 0.08);
+      M.mouth.scale.set(1.35, 1.35, 1);
+
+      scene.add(new THREE.HemisphereLight(0xc9d8ff, 0x1a2040, 1.1));
+      const key = new THREE.DirectionalLight(0xffe2bd, 2.3); key.position.set(-1.5, 3.2, 4); scene.add(key);
+      const rim = new THREE.DirectionalLight(0x8fb4ff, 2.2); rim.position.set(3.5, 2.5, -3); scene.add(rim);
+      const amber = new THREE.DirectionalLight(0xffb347, 1.0); amber.position.set(4, 1.2, 1); scene.add(amber);
+
+      const camera = new THREE.PerspectiveCamera(30, 2560 / 1440, 0.05, 100);
+      camera.position.set(0, 1.5, 5.0); camera.lookAt(0, 1.5, 0);
+      function render() { renderer.render(scene, camera); }
+      window.addEventListener("hf-seek", render);
+      render();
+      window.__timelines = window.__timelines || {};
+      window.__timelines["main"] = gsap.timeline({ paused: true });
+    </script>
+  </body>
+</html>

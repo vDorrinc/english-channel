@@ -1,0 +1,39 @@
+{
+  "character": "MAX",
+  "status": "LOCKED - approved v2 (19-year-old Max). Do not redesign, re-proportion, recolour or re-costume without the channel owner's approval.",
+  "source": {
+    "canonical": "src/lib/max/buildMax.ts",
+    "origin": "1:1 port of video03/assets/max3d.js (the approved model used in Videos 02 and 03)",
+    "format": "procedural three.js scene graph (no .glb yet)",
+    "glb": null,
+    "glbNote": "A .glb export is not available yet. buildMax.ts is the source of truth; if a .glb is created later it must be exported from this builder and visually compared before use."
+  },
+  "units": "metres",
+  "height_m": 1.88,
+  "origin": "between the feet, on the ground plane (y = 0)",
+  "axes": { "up": "+Y", "forward": "+Z (MAX faces +Z at rotation.y = 0)", "right": "-X from MAX's point of view (+X is MAX's left)" },
+  "rig": {
+    "type": "hierarchical joint groups (rigid parts, no skinning)",
+    "root": "MAX (animated by clips: small bob / lean); scene places MAX through the parent group MAX_mover",
+    "joints": ["hipL", "kneeL", "hipR", "kneeR", "shoulderL", "elbowL", "wristL", "shoulderR", "elbowR", "wristR", "head", "eyes"],
+    "face": ["eyes (scale)", "browL", "browR", "mouth (smile arc; rotation.z 0 = frown)", "mouthO (open mouth, hidden by default)"],
+    "rest_pose": { "shoulderL.rotation.z": -0.13, "shoulderR.rotation.z": 0.13, "elbow.rotation.x": 0 }
+  },
+  "materials": {
+    "style": "MeshStandardMaterial, roughness 0.78, metalness 0 + inverted-hull ink outline (#1B1A1F)",
+    "colors": { "skin": "#E9A77A", "hair": "#5A3D2B", "jacket (navy bomber)": "#1F2F5E", "hoodie": "#A9C8F0", "patch": "#E8B04A", "jeans": "#5C6170", "shoes": "#F3EFE6", "watch": "#C9CCD1" },
+    "signature_details": ["black rectangular glasses", "textured quiff + side fade + sideburns", "navy bomber over light-blue hoodie", "yellow '?' patch on left chest", "silver watch on left wrist", "white sneakers with navy stripe", "human hands with five fingers"]
+  },
+  "clips": {
+    "idle": { "duration": 2.4, "loop": true },
+    "walk": { "duration": 1.0, "loop": true, "speed_m_per_s": 1.24, "note": "two steps per cycle; footstep contacts at 0.25 and 0.75 of the cycle" },
+    "lookAround": { "duration": 3.2, "loop": false },
+    "shiver": { "duration": 1.6, "loop": false, "holds_last_pose": true },
+    "surprised": { "duration": 1.4, "loop": false, "holds_last_pose": true, "includes_face": true },
+    "faceWorried": { "duration": 1.0, "loop": true, "face_only": true },
+    "blink": { "duration": 3.3, "loop": true, "face_only": true },
+    "talk": { "duration": 0.6, "loop": true, "face_only": true },
+    "point": { "duration": 1.2, "loop": false, "holds_last_pose": true },
+    "wave": { "duration": 1.0, "loop": true }
+  }
+}

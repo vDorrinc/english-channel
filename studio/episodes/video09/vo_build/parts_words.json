@@ -1,0 +1,5932 @@
+{
+"part1": [
+{
+"text": "For",
+"start": 0.0,
+"end": 0.18
+},
+{
+"text": "24",
+"start": 0.18,
+"end": 0.94
+},
+{
+"text": "hours,",
+"start": 0.94,
+"end": 1.88
+},
+{
+"text": "you're",
+"start": 2.28,
+"end": 2.54
+},
+{
+"text": "reborn",
+"start": 2.54,
+"end": 3.14
+},
+{
+"text": "as",
+"start": 3.14,
+"end": 3.52
+},
+{
+"text": "your",
+"start": 3.52,
+"end": 3.74
+},
+{
+"text": "own",
+"start": 3.74,
+"end": 4.06
+},
+{
+"text": "grandchild.",
+"start": 4.06,
+"end": 5.1
+},
+{
+"text": "You",
+"start": 5.3,
+"end": 5.36
+},
+{
+"text": "can't",
+"start": 5.36,
+"end": 5.66
+},
+{
+"text": "say",
+"start": 5.66,
+"end": 5.8
+},
+{
+"text": "a",
+"start": 5.8,
+"end": 5.98
+},
+{
+"text": "word,",
+"start": 5.98,
+"end": 6.26
+},
+{
+"text": "but",
+"start": 6.46,
+"end": 6.6
+},
+{
+"text": "before",
+"start": 6.6,
+"end": 7.02
+},
+{
+"text": "midnight,",
+"start": 7.02,
+"end": 7.44
+},
+{
+"text": "the",
+"start": 7.74,
+"end": 7.8
+},
+{
+"text": "old",
+"start": 7.8,
+"end": 8.0
+},
+{
+"text": "man",
+"start": 8.0,
+"end": 8.2
+},
+{
+"text": "holding",
+"start": 8.2,
+"end": 8.52
+},
+{
+"text": "you",
+"start": 8.52,
+"end": 8.84
+},
+{
+"text": "figures",
+"start": 8.84,
+"end": 9.24
+},
+{
+"text": "out",
+"start": 9.24,
+"end": 9.62
+},
+{
+"text": "why",
+"start": 9.62,
+"end": 10.1
+},
+{
+"text": "you're",
+"start": 10.1,
+"end": 10.42
+},
+{
+"text": "here.",
+"start": 10.42,
+"end": 10.78
+},
+{
+"text": "60",
+"start": 11.7,
+"end": 11.82
+},
+{
+"text": "years",
+"start": 11.82,
+"end": 12.14
+},
+{
+"text": "from",
+"start": 12.14,
+"end": 12.38
+},
+{
+"text": "now,",
+"start": 12.38,
+"end": 12.66
+},
+{
+"text": "and",
+"start": 12.94,
+"end": 13.08
+},
+{
+"text": "the",
+"start": 13.08,
+"end": 13.22
+},
+{
+"text": "old",
+"start": 13.22,
+"end": 13.56
+},
+{
+"text": "man",
+"start": 13.56,
+"end": 13.9
+},
+{
+"text": "is",
+"start": 13.9,
+"end": 14.4
+},
+{
+"text": "you.",
+"start": 14.4,
+"end": 14.78
+},
+{
+"text": "You're",
+"start": 15.68,
+"end": 16.22
+},
+{
+"text": "Max,",
+"start": 16.22,
+"end": 16.42
+},
+{
+"text": "19.",
+"start": 16.96,
+"end": 17.6
+},
+{
+"text": "Three",
+"start": 18.42,
+"end": 18.66
+},
+{
+"text": "nights",
+"start": 18.66,
+"end": 18.88
+},
+{
+"text": "ago,",
+"start": 18.88,
+"end": 19.16
+},
+{
+"text": "a",
+"start": 19.42,
+"end": 19.56
+},
+{
+"text": "text",
+"start": 19.56,
+"end": 19.84
+},
+{
+"text": "came",
+"start": 19.84,
+"end": 20.16
+},
+{
+"text": "from",
+"start": 20.16,
+"end": 20.36
+},
+{
+"text": "a",
+"start": 20.36,
+"end": 20.5
+},
+{
+"text": "number",
+"start": 20.5,
+"end": 20.74
+},
+{
+"text": "you",
+"start": 20.74,
+"end": 21.18
+},
+{
+"text": "don't",
+"start": 21.18,
+"end": 21.42
+},
+{
+"text": "know.",
+"start": 21.42,
+"end": 21.74
+},
+{
+"text": "Nice",
+"start": 22.28,
+"end": 22.46
+},
+{
+"text": "call",
+"start": 22.46,
+"end": 22.84
+},
+{
+"text": "on",
+"start": 22.84,
+"end": 23.08
+},
+{
+"text": "the",
+"start": 23.08,
+"end": 23.3
+},
+{
+"text": "cubs.",
+"start": 23.3,
+"end": 23.86
+},
+{
+"text": "Signed,",
+"start": 24.22,
+"end": 24.4
+},
+{
+"text": "D.",
+"start": 25.0,
+"end": 25.02
+},
+{
+"text": "I.",
+"start": 25.7,
+"end": 25.72
+},
+{
+"text": "Your",
+"start": 26.38,
+"end": 26.72
+},
+{
+"text": "dad's",
+"start": 26.72,
+"end": 27.16
+},
+{
+"text": "name",
+"start": 27.16,
+"end": 27.34
+},
+{
+"text": "starts",
+"start": 27.34,
+"end": 27.8
+},
+{
+"text": "with",
+"start": 27.8,
+"end": 28.06
+},
+{
+"text": "D.",
+"start": 28.06,
+"end": 28.5
+},
+{
+"text": "You",
+"start": 29.1,
+"end": 29.66
+},
+{
+"text": "fell",
+"start": 29.66,
+"end": 29.96
+},
+{
+"text": "asleep",
+"start": 29.96,
+"end": 30.6
+},
+{
+"text": "holding",
+"start": 30.6,
+"end": 30.94
+},
+{
+"text": "the",
+"start": 30.94,
+"end": 31.16
+},
+{
+"text": "spiral",
+"start": 31.16,
+"end": 31.64
+},
+{
+"text": "stone,",
+"start": 31.64,
+"end": 32.0
+},
+{
+"text": "trying",
+"start": 32.18,
+"end": 32.36
+},
+{
+"text": "to",
+"start": 32.36,
+"end": 32.56
+},
+{
+"text": "figure",
+"start": 32.56,
+"end": 32.72
+},
+{
+"text": "out",
+"start": 32.72,
+"end": 32.98
+},
+{
+"text": "what",
+"start": 32.98,
+"end": 33.28
+},
+{
+"text": "that",
+"start": 33.28,
+"end": 33.54
+},
+{
+"text": "means.",
+"start": 33.54,
+"end": 34.16
+},
+{
+"text": "At",
+"start": 34.84,
+"end": 34.94
+},
+{
+"text": "midnight,",
+"start": 34.94,
+"end": 35.46
+},
+{
+"text": "the",
+"start": 35.78,
+"end": 35.86
+},
+{
+"text": "stone",
+"start": 35.86,
+"end": 36.28
+},
+{
+"text": "got",
+"start": 36.28,
+"end": 36.56
+},
+{
+"text": "warm.",
+"start": 36.56,
+"end": 37.02
+},
+{
+"text": "You",
+"start": 37.86,
+"end": 38.08
+},
+{
+"text": "open",
+"start": 38.08,
+"end": 38.4
+},
+{
+"text": "your",
+"start": 38.4,
+"end": 38.62
+},
+{
+"text": "eyes,",
+"start": 38.62,
+"end": 38.96
+},
+{
+"text": "and",
+"start": 39.36,
+"end": 39.42
+},
+{
+"text": "everything",
+"start": 39.42,
+"end": 40.12
+},
+{
+"text": "past",
+"start": 40.12,
+"end": 40.62
+},
+{
+"text": "your",
+"start": 40.62,
+"end": 40.9
+},
+{
+"text": "nose",
+"start": 40.9,
+"end": 41.32
+},
+{
+"text": "is",
+"start": 41.32,
+"end": 41.7
+},
+{
+"text": "a",
+"start": 41.7,
+"end": 42.08
+},
+{
+"text": "blur.",
+"start": 42.08,
+"end": 42.5
+},
+{
+"text": "You",
+"start": 43.46,
+"end": 43.88
+},
+{
+"text": "try",
+"start": 43.88,
+"end": 44.08
+},
+{
+"text": "to",
+"start": 44.08,
+"end": 44.2
+},
+{
+"text": "sit",
+"start": 44.2,
+"end": 44.34
+},
+{
+"text": "up.",
+"start": 44.34,
+"end": 44.6
+},
+{
+"text": "Your",
+"start": 45.16,
+"end": 45.3
+},
+{
+"text": "head",
+"start": 45.3,
+"end": 45.5
+},
+{
+"text": "weighs",
+"start": 45.5,
+"end": 45.74
+},
+{
+"text": "more",
+"start": 45.74,
+"end": 46.24
+},
+{
+"text": "than",
+"start": 46.24,
+"end": 46.5
+},
+{
+"text": "your",
+"start": 46.5,
+"end": 46.62
+},
+{
+"text": "whole",
+"start": 46.62,
+"end": 46.88
+},
+{
+"text": "body.",
+"start": 46.88,
+"end": 47.32
+},
+{
+"text": "It",
+"start": 47.72,
+"end": 47.88
+},
+{
+"text": "flops",
+"start": 47.88,
+"end": 48.36
+},
+{
+"text": "to",
+"start": 48.36,
+"end": 48.56
+},
+{
+"text": "the",
+"start": 48.56,
+"end": 48.68
+},
+{
+"text": "side",
+"start": 48.68,
+"end": 49.08
+},
+{
+"text": "like",
+"start": 49.08,
+"end": 49.28
+},
+{
+"text": "a",
+"start": 49.28,
+"end": 49.42
+},
+{
+"text": "bowling",
+"start": 49.42,
+"end": 49.9
+},
+{
+"text": "ball",
+"start": 49.9,
+"end": 50.18
+},
+{
+"text": "on",
+"start": 50.18,
+"end": 50.42
+},
+{
+"text": "a",
+"start": 50.42,
+"end": 50.56
+},
+{
+"text": "noodle.",
+"start": 50.56,
+"end": 50.98
+},
+{
+"text": "You",
+"start": 51.76,
+"end": 51.98
+},
+{
+"text": "try",
+"start": 51.98,
+"end": 52.22
+},
+{
+"text": "to",
+"start": 52.22,
+"end": 52.36
+},
+{
+"text": "say,",
+"start": 52.36,
+"end": 52.6
+},
+{
+"text": "where",
+"start": 52.98,
+"end": 53.22
+},
+{
+"text": "am",
+"start": 53.22,
+"end": 53.5
+},
+{
+"text": "I?",
+"start": 53.5,
+"end": 53.92
+},
+{
+"text": "It",
+"start": 54.48,
+"end": 54.86
+},
+{
+"text": "comes",
+"start": 54.86,
+"end": 55.08
+},
+{
+"text": "out",
+"start": 55.08,
+"end": 55.28
+},
+{
+"text": "as",
+"start": 55.28,
+"end": 55.42
+},
+{
+"text": "a",
+"start": 55.42,
+"end": 55.7
+},
+{
+"text": "scream.",
+"start": 55.7,
+"end": 56.06
+},
+{
+"text": "A",
+"start": 56.84,
+"end": 57.12
+},
+{
+"text": "nurse",
+"start": 57.12,
+"end": 57.44
+},
+{
+"text": "picks",
+"start": 57.44,
+"end": 57.72
+},
+{
+"text": "you",
+"start": 57.72,
+"end": 57.96
+},
+{
+"text": "up",
+"start": 57.96,
+"end": 58.2
+},
+{
+"text": "like",
+"start": 58.2,
+"end": 58.56
+},
+{
+"text": "you",
+"start": 58.56,
+"end": 58.76
+},
+{
+"text": "weigh",
+"start": 58.76,
+"end": 58.98
+},
+{
+"text": "nothing.",
+"start": 58.98,
+"end": 59.6
+},
+{
+"text": "Because",
+"start": 60.4,
+"end": 60.82
+},
+{
+"text": "you",
+"start": 60.82,
+"end": 61.14
+},
+{
+"text": "weigh",
+"start": 61.14,
+"end": 61.4
+},
+{
+"text": "nothing.",
+"start": 61.4,
+"end": 62.0
+},
+{
+"text": "Seven",
+"start": 62.62,
+"end": 62.88
+},
+{
+"text": "pounds.",
+"start": 62.88,
+"end": 63.34
+},
+{
+"text": "You",
+"start": 63.82,
+"end": 63.92
+},
+{
+"text": "used",
+"start": 63.92,
+"end": 64.12
+},
+{
+"text": "to",
+"start": 64.12,
+"end": 64.3
+},
+{
+"text": "bench",
+"start": 64.3,
+"end": 64.54
+},
+{
+"text": "press",
+"start": 64.54,
+"end": 64.8
+},
+{
+"text": "more",
+"start": 64.8,
+"end": 65.0
+},
+{
+"text": "than",
+"start": 65.0,
+"end": 65.16
+},
+{
+"text": "that",
+"start": 65.16,
+"end": 65.34
+},
+{
+"text": "by",
+"start": 65.34,
+"end": 65.52
+},
+{
+"text": "accident.",
+"start": 65.52,
+"end": 66.04
+},
+{
+"text": "There's",
+"start": 67.1,
+"end": 67.3
+},
+{
+"text": "a",
+"start": 67.3,
+"end": 67.4
+},
+{
+"text": "bracelet",
+"start": 67.4,
+"end": 67.92
+},
+{
+"text": "on",
+"start": 67.92,
+"end": 68.24
+},
+{
+"text": "your",
+"start": 68.24,
+"end": 68.4
+},
+{
+"text": "wrist.",
+"start": 68.4,
+"end": 68.78
+},
+{
+"text": "Baby",
+"start": 69.18,
+"end": 69.34
+},
+{
+"text": "boy,",
+"start": 69.34,
+"end": 69.76
+},
+{
+"text": "Hale.",
+"start": 70.32,
+"end": 70.36
+},
+{
+"text": "Hale,",
+"start": 71.32,
+"end": 71.88
+},
+{
+"text": "that's",
+"start": 72.36,
+"end": 72.82
+},
+{
+"text": "your",
+"start": 72.82,
+"end": 72.92
+},
+{
+"text": "last",
+"start": 72.92,
+"end": 73.24
+},
+{
+"text": "name.",
+"start": 73.24,
+"end": 73.66
+},
+{
+"text": "The",
+"start": 74.62,
+"end": 74.74
+},
+{
+"text": "nurse",
+"start": 74.74,
+"end": 74.96
+},
+{
+"text": "turns",
+"start": 74.96,
+"end": 75.2
+},
+{
+"text": "to",
+"start": 75.2,
+"end": 75.46
+},
+{
+"text": "someone",
+"start": 75.46,
+"end": 75.66
+},
+{
+"text": "in",
+"start": 75.66,
+"end": 75.84
+},
+{
+"text": "the",
+"start": 75.84,
+"end": 75.94
+},
+{
+"text": "doorway",
+"start": 75.94,
+"end": 76.22
+},
+{
+"text": "and",
+"start": 76.22,
+"end": 76.4
+},
+{
+"text": "says,",
+"start": 76.4,
+"end": 76.6
+},
+{
+"text": "we're",
+"start": 77.18,
+"end": 77.32
+},
+{
+"text": "calling",
+"start": 77.32,
+"end": 77.64
+},
+{
+"text": "him",
+"start": 77.64,
+"end": 77.9
+},
+{
+"text": "Max,",
+"start": 77.9,
+"end": 78.38
+},
+{
+"text": "right?",
+"start": 78.76,
+"end": 79.0
+},
+{
+"text": "After",
+"start": 79.54,
+"end": 79.84
+},
+{
+"text": "his",
+"start": 79.84,
+"end": 80.08
+},
+{
+"text": "grandpa?",
+"start": 80.08,
+"end": 80.74
+}
+],
+"part2": [
+{
+"text": "You",
+"start": 0.0,
+"end": 0.18
+},
+{
+"text": "are",
+"start": 0.18,
+"end": 0.3
+},
+{
+"text": "named",
+"start": 0.3,
+"end": 0.7
+},
+{
+"text": "after",
+"start": 0.7,
+"end": 1.14
+},
+{
+"text": "yourself.",
+"start": 1.14,
+"end": 1.72
+},
+{
+"text": "You",
+"start": 2.2,
+"end": 2.32
+},
+{
+"text": "don't",
+"start": 2.32,
+"end": 2.46
+},
+{
+"text": "know",
+"start": 2.46,
+"end": 2.6
+},
+{
+"text": "how",
+"start": 2.6,
+"end": 2.76
+},
+{
+"text": "to",
+"start": 2.76,
+"end": 2.84
+},
+{
+"text": "feel",
+"start": 2.84,
+"end": 3.0
+},
+{
+"text": "about",
+"start": 3.0,
+"end": 3.2
+},
+{
+"text": "that,",
+"start": 3.2,
+"end": 3.44
+},
+{
+"text": "so",
+"start": 3.52,
+"end": 3.62
+},
+{
+"text": "you",
+"start": 3.62,
+"end": 3.82
+},
+{
+"text": "cry.",
+"start": 3.82,
+"end": 4.22
+},
+{
+"text": "It's",
+"start": 4.58,
+"end": 4.72
+},
+{
+"text": "the",
+"start": 4.72,
+"end": 4.88
+},
+{
+"text": "only",
+"start": 4.88,
+"end": 5.22
+},
+{
+"text": "thing",
+"start": 5.22,
+"end": 5.7
+},
+{
+"text": "this",
+"start": 5.7,
+"end": 6.0
+},
+{
+"text": "body",
+"start": 6.0,
+"end": 6.36
+},
+{
+"text": "is",
+"start": 6.36,
+"end": 6.66
+},
+{
+"text": "good",
+"start": 6.66,
+"end": 7.0
+},
+{
+"text": "at.",
+"start": 7.0,
+"end": 7.34
+},
+{
+"text": "The",
+"start": 8.22,
+"end": 8.36
+},
+{
+"text": "nurse",
+"start": 8.36,
+"end": 8.54
+},
+{
+"text": "carries",
+"start": 8.54,
+"end": 8.88
+},
+{
+"text": "you",
+"start": 8.88,
+"end": 9.1
+},
+{
+"text": "past",
+"start": 9.1,
+"end": 9.32
+},
+{
+"text": "a",
+"start": 9.32,
+"end": 9.52
+},
+{
+"text": "window,",
+"start": 9.52,
+"end": 9.82
+},
+{
+"text": "and",
+"start": 10.08,
+"end": 10.16
+},
+{
+"text": "for",
+"start": 10.16,
+"end": 10.3
+},
+{
+"text": "a",
+"start": 10.3,
+"end": 10.54
+},
+{
+"text": "second,",
+"start": 10.54,
+"end": 10.88
+},
+{
+"text": "the",
+"start": 11.14,
+"end": 11.3
+},
+{
+"text": "blur",
+"start": 11.3,
+"end": 11.66
+},
+{
+"text": "clears.",
+"start": 11.66,
+"end": 12.26
+},
+{
+"text": "There",
+"start": 13.34,
+"end": 13.56
+},
+{
+"text": "are",
+"start": 13.56,
+"end": 13.74
+},
+{
+"text": "little",
+"start": 13.74,
+"end": 14.12
+},
+{
+"text": "drones",
+"start": 14.12,
+"end": 14.62
+},
+{
+"text": "floating",
+"start": 14.62,
+"end": 15.04
+},
+{
+"text": "past",
+"start": 15.04,
+"end": 15.4
+},
+{
+"text": "the",
+"start": 15.4,
+"end": 15.58
+},
+{
+"text": "glass,",
+"start": 15.58,
+"end": 15.98
+},
+{
+"text": "carrying",
+"start": 16.2,
+"end": 16.68
+},
+{
+"text": "boxes.",
+"start": 16.68,
+"end": 17.4
+},
+{
+"text": "The",
+"start": 18.0,
+"end": 18.1
+},
+{
+"text": "wall",
+"start": 18.1,
+"end": 18.3
+},
+{
+"text": "says",
+"start": 18.3,
+"end": 18.7
+},
+{
+"text": "December",
+"start": 18.7,
+"end": 19.22
+},
+{
+"text": "8th,",
+"start": 19.22,
+"end": 19.88
+},
+{
+"text": "2086.",
+"start": 19.88,
+"end": 20.84
+},
+{
+"text": "60",
+"start": 21.94,
+"end": 22.3
+},
+{
+"text": "years,",
+"start": 22.3,
+"end": 22.74
+},
+{
+"text": "you",
+"start": 23.04,
+"end": 23.26
+},
+{
+"text": "did",
+"start": 23.26,
+"end": 23.38
+},
+{
+"text": "the",
+"start": 23.38,
+"end": 23.5
+},
+{
+"text": "math",
+"start": 23.5,
+"end": 23.7
+},
+{
+"text": "twice",
+"start": 23.7,
+"end": 24.18
+},
+{
+"text": "because",
+"start": 24.18,
+"end": 24.54
+},
+{
+"text": "you're",
+"start": 24.54,
+"end": 24.78
+},
+{
+"text": "bad",
+"start": 24.78,
+"end": 24.96
+},
+{
+"text": "at",
+"start": 24.96,
+"end": 25.12
+},
+{
+"text": "math,",
+"start": 25.12,
+"end": 25.48
+},
+{
+"text": "then",
+"start": 25.54,
+"end": 25.8
+},
+{
+"text": "you",
+"start": 25.8,
+"end": 25.92
+},
+{
+"text": "did",
+"start": 25.92,
+"end": 26.06
+},
+{
+"text": "it",
+"start": 26.06,
+"end": 26.16
+},
+{
+"text": "a",
+"start": 26.16,
+"end": 26.42
+},
+{
+"text": "third",
+"start": 26.42,
+"end": 26.64
+},
+{
+"text": "time.",
+"start": 26.64,
+"end": 27.18
+},
+{
+"text": "If",
+"start": 27.8,
+"end": 28.1
+},
+{
+"text": "this",
+"start": 28.1,
+"end": 28.3
+},
+{
+"text": "is",
+"start": 28.3,
+"end": 28.5
+},
+{
+"text": "2086,",
+"start": 28.5,
+"end": 29.62
+},
+{
+"text": "you're",
+"start": 30.14,
+"end": 30.38
+},
+{
+"text": "79",
+"start": 30.38,
+"end": 30.9
+},
+{
+"text": "years",
+"start": 30.9,
+"end": 31.56
+},
+{
+"text": "old,",
+"start": 31.56,
+"end": 32.02
+},
+{
+"text": "somewhere",
+"start": 32.42,
+"end": 32.72
+},
+{
+"text": "out",
+"start": 32.72,
+"end": 33.04
+},
+{
+"text": "there,",
+"start": 33.04,
+"end": 33.4
+},
+{
+"text": "right",
+"start": 33.84,
+"end": 34.0
+},
+{
+"text": "now.",
+"start": 34.0,
+"end": 34.56
+},
+{
+"text": "A",
+"start": 35.44,
+"end": 35.58
+},
+{
+"text": "woman",
+"start": 35.58,
+"end": 35.72
+},
+{
+"text": "takes",
+"start": 35.72,
+"end": 35.98
+},
+{
+"text": "you",
+"start": 35.98,
+"end": 36.16
+},
+{
+"text": "in",
+"start": 36.16,
+"end": 36.26
+},
+{
+"text": "her",
+"start": 36.26,
+"end": 36.38
+},
+{
+"text": "arms,",
+"start": 36.38,
+"end": 36.76
+},
+{
+"text": "tired",
+"start": 37.12,
+"end": 37.44
+},
+{
+"text": "eyes,",
+"start": 37.44,
+"end": 37.9
+},
+{
+"text": "hair",
+"start": 38.44,
+"end": 38.5
+},
+{
+"text": "in",
+"start": 38.5,
+"end": 38.66
+},
+{
+"text": "a",
+"start": 38.66,
+"end": 38.78
+},
+{
+"text": "messy",
+"start": 38.78,
+"end": 39.06
+},
+{
+"text": "bun,",
+"start": 39.06,
+"end": 39.42
+},
+{
+"text": "she's",
+"start": 39.86,
+"end": 40.02
+},
+{
+"text": "maybe",
+"start": 40.02,
+"end": 40.18
+},
+{
+"text": "30.",
+"start": 40.18,
+"end": 40.64
+},
+{
+"text": "Then",
+"start": 41.92,
+"end": 42.12
+},
+{
+"text": "she",
+"start": 42.12,
+"end": 42.26
+},
+{
+"text": "starts",
+"start": 42.26,
+"end": 42.58
+},
+{
+"text": "humming,",
+"start": 42.58,
+"end": 42.94
+},
+{
+"text": "and",
+"start": 43.28,
+"end": 43.44
+},
+{
+"text": "your",
+"start": 43.44,
+"end": 43.58
+},
+{
+"text": "whole",
+"start": 43.58,
+"end": 43.96
+},
+{
+"text": "body",
+"start": 43.96,
+"end": 44.38
+},
+{
+"text": "goes",
+"start": 44.38,
+"end": 44.66
+},
+{
+"text": "still.",
+"start": 44.66,
+"end": 45.18
+},
+{
+"text": "It's",
+"start": 46.12,
+"end": 46.42
+},
+{
+"text": "the",
+"start": 46.42,
+"end": 46.56
+},
+{
+"text": "song",
+"start": 46.56,
+"end": 46.9
+},
+{
+"text": "your",
+"start": 46.9,
+"end": 47.1
+},
+{
+"text": "mom",
+"start": 47.1,
+"end": 47.4
+},
+{
+"text": "used",
+"start": 47.4,
+"end": 47.68
+},
+{
+"text": "to",
+"start": 47.68,
+"end": 47.88
+},
+{
+"text": "hum",
+"start": 47.88,
+"end": 48.0
+},
+{
+"text": "in",
+"start": 48.0,
+"end": 48.12
+},
+{
+"text": "the",
+"start": 48.12,
+"end": 48.24
+},
+{
+"text": "kitchen,",
+"start": 48.24,
+"end": 48.54
+},
+{
+"text": "the",
+"start": 48.92,
+"end": 49.06
+},
+{
+"text": "one",
+"start": 49.06,
+"end": 49.3
+},
+{
+"text": "nobody",
+"start": 49.3,
+"end": 49.58
+},
+{
+"text": "else",
+"start": 49.58,
+"end": 50.0
+},
+{
+"text": "knows.",
+"start": 50.0,
+"end": 50.34
+},
+{
+"text": "She",
+"start": 51.2,
+"end": 51.4
+},
+{
+"text": "says,",
+"start": 51.4,
+"end": 51.64
+},
+{
+"text": "hi",
+"start": 52.02,
+"end": 52.24
+},
+{
+"text": "buddy,",
+"start": 52.24,
+"end": 52.46
+},
+{
+"text": "I'm",
+"start": 52.78,
+"end": 53.0
+},
+{
+"text": "your",
+"start": 53.0,
+"end": 53.12
+},
+{
+"text": "mom,",
+"start": 53.12,
+"end": 53.5
+},
+{
+"text": "and",
+"start": 53.5,
+"end": 53.74
+},
+{
+"text": "your",
+"start": 53.74,
+"end": 53.88
+},
+{
+"text": "grandpa",
+"start": 53.88,
+"end": 54.54
+},
+{
+"text": "is",
+"start": 54.54,
+"end": 54.76
+},
+{
+"text": "going",
+"start": 54.76,
+"end": 55.0
+},
+{
+"text": "to",
+"start": 55.0,
+"end": 55.26
+},
+{
+"text": "lose",
+"start": 55.26,
+"end": 55.54
+},
+{
+"text": "his",
+"start": 55.54,
+"end": 55.8
+},
+{
+"text": "mind",
+"start": 55.8,
+"end": 56.14
+},
+{
+"text": "when",
+"start": 56.14,
+"end": 56.32
+},
+{
+"text": "he",
+"start": 56.32,
+"end": 56.46
+},
+{
+"text": "sees",
+"start": 56.46,
+"end": 56.82
+},
+{
+"text": "you.",
+"start": 56.82,
+"end": 57.32
+},
+{
+"text": "Your",
+"start": 58.0,
+"end": 58.1
+},
+{
+"text": "grandpa,",
+"start": 58.1,
+"end": 58.78
+},
+{
+"text": "her",
+"start": 59.16,
+"end": 59.26
+},
+{
+"text": "dad,",
+"start": 59.26,
+"end": 59.68
+},
+{
+"text": "this",
+"start": 60.46,
+"end": 60.84
+},
+{
+"text": "is",
+"start": 60.84,
+"end": 61.28
+},
+{
+"text": "your",
+"start": 61.28,
+"end": 61.48
+},
+{
+"text": "daughter.",
+"start": 61.48,
+"end": 61.86
+},
+{
+"text": "You've",
+"start": 62.62,
+"end": 62.92
+},
+{
+"text": "known",
+"start": 62.92,
+"end": 63.08
+},
+{
+"text": "her",
+"start": 63.08,
+"end": 63.3
+},
+{
+"text": "for",
+"start": 63.3,
+"end": 63.48
+},
+{
+"text": "three",
+"start": 63.48,
+"end": 63.98
+},
+{
+"text": "minutes,",
+"start": 63.98,
+"end": 64.42
+},
+{
+"text": "and",
+"start": 64.64,
+"end": 64.8
+},
+{
+"text": "you'd",
+"start": 64.8,
+"end": 65.04
+},
+{
+"text": "already",
+"start": 65.04,
+"end": 65.5
+},
+{
+"text": "fight",
+"start": 65.5,
+"end": 65.9
+},
+{
+"text": "a",
+"start": 65.9,
+"end": 66.08
+},
+{
+"text": "bear",
+"start": 66.08,
+"end": 66.26
+},
+{
+"text": "for",
+"start": 66.26,
+"end": 66.52
+},
+{
+"text": "her.",
+"start": 66.52,
+"end": 66.82
+},
+{
+"text": "You",
+"start": 67.5,
+"end": 67.78
+},
+{
+"text": "need",
+"start": 67.78,
+"end": 67.98
+},
+{
+"text": "someone",
+"start": 67.98,
+"end": 68.32
+},
+{
+"text": "to",
+"start": 68.32,
+"end": 68.48
+},
+{
+"text": "know",
+"start": 68.48,
+"end": 68.62
+},
+{
+"text": "it's",
+"start": 68.62,
+"end": 68.84
+},
+{
+"text": "you,",
+"start": 68.84,
+"end": 69.12
+},
+{
+"text": "so",
+"start": 69.44,
+"end": 69.76
+},
+{
+"text": "you",
+"start": 69.76,
+"end": 69.94
+},
+{
+"text": "make",
+"start": 69.94,
+"end": 70.16
+},
+{
+"text": "a",
+"start": 70.16,
+"end": 70.34
+},
+{
+"text": "plan,",
+"start": 70.34,
+"end": 70.76
+},
+{
+"text": "morse",
+"start": 71.12,
+"end": 71.42
+},
+{
+"text": "code,",
+"start": 71.42,
+"end": 71.66
+},
+{
+"text": "with",
+"start": 71.92,
+"end": 72.12
+},
+{
+"text": "your",
+"start": 72.12,
+"end": 72.34
+},
+{
+"text": "eyes.",
+"start": 72.34,
+"end": 72.78
+},
+{
+"text": "Problem,",
+"start": 74.3,
+"end": 74.3
+},
+{
+"text": "the",
+"start": 74.74,
+"end": 74.9
+},
+{
+"text": "only",
+"start": 74.9,
+"end": 75.14
+},
+{
+"text": "morse",
+"start": 75.14,
+"end": 75.54
+},
+{
+"text": "code",
+"start": 75.54,
+"end": 75.74
+},
+{
+"text": "you",
+"start": 75.74,
+"end": 75.94
+},
+{
+"text": "know",
+"start": 75.94,
+"end": 76.2
+},
+{
+"text": "is",
+"start": 76.2,
+"end": 76.52
+},
+{
+"text": "SOS",
+"start": 76.52,
+"end": 77.12
+},
+{
+"text": "from",
+"start": 77.12,
+"end": 77.82
+},
+{
+"text": "a",
+"start": 77.82,
+"end": 77.98
+},
+{
+"text": "movie.",
+"start": 77.98,
+"end": 78.34
+},
+{
+"text": "So",
+"start": 79.14,
+"end": 79.4
+},
+{
+"text": "you",
+"start": 79.4,
+"end": 79.6
+},
+{
+"text": "blink",
+"start": 79.6,
+"end": 79.9
+},
+{
+"text": "it,",
+"start": 79.9,
+"end": 80.28
+},
+{
+"text": "three",
+"start": 80.66,
+"end": 80.94
+},
+{
+"text": "short,",
+"start": 80.94,
+"end": 81.38
+},
+{
+"text": "three",
+"start": 82.02,
+"end": 82.34
+},
+{
+"text": "long,",
+"start": 82.34,
+"end": 82.78
+},
+{
+"text": "three",
+"start": 82.78,
+"end": 83.54
+},
+{
+"text": "short.",
+"start": 83.54,
+"end": 83.98
+},
+{
+"text": "The",
+"start": 84.78,
+"end": 85.02
+},
+{
+"text": "nurse",
+"start": 85.02,
+"end": 85.16
+},
+{
+"text": "watches",
+"start": 85.16,
+"end": 85.58
+},
+{
+"text": "you",
+"start": 85.58,
+"end": 85.8
+},
+{
+"text": "for",
+"start": 85.8,
+"end": 85.94
+},
+{
+"text": "a",
+"start": 85.94,
+"end": 86.06
+},
+{
+"text": "while,",
+"start": 86.06,
+"end": 86.32
+},
+{
+"text": "very",
+"start": 86.72,
+"end": 86.96
+},
+{
+"text": "seriously,",
+"start": 86.96,
+"end": 87.44
+},
+{
+"text": "then",
+"start": 87.74,
+"end": 87.82
+},
+{
+"text": "says,",
+"start": 87.82,
+"end": 88.06
+},
+{
+"text": "it's",
+"start": 88.34,
+"end": 88.6
+},
+{
+"text": "just",
+"start": 88.6,
+"end": 88.78
+},
+{
+"text": "gas.",
+"start": 88.78,
+"end": 89.22
+}
+],
+"part3": [
+{
+"text": "Great",
+"start": 0.0,
+"end": 0.4
+},
+{
+"text": "plan,",
+"start": 0.4,
+"end": 0.8
+},
+{
+"text": "Max.",
+"start": 1.04,
+"end": 1.16
+},
+{
+"text": "Then",
+"start": 2.28,
+"end": 2.54
+},
+{
+"text": "it's",
+"start": 2.54,
+"end": 3.1
+},
+{
+"text": "feeding",
+"start": 3.1,
+"end": 3.28
+},
+{
+"text": "time.",
+"start": 3.28,
+"end": 3.68
+},
+{
+"text": "You",
+"start": 4.12,
+"end": 4.14
+},
+{
+"text": "are",
+"start": 4.14,
+"end": 4.38
+},
+{
+"text": "19",
+"start": 4.38,
+"end": 5.14
+},
+{
+"text": "years",
+"start": 5.14,
+"end": 5.52
+},
+{
+"text": "old",
+"start": 5.52,
+"end": 5.94
+},
+{
+"text": "and",
+"start": 5.94,
+"end": 6.14
+},
+{
+"text": "a",
+"start": 6.14,
+"end": 6.3
+},
+{
+"text": "woman",
+"start": 6.3,
+"end": 6.54
+},
+{
+"text": "you",
+"start": 6.54,
+"end": 6.82
+},
+{
+"text": "just",
+"start": 6.82,
+"end": 7.18
+},
+{
+"text": "met",
+"start": 7.18,
+"end": 7.5
+},
+{
+"text": "is",
+"start": 7.5,
+"end": 7.74
+},
+{
+"text": "holding",
+"start": 7.74,
+"end": 8.04
+},
+{
+"text": "a",
+"start": 8.04,
+"end": 8.26
+},
+{
+"text": "bottle",
+"start": 8.26,
+"end": 8.52
+},
+{
+"text": "to",
+"start": 8.52,
+"end": 8.78
+},
+{
+"text": "your",
+"start": 8.78,
+"end": 8.92
+},
+{
+"text": "face.",
+"start": 8.92,
+"end": 9.22
+},
+{
+"text": "You",
+"start": 10.22,
+"end": 10.4
+},
+{
+"text": "refuse",
+"start": 10.4,
+"end": 11.02
+},
+{
+"text": "for",
+"start": 11.02,
+"end": 11.76
+},
+{
+"text": "about",
+"start": 11.76,
+"end": 11.96
+},
+{
+"text": "4",
+"start": 11.96,
+"end": 12.44
+},
+{
+"text": "seconds.",
+"start": 12.44,
+"end": 12.98
+},
+{
+"text": "Then",
+"start": 13.4,
+"end": 13.74
+},
+{
+"text": "this",
+"start": 13.74,
+"end": 14.16
+},
+{
+"text": "body",
+"start": 14.16,
+"end": 14.5
+},
+{
+"text": "decides",
+"start": 14.5,
+"end": 15.0
+},
+{
+"text": "it's",
+"start": 15.0,
+"end": 15.4
+},
+{
+"text": "the",
+"start": 15.4,
+"end": 15.52
+},
+{
+"text": "best",
+"start": 15.52,
+"end": 15.94
+},
+{
+"text": "thing",
+"start": 15.94,
+"end": 16.3
+},
+{
+"text": "you've",
+"start": 16.3,
+"end": 16.6
+},
+{
+"text": "ever",
+"start": 16.6,
+"end": 16.86
+},
+{
+"text": "tasted.",
+"start": 16.86,
+"end": 17.34
+},
+{
+"text": "After",
+"start": 18.32,
+"end": 18.5
+},
+{
+"text": "that,",
+"start": 18.5,
+"end": 18.84
+},
+{
+"text": "she",
+"start": 19.06,
+"end": 19.18
+},
+{
+"text": "pats",
+"start": 19.18,
+"end": 19.46
+},
+{
+"text": "your",
+"start": 19.46,
+"end": 19.66
+},
+{
+"text": "back",
+"start": 19.66,
+"end": 20.0
+},
+{
+"text": "until",
+"start": 20.0,
+"end": 20.28
+},
+{
+"text": "you",
+"start": 20.28,
+"end": 20.56
+},
+{
+"text": "burp",
+"start": 20.56,
+"end": 20.96
+},
+{
+"text": "and",
+"start": 20.96,
+"end": 21.2
+},
+{
+"text": "the",
+"start": 21.2,
+"end": 21.34
+},
+{
+"text": "whole",
+"start": 21.34,
+"end": 21.7
+},
+{
+"text": "room",
+"start": 21.7,
+"end": 22.22
+},
+{
+"text": "claps.",
+"start": 22.22,
+"end": 23.02
+},
+{
+"text": "That's",
+"start": 23.76,
+"end": 24.26
+},
+{
+"text": "the",
+"start": 24.26,
+"end": 24.38
+},
+{
+"text": "most",
+"start": 24.38,
+"end": 24.58
+},
+{
+"text": "anyone",
+"start": 24.58,
+"end": 25.06
+},
+{
+"text": "has",
+"start": 25.06,
+"end": 25.3
+},
+{
+"text": "ever",
+"start": 25.3,
+"end": 25.54
+},
+{
+"text": "cheered",
+"start": 25.54,
+"end": 25.88
+},
+{
+"text": "for",
+"start": 25.88,
+"end": 26.18
+},
+{
+"text": "you.",
+"start": 26.18,
+"end": 26.64
+},
+{
+"text": "Then",
+"start": 27.16,
+"end": 27.48
+},
+{
+"text": "the",
+"start": 27.48,
+"end": 27.62
+},
+{
+"text": "door",
+"start": 27.62,
+"end": 27.84
+},
+{
+"text": "opens",
+"start": 27.84,
+"end": 28.26
+},
+{
+"text": "and",
+"start": 28.26,
+"end": 28.7
+},
+{
+"text": "you",
+"start": 28.7,
+"end": 28.82
+},
+{
+"text": "hear",
+"start": 28.82,
+"end": 29.02
+},
+{
+"text": "a",
+"start": 29.02,
+"end": 29.32
+},
+{
+"text": "cane",
+"start": 29.32,
+"end": 29.5
+},
+{
+"text": "on",
+"start": 29.5,
+"end": 29.7
+},
+{
+"text": "the",
+"start": 29.7,
+"end": 29.84
+},
+{
+"text": "floor.",
+"start": 29.84,
+"end": 30.18
+},
+{
+"text": "An",
+"start": 31.22,
+"end": 31.4
+},
+{
+"text": "old",
+"start": 31.4,
+"end": 31.54
+},
+{
+"text": "man",
+"start": 31.54,
+"end": 31.76
+},
+{
+"text": "walks",
+"start": 31.76,
+"end": 32.08
+},
+{
+"text": "in,",
+"start": 32.08,
+"end": 32.5
+},
+{
+"text": "white",
+"start": 32.78,
+"end": 33.06
+},
+{
+"text": "hair,",
+"start": 33.06,
+"end": 33.36
+},
+{
+"text": "glasses,",
+"start": 33.58,
+"end": 34.0
+},
+{
+"text": "a",
+"start": 34.26,
+"end": 34.28
+},
+{
+"text": "navy",
+"start": 34.28,
+"end": 34.66
+},
+{
+"text": "bomber",
+"start": 34.66,
+"end": 35.02
+},
+{
+"text": "jacket",
+"start": 35.02,
+"end": 35.4
+},
+{
+"text": "so",
+"start": 35.4,
+"end": 35.74
+},
+{
+"text": "old",
+"start": 35.74,
+"end": 36.06
+},
+{
+"text": "the",
+"start": 36.06,
+"end": 36.24
+},
+{
+"text": "color",
+"start": 36.24,
+"end": 36.56
+},
+{
+"text": "has",
+"start": 36.56,
+"end": 36.86
+},
+{
+"text": "given",
+"start": 36.86,
+"end": 37.12
+},
+{
+"text": "up.",
+"start": 37.12,
+"end": 37.44
+},
+{
+"text": "And",
+"start": 38.18,
+"end": 38.66
+},
+{
+"text": "on",
+"start": 38.66,
+"end": 38.92
+},
+{
+"text": "the",
+"start": 38.92,
+"end": 39.08
+},
+{
+"text": "chest,",
+"start": 39.08,
+"end": 39.46
+},
+{
+"text": "a",
+"start": 39.84,
+"end": 39.92
+},
+{
+"text": "yellow",
+"start": 39.92,
+"end": 40.26
+},
+{
+"text": "patch",
+"start": 40.26,
+"end": 40.68
+},
+{
+"text": "with",
+"start": 40.68,
+"end": 40.94
+},
+{
+"text": "a",
+"start": 40.94,
+"end": 41.12
+},
+{
+"text": "question",
+"start": 41.12,
+"end": 41.44
+},
+{
+"text": "mark.",
+"start": 41.44,
+"end": 41.92
+},
+{
+"text": "Your",
+"start": 42.96,
+"end": 43.26
+},
+{
+"text": "patch.",
+"start": 43.26,
+"end": 43.84
+},
+{
+"text": "You're",
+"start": 44.9,
+"end": 45.28
+},
+{
+"text": "looking",
+"start": 45.28,
+"end": 45.54
+},
+{
+"text": "at",
+"start": 45.54,
+"end": 45.74
+},
+{
+"text": "yourself,",
+"start": 45.74,
+"end": 46.26
+},
+{
+"text": "79",
+"start": 47.12,
+"end": 47.6
+},
+{
+"text": "years",
+"start": 47.6,
+"end": 48.44
+},
+{
+"text": "old.",
+"start": 48.44,
+"end": 49.04
+},
+{
+"text": "He",
+"start": 49.74,
+"end": 50.22
+},
+{
+"text": "picks",
+"start": 50.22,
+"end": 50.38
+},
+{
+"text": "you",
+"start": 50.38,
+"end": 50.54
+},
+{
+"text": "up",
+"start": 50.54,
+"end": 50.76
+},
+{
+"text": "and",
+"start": 50.76,
+"end": 51.08
+},
+{
+"text": "he",
+"start": 51.08,
+"end": 51.2
+},
+{
+"text": "doesn't",
+"start": 51.2,
+"end": 51.66
+},
+{
+"text": "smile",
+"start": 51.66,
+"end": 51.96
+},
+{
+"text": "like",
+"start": 51.96,
+"end": 52.22
+},
+{
+"text": "grandpa's",
+"start": 52.22,
+"end": 52.84
+},
+{
+"text": "in",
+"start": 52.84,
+"end": 52.94
+},
+{
+"text": "movies.",
+"start": 52.94,
+"end": 53.26
+},
+{
+"text": "He",
+"start": 53.26,
+"end": 53.5
+},
+{
+"text": "looks",
+"start": 53.5,
+"end": 53.8
+},
+{
+"text": "at",
+"start": 53.8,
+"end": 54.0
+},
+{
+"text": "you",
+"start": 54.0,
+"end": 54.16
+},
+{
+"text": "like",
+"start": 54.16,
+"end": 54.32
+},
+{
+"text": "he's",
+"start": 54.32,
+"end": 54.82
+},
+{
+"text": "reading",
+"start": 54.82,
+"end": 55.08
+},
+{
+"text": "something.",
+"start": 55.08,
+"end": 55.66
+},
+{
+"text": "Then",
+"start": 56.48,
+"end": 56.74
+},
+{
+"text": "he",
+"start": 56.74,
+"end": 56.94
+},
+{
+"text": "says,",
+"start": 56.94,
+"end": 57.3
+},
+{
+"text": "hello,",
+"start": 57.98,
+"end": 58.14
+},
+{
+"text": "Max?",
+"start": 58.28,
+"end": 58.5
+},
+{
+"text": "Everyone",
+"start": 59.74,
+"end": 60.06
+},
+{
+"text": "laughs",
+"start": 60.06,
+"end": 60.48
+},
+{
+"text": "because",
+"start": 60.48,
+"end": 61.08
+},
+{
+"text": "that's",
+"start": 61.08,
+"end": 61.54
+},
+{
+"text": "your",
+"start": 61.54,
+"end": 61.66
+},
+{
+"text": "name",
+"start": 61.66,
+"end": 61.88
+},
+{
+"text": "now,",
+"start": 61.88,
+"end": 62.26
+},
+{
+"text": "but",
+"start": 62.34,
+"end": 62.6
+},
+{
+"text": "he",
+"start": 62.6,
+"end": 62.78
+},
+{
+"text": "isn't",
+"start": 62.78,
+"end": 63.12
+},
+{
+"text": "laughing.",
+"start": 63.12,
+"end": 63.56
+},
+{
+"text": "Later",
+"start": 64.56,
+"end": 64.78
+},
+{
+"text": "you",
+"start": 64.78,
+"end": 65.18
+},
+{
+"text": "start",
+"start": 65.18,
+"end": 65.44
+},
+{
+"text": "crying",
+"start": 65.44,
+"end": 65.94
+},
+{
+"text": "again",
+"start": 65.94,
+"end": 66.36
+},
+{
+"text": "because",
+"start": 66.36,
+"end": 66.68
+},
+{
+"text": "your",
+"start": 66.68,
+"end": 66.88
+},
+{
+"text": "face",
+"start": 66.88,
+"end": 67.26
+},
+{
+"text": "itches",
+"start": 67.26,
+"end": 67.76
+},
+{
+"text": "and",
+"start": 67.76,
+"end": 67.94
+},
+{
+"text": "you",
+"start": 67.94,
+"end": 68.12
+},
+{
+"text": "don't",
+"start": 68.12,
+"end": 68.4
+},
+{
+"text": "have",
+"start": 68.4,
+"end": 68.66
+},
+{
+"text": "the",
+"start": 68.66,
+"end": 68.86
+},
+{
+"text": "arm",
+"start": 68.86,
+"end": 69.26
+},
+{
+"text": "strength",
+"start": 69.26,
+"end": 69.66
+},
+{
+"text": "to",
+"start": 69.66,
+"end": 69.98
+},
+{
+"text": "fix",
+"start": 69.98,
+"end": 70.32
+},
+{
+"text": "it.",
+"start": 70.32,
+"end": 70.7
+},
+{
+"text": "He",
+"start": 71.6,
+"end": 71.8
+},
+{
+"text": "leans",
+"start": 71.8,
+"end": 72.12
+},
+{
+"text": "down",
+"start": 72.12,
+"end": 72.44
+},
+{
+"text": "close",
+"start": 72.44,
+"end": 72.74
+},
+{
+"text": "to",
+"start": 72.74,
+"end": 73.0
+},
+{
+"text": "your",
+"start": 73.0,
+"end": 73.1
+},
+{
+"text": "ear",
+"start": 73.1,
+"end": 73.38
+},
+{
+"text": "and",
+"start": 73.38,
+"end": 73.72
+},
+{
+"text": "whispers",
+"start": 73.72,
+"end": 74.1
+},
+{
+"text": "4",
+"start": 74.1,
+"end": 74.62
+},
+{
+"text": "words,",
+"start": 74.62,
+"end": 75.24
+},
+{
+"text": "nice",
+"start": 75.7,
+"end": 76.02
+},
+{
+"text": "call",
+"start": 76.02,
+"end": 76.4
+},
+{
+"text": "on",
+"start": 76.4,
+"end": 76.64
+},
+{
+"text": "the",
+"start": 76.64,
+"end": 76.94
+},
+{
+"text": "cubs.",
+"start": 76.94,
+"end": 77.44
+},
+{
+"text": "You",
+"start": 78.1,
+"end": 78.38
+},
+{
+"text": "stop",
+"start": 78.38,
+"end": 78.64
+},
+{
+"text": "crying",
+"start": 78.64,
+"end": 79.0
+},
+{
+"text": "so",
+"start": 79.0,
+"end": 79.26
+},
+{
+"text": "fast",
+"start": 79.26,
+"end": 79.64
+},
+{
+"text": "it's",
+"start": 79.64,
+"end": 79.9
+},
+{
+"text": "like",
+"start": 79.9,
+"end": 80.06
+},
+{
+"text": "someone",
+"start": 80.06,
+"end": 80.36
+},
+{
+"text": "hit",
+"start": 80.36,
+"end": 80.6
+},
+{
+"text": "pause.",
+"start": 80.6,
+"end": 81.06
+},
+{
+"text": "June",
+"start": 81.72,
+"end": 82.24
+},
+{
+"text": "looks",
+"start": 82.24,
+"end": 82.54
+},
+{
+"text": "at",
+"start": 82.54,
+"end": 82.78
+},
+{
+"text": "him,",
+"start": 82.78,
+"end": 83.22
+},
+{
+"text": "dad,",
+"start": 83.62,
+"end": 83.96
+},
+{
+"text": "what",
+"start": 84.44,
+"end": 84.48
+},
+{
+"text": "did",
+"start": 84.48,
+"end": 84.6
+},
+{
+"text": "you",
+"start": 84.6,
+"end": 84.74
+},
+{
+"text": "just",
+"start": 84.74,
+"end": 84.9
+},
+{
+"text": "say",
+"start": 84.9,
+"end": 85.12
+},
+{
+"text": "to",
+"start": 85.12,
+"end": 85.24
+},
+{
+"text": "him?",
+"start": 85.24,
+"end": 85.64
+},
+{
+"text": "He",
+"start": 86.34,
+"end": 86.5
+},
+{
+"text": "shrugs,",
+"start": 86.5,
+"end": 87.92
+},
+{
+"text": "old",
+"start": 87.92,
+"end": 88.32
+},
+{
+"text": "joke.",
+"start": 88.32,
+"end": 88.88
+},
+{
+"text": "That",
+"start": 90.02,
+"end": 90.2
+},
+{
+"text": "evening,",
+"start": 90.2,
+"end": 90.56
+},
+{
+"text": "they",
+"start": 91.08,
+"end": 91.32
+},
+{
+"text": "take",
+"start": 91.32,
+"end": 91.66
+},
+{
+"text": "you",
+"start": 91.66,
+"end": 92.06
+},
+{
+"text": "home.",
+"start": 92.06,
+"end": 92.62
+},
+{
+"text": "The",
+"start": 93.7,
+"end": 93.82
+},
+{
+"text": "nursery",
+"start": 93.82,
+"end": 94.1
+},
+{
+"text": "wall",
+"start": 94.1,
+"end": 94.38
+},
+{
+"text": "is",
+"start": 94.38,
+"end": 94.58
+},
+{
+"text": "covered",
+"start": 94.58,
+"end": 95.02
+},
+{
+"text": "in",
+"start": 95.02,
+"end": 95.38
+},
+{
+"text": "drawings,",
+"start": 95.38,
+"end": 95.92
+},
+{
+"text": "pencil",
+"start": 96.3,
+"end": 96.48
+},
+{
+"text": "sketches",
+"start": 96.48,
+"end": 96.84
+},
+{
+"text": "of",
+"start": 96.84,
+"end": 97.04
+},
+{
+"text": "a",
+"start": 97.04,
+"end": 97.18
+},
+{
+"text": "boy",
+"start": 97.18,
+"end": 97.4
+},
+{
+"text": "in",
+"start": 97.4,
+"end": 97.62
+},
+{
+"text": "a",
+"start": 97.62,
+"end": 97.72
+},
+{
+"text": "hoodie,",
+"start": 97.72,
+"end": 98.06
+},
+{
+"text": "a",
+"start": 98.28,
+"end": 98.36
+},
+{
+"text": "lecture",
+"start": 98.36,
+"end": 98.72
+},
+{
+"text": "hall,",
+"start": 98.72,
+"end": 98.98
+},
+{
+"text": "a",
+"start": 99.24,
+"end": 99.32
+},
+{
+"text": "rooftop",
+"start": 99.32,
+"end": 99.68
+},
+{
+"text": "at",
+"start": 99.68,
+"end": 100.06
+},
+{
+"text": "night.",
+"start": 100.06,
+"end": 100.44
+},
+{
+"text": "June",
+"start": 101.52,
+"end": 101.66
+},
+{
+"text": "says,",
+"start": 101.66,
+"end": 102.0
+},
+{
+"text": "grandma",
+"start": 102.32,
+"end": 102.5
+},
+{
+"text": "drew",
+"start": 102.5,
+"end": 102.9
+},
+{
+"text": "all",
+"start": 102.9,
+"end": 103.22
+},
+{
+"text": "of",
+"start": 103.22,
+"end": 103.36
+},
+{
+"text": "these,",
+"start": 103.36,
+"end": 103.62
+},
+{
+"text": "she",
+"start": 103.84,
+"end": 103.98
+},
+{
+"text": "lands",
+"start": 103.98,
+"end": 104.2
+},
+{
+"text": "tomorrow.",
+"start": 104.2,
+"end": 104.7
+},
+{
+"text": "And",
+"start": 105.64,
+"end": 105.88
+},
+{
+"text": "by",
+"start": 105.88,
+"end": 106.06
+},
+{
+"text": "the",
+"start": 106.06,
+"end": 106.2
+},
+{
+"text": "door,",
+"start": 106.2,
+"end": 106.46
+},
+{
+"text": "on",
+"start": 106.66,
+"end": 106.86
+},
+{
+"text": "a",
+"start": 106.86,
+"end": 106.96
+},
+{
+"text": "hook,",
+"start": 106.96,
+"end": 107.18
+},
+{
+"text": "there's",
+"start": 107.4,
+"end": 107.6
+},
+{
+"text": "a",
+"start": 107.6,
+"end": 107.66
+},
+{
+"text": "yellow",
+"start": 107.66,
+"end": 107.84
+},
+{
+"text": "raincoat.",
+"start": 107.84,
+"end": 108.36
+},
+{
+"text": "You",
+"start": 108.36,
+"end": 109.5
+},
+{
+"text": "don't",
+"start": 109.5,
+"end": 109.86
+},
+{
+"text": "know",
+"start": 109.86,
+"end": 110.06
+},
+{
+"text": "anyone",
+"start": 110.06,
+"end": 110.84
+},
+{
+"text": "with",
+"start": 110.84,
+"end": 111.34
+},
+{
+"text": "a",
+"start": 111.34,
+"end": 111.48
+},
+{
+"text": "yellow",
+"start": 111.48,
+"end": 111.66
+},
+{
+"text": "raincoat",
+"start": 111.66,
+"end": 112.4
+},
+{
+"text": "yet.",
+"start": 112.4,
+"end": 112.88
+}
+],
+"part4": [
+{
+"text": "June's",
+"start": 0.0,
+"end": 0.5
+},
+{
+"text": "husband",
+"start": 0.5,
+"end": 0.96
+},
+{
+"text": "puts",
+"start": 0.96,
+"end": 1.26
+},
+{
+"text": "on",
+"start": 1.26,
+"end": 1.54
+},
+{
+"text": "what",
+"start": 1.54,
+"end": 1.68
+},
+{
+"text": "he",
+"start": 1.68,
+"end": 1.8
+},
+{
+"text": "calls",
+"start": 1.8,
+"end": 2.18
+},
+{
+"text": "old",
+"start": 2.18,
+"end": 2.84
+},
+{
+"text": "music",
+"start": 2.84,
+"end": 3.34
+},
+{
+"text": "so",
+"start": 3.34,
+"end": 3.72
+},
+{
+"text": "the",
+"start": 3.72,
+"end": 3.88
+},
+{
+"text": "baby",
+"start": 3.88,
+"end": 4.12
+},
+{
+"text": "can",
+"start": 4.12,
+"end": 4.36
+},
+{
+"text": "hear",
+"start": 4.36,
+"end": 4.5
+},
+{
+"text": "the",
+"start": 4.5,
+"end": 4.66
+},
+{
+"text": "classics.",
+"start": 4.66,
+"end": 5.18
+},
+{
+"text": "It's",
+"start": 6.4,
+"end": 6.48
+},
+{
+"text": "your",
+"start": 6.48,
+"end": 6.62
+},
+{
+"text": "playlist",
+"start": 6.62,
+"end": 7.1
+},
+{
+"text": "from",
+"start": 7.1,
+"end": 7.78
+},
+{
+"text": "high",
+"start": 7.78,
+"end": 8.06
+},
+{
+"text": "school.",
+"start": 8.06,
+"end": 8.44
+},
+{
+"text": "You",
+"start": 9.36,
+"end": 9.56
+},
+{
+"text": "know",
+"start": 9.56,
+"end": 9.72
+},
+{
+"text": "every",
+"start": 9.72,
+"end": 10.24
+},
+{
+"text": "word,",
+"start": 10.24,
+"end": 10.74
+},
+{
+"text": "you",
+"start": 11.02,
+"end": 11.16
+},
+{
+"text": "can't",
+"start": 11.16,
+"end": 11.5
+},
+{
+"text": "sing",
+"start": 11.5,
+"end": 11.68
+},
+{
+"text": "a",
+"start": 11.68,
+"end": 11.84
+},
+{
+"text": "single",
+"start": 11.84,
+"end": 12.26
+},
+{
+"text": "one.",
+"start": 12.26,
+"end": 12.98
+},
+{
+"text": "Late",
+"start": 13.62,
+"end": 13.9
+},
+{
+"text": "at",
+"start": 13.9,
+"end": 14.1
+},
+{
+"text": "night,",
+"start": 14.1,
+"end": 14.44
+},
+{
+"text": "everyone's",
+"start": 14.7,
+"end": 15.24
+},
+{
+"text": "asleep",
+"start": 15.24,
+"end": 15.7
+},
+{
+"text": "except",
+"start": 15.7,
+"end": 16.36
+},
+{
+"text": "you",
+"start": 16.36,
+"end": 16.96
+},
+{
+"text": "and",
+"start": 16.96,
+"end": 17.42
+},
+{
+"text": "him.",
+"start": 17.42,
+"end": 17.88
+},
+{
+"text": "He",
+"start": 18.82,
+"end": 18.98
+},
+{
+"text": "pulls",
+"start": 18.98,
+"end": 19.14
+},
+{
+"text": "a",
+"start": 19.14,
+"end": 19.32
+},
+{
+"text": "chair",
+"start": 19.32,
+"end": 19.52
+},
+{
+"text": "next",
+"start": 19.52,
+"end": 19.72
+},
+{
+"text": "to",
+"start": 19.72,
+"end": 19.92
+},
+{
+"text": "your",
+"start": 19.92,
+"end": 20.0
+},
+{
+"text": "crib,",
+"start": 20.0,
+"end": 20.22
+},
+{
+"text": "leans",
+"start": 20.46,
+"end": 20.86
+},
+{
+"text": "in",
+"start": 20.86,
+"end": 21.12
+},
+{
+"text": "close",
+"start": 21.12,
+"end": 21.52
+},
+{
+"text": "and",
+"start": 21.52,
+"end": 22.12
+},
+{
+"text": "whispers,",
+"start": 22.12,
+"end": 22.42
+},
+{
+"text": "I",
+"start": 23.3,
+"end": 23.54
+},
+{
+"text": "remember",
+"start": 23.54,
+"end": 23.94
+},
+{
+"text": "this",
+"start": 23.94,
+"end": 24.24
+},
+{
+"text": "crib.",
+"start": 24.24,
+"end": 24.6
+},
+{
+"text": "60",
+"start": 25.52,
+"end": 25.76
+},
+{
+"text": "years",
+"start": 25.76,
+"end": 26.06
+},
+{
+"text": "ago,",
+"start": 26.06,
+"end": 26.38
+},
+{
+"text": "I",
+"start": 26.48,
+"end": 26.72
+},
+{
+"text": "fell",
+"start": 26.72,
+"end": 26.98
+},
+{
+"text": "asleep",
+"start": 26.98,
+"end": 27.36
+},
+{
+"text": "holding",
+"start": 27.36,
+"end": 27.7
+},
+{
+"text": "a",
+"start": 27.7,
+"end": 27.92
+},
+{
+"text": "stone.",
+"start": 27.92,
+"end": 28.4
+},
+{
+"text": "I",
+"start": 28.4,
+"end": 28.88
+},
+{
+"text": "woke",
+"start": 28.88,
+"end": 29.1
+},
+{
+"text": "up",
+"start": 29.1,
+"end": 29.32
+},
+{
+"text": "right",
+"start": 29.32,
+"end": 29.54
+},
+{
+"text": "here,",
+"start": 29.54,
+"end": 29.88
+},
+{
+"text": "blinking",
+"start": 30.34,
+"end": 30.44
+},
+{
+"text": "SOS",
+"start": 30.44,
+"end": 31.04
+},
+{
+"text": "at",
+"start": 31.04,
+"end": 31.46
+},
+{
+"text": "a",
+"start": 31.46,
+"end": 31.62
+},
+{
+"text": "nurse.",
+"start": 31.62,
+"end": 31.88
+},
+{
+"text": "It's",
+"start": 32.88,
+"end": 33.06
+},
+{
+"text": "just",
+"start": 33.06,
+"end": 33.24
+},
+{
+"text": "gas,",
+"start": 33.24,
+"end": 33.8
+},
+{
+"text": "he",
+"start": 34.14,
+"end": 34.32
+},
+{
+"text": "says,",
+"start": 34.32,
+"end": 34.56
+},
+{
+"text": "and",
+"start": 34.78,
+"end": 34.88
+},
+{
+"text": "he",
+"start": 34.88,
+"end": 35.02
+},
+{
+"text": "laughs",
+"start": 35.02,
+"end": 35.34
+},
+{
+"text": "so",
+"start": 35.34,
+"end": 35.82
+},
+{
+"text": "quietly",
+"start": 35.82,
+"end": 36.32
+},
+{
+"text": "it's",
+"start": 36.32,
+"end": 36.64
+},
+{
+"text": "almost",
+"start": 36.64,
+"end": 36.92
+},
+{
+"text": "a",
+"start": 36.92,
+"end": 37.18
+},
+{
+"text": "cough.",
+"start": 37.18,
+"end": 37.56
+},
+{
+"text": "He",
+"start": 38.58,
+"end": 38.78
+},
+{
+"text": "was",
+"start": 38.78,
+"end": 38.92
+},
+{
+"text": "you,",
+"start": 38.92,
+"end": 39.18
+},
+{
+"text": "he's",
+"start": 39.56,
+"end": 39.74
+},
+{
+"text": "been",
+"start": 39.74,
+"end": 39.84
+},
+{
+"text": "waiting",
+"start": 39.84,
+"end": 40.08
+},
+{
+"text": "60",
+"start": 40.08,
+"end": 40.58
+},
+{
+"text": "years",
+"start": 40.58,
+"end": 41.08
+},
+{
+"text": "for",
+"start": 41.08,
+"end": 41.3
+},
+{
+"text": "tonight.",
+"start": 41.3,
+"end": 41.54
+},
+{
+"text": "He",
+"start": 42.4,
+"end": 42.58
+},
+{
+"text": "tells",
+"start": 42.58,
+"end": 42.78
+},
+{
+"text": "you",
+"start": 42.78,
+"end": 43.04
+},
+{
+"text": "he",
+"start": 43.04,
+"end": 43.22
+},
+{
+"text": "figured",
+"start": 43.22,
+"end": 43.56
+},
+{
+"text": "it",
+"start": 43.56,
+"end": 43.72
+},
+{
+"text": "out",
+"start": 43.72,
+"end": 43.86
+},
+{
+"text": "at",
+"start": 43.86,
+"end": 43.96
+},
+{
+"text": "the",
+"start": 43.96,
+"end": 44.1
+},
+{
+"text": "hospital.",
+"start": 44.1,
+"end": 44.6
+},
+{
+"text": "The",
+"start": 44.92,
+"end": 45.02
+},
+{
+"text": "second",
+"start": 45.02,
+"end": 45.16
+},
+{
+"text": "he",
+"start": 45.16,
+"end": 45.38
+},
+{
+"text": "saw",
+"start": 45.38,
+"end": 45.58
+},
+{
+"text": "you",
+"start": 45.58,
+"end": 45.82
+},
+{
+"text": "blink,",
+"start": 45.82,
+"end": 46.06
+},
+{
+"text": "three",
+"start": 46.86,
+"end": 46.94
+},
+{
+"text": "short,",
+"start": 46.94,
+"end": 47.32
+},
+{
+"text": "three",
+"start": 47.56,
+"end": 47.9
+},
+{
+"text": "long,",
+"start": 47.9,
+"end": 48.3
+},
+{
+"text": "three",
+"start": 48.7,
+"end": 49.04
+},
+{
+"text": "short,",
+"start": 49.04,
+"end": 49.5
+},
+{
+"text": "he",
+"start": 50.4,
+"end": 50.54
+},
+{
+"text": "says,",
+"start": 50.54,
+"end": 50.76
+},
+{
+"text": "I've",
+"start": 51.08,
+"end": 51.32
+},
+{
+"text": "been",
+"start": 51.32,
+"end": 51.44
+},
+{
+"text": "scared",
+"start": 51.44,
+"end": 51.72
+},
+{
+"text": "of",
+"start": 51.72,
+"end": 51.86
+},
+{
+"text": "this",
+"start": 51.86,
+"end": 52.02
+},
+{
+"text": "day",
+"start": 52.02,
+"end": 52.24
+},
+{
+"text": "for",
+"start": 52.24,
+"end": 52.46
+},
+{
+"text": "a",
+"start": 52.46,
+"end": 52.64
+},
+{
+"text": "long",
+"start": 52.64,
+"end": 52.88
+},
+{
+"text": "time,",
+"start": 52.88,
+"end": 53.46
+},
+{
+"text": "not",
+"start": 53.58,
+"end": 53.86
+},
+{
+"text": "because",
+"start": 53.86,
+"end": 54.12
+},
+{
+"text": "of",
+"start": 54.12,
+"end": 54.3
+},
+{
+"text": "you,",
+"start": 54.3,
+"end": 54.68
+},
+{
+"text": "because",
+"start": 54.92,
+"end": 55.18
+},
+{
+"text": "I",
+"start": 55.18,
+"end": 55.46
+},
+{
+"text": "knew",
+"start": 55.46,
+"end": 55.64
+},
+{
+"text": "I'd",
+"start": 55.64,
+"end": 55.84
+},
+{
+"text": "only",
+"start": 55.84,
+"end": 55.96
+},
+{
+"text": "get",
+"start": 55.96,
+"end": 56.18
+},
+{
+"text": "one",
+"start": 56.18,
+"end": 56.62
+},
+{
+"text": "day",
+"start": 56.62,
+"end": 56.92
+},
+{
+"text": "with",
+"start": 56.92,
+"end": 57.12
+},
+{
+"text": "you",
+"start": 57.12,
+"end": 57.38
+},
+{
+"text": "and",
+"start": 57.38,
+"end": 57.64
+},
+{
+"text": "I'd",
+"start": 57.64,
+"end": 57.82
+},
+{
+"text": "have",
+"start": 57.82,
+"end": 57.92
+},
+{
+"text": "to",
+"start": 57.92,
+"end": 58.08
+},
+{
+"text": "say",
+"start": 58.08,
+"end": 58.28
+},
+{
+"text": "everything",
+"start": 58.28,
+"end": 58.86
+},
+{
+"text": "right.",
+"start": 58.86,
+"end": 59.34
+},
+{
+"text": "Then",
+"start": 60.24,
+"end": 60.44
+},
+{
+"text": "he",
+"start": 60.44,
+"end": 60.6
+},
+{
+"text": "says,",
+"start": 60.6,
+"end": 60.92
+},
+{
+"text": "you're",
+"start": 61.4,
+"end": 61.48
+},
+{
+"text": "going",
+"start": 61.48,
+"end": 61.62
+},
+{
+"text": "to",
+"start": 61.62,
+"end": 61.74
+},
+{
+"text": "be",
+"start": 61.74,
+"end": 61.92
+},
+{
+"text": "okay,",
+"start": 61.92,
+"end": 62.34
+},
+{
+"text": "not",
+"start": 62.7,
+"end": 63.02
+},
+{
+"text": "easy,",
+"start": 63.02,
+"end": 63.4
+},
+{
+"text": "but",
+"start": 63.66,
+"end": 63.86
+},
+{
+"text": "okay.",
+"start": 63.86,
+"end": 64.26
+},
+{
+"text": "He",
+"start": 65.16,
+"end": 65.3
+},
+{
+"text": "says,",
+"start": 65.3,
+"end": 65.54
+},
+{
+"text": "I've",
+"start": 65.92,
+"end": 66.02
+},
+{
+"text": "got",
+"start": 66.02,
+"end": 66.14
+},
+{
+"text": "about",
+"start": 66.14,
+"end": 66.34
+},
+{
+"text": "an",
+"start": 66.34,
+"end": 66.48
+},
+{
+"text": "hour",
+"start": 66.48,
+"end": 66.8
+},
+{
+"text": "of",
+"start": 66.8,
+"end": 67.06
+},
+{
+"text": "you",
+"start": 67.06,
+"end": 67.22
+},
+{
+"text": "left,",
+"start": 67.22,
+"end": 67.5
+},
+{
+"text": "so",
+"start": 67.76,
+"end": 67.92
+},
+{
+"text": "listen.",
+"start": 67.92,
+"end": 68.32
+},
+{
+"text": "One,",
+"start": 69.32,
+"end": 69.52
+},
+{
+"text": "there's",
+"start": 70.12,
+"end": 70.38
+},
+{
+"text": "a",
+"start": 70.38,
+"end": 70.5
+},
+{
+"text": "box",
+"start": 70.5,
+"end": 70.84
+},
+{
+"text": "in",
+"start": 70.84,
+"end": 71.06
+},
+{
+"text": "the",
+"start": 71.06,
+"end": 71.14
+},
+{
+"text": "garage",
+"start": 71.14,
+"end": 71.48
+},
+{
+"text": "that",
+"start": 71.48,
+"end": 71.76
+},
+{
+"text": "says",
+"start": 71.76,
+"end": 72.02
+},
+{
+"text": "Danny,",
+"start": 72.02,
+"end": 72.56
+},
+{
+"text": "read",
+"start": 73.0,
+"end": 73.24
+},
+{
+"text": "the",
+"start": 73.24,
+"end": 73.4
+},
+{
+"text": "notebook",
+"start": 73.4,
+"end": 73.68
+},
+{
+"text": "inside.",
+"start": 73.68,
+"end": 74.22
+},
+{
+"text": "Two,",
+"start": 75.08,
+"end": 75.48
+},
+{
+"text": "mom",
+"start": 76.18,
+"end": 76.18
+},
+{
+"text": "is",
+"start": 76.18,
+"end": 76.34
+},
+{
+"text": "going",
+"start": 76.34,
+"end": 76.48
+},
+{
+"text": "to",
+"start": 76.48,
+"end": 76.64
+},
+{
+"text": "tell",
+"start": 76.64,
+"end": 76.76
+},
+{
+"text": "you",
+"start": 76.76,
+"end": 76.92
+},
+{
+"text": "something",
+"start": 76.92,
+"end": 77.12
+},
+{
+"text": "that",
+"start": 77.12,
+"end": 77.38
+},
+{
+"text": "makes",
+"start": 77.38,
+"end": 77.6
+},
+{
+"text": "you",
+"start": 77.6,
+"end": 77.9
+},
+{
+"text": "angry,",
+"start": 77.9,
+"end": 78.42
+},
+{
+"text": "don't",
+"start": 78.82,
+"end": 79.12
+},
+{
+"text": "stay",
+"start": 79.12,
+"end": 79.42
+},
+{
+"text": "angry.",
+"start": 79.42,
+"end": 79.88
+},
+{
+"text": "She",
+"start": 80.22,
+"end": 80.5
+},
+{
+"text": "did",
+"start": 80.5,
+"end": 80.82
+},
+{
+"text": "it",
+"start": 80.82,
+"end": 81.02
+},
+{
+"text": "to",
+"start": 81.02,
+"end": 81.32
+},
+{
+"text": "keep",
+"start": 81.32,
+"end": 81.52
+},
+{
+"text": "you",
+"start": 81.52,
+"end": 81.78
+},
+{
+"text": "safe.",
+"start": 81.78,
+"end": 82.2
+},
+{
+"text": "Three,",
+"start": 83.06,
+"end": 83.62
+},
+{
+"text": "the",
+"start": 84.32,
+"end": 84.54
+},
+{
+"text": "girl",
+"start": 84.54,
+"end": 84.86
+},
+{
+"text": "in",
+"start": 84.86,
+"end": 85.3
+},
+{
+"text": "the",
+"start": 85.3,
+"end": 85.46
+},
+{
+"text": "yellow",
+"start": 85.46,
+"end": 85.76
+},
+{
+"text": "raincoat,",
+"start": 85.76,
+"end": 86.38
+},
+{
+"text": "say",
+"start": 86.38,
+"end": 86.88
+},
+{
+"text": "more",
+"start": 86.88,
+"end": 87.34
+},
+{
+"text": "than",
+"start": 87.34,
+"end": 87.64
+},
+{
+"text": "four",
+"start": 87.64,
+"end": 88.2
+},
+{
+"text": "words",
+"start": 88.2,
+"end": 88.76
+},
+{
+"text": "to",
+"start": 88.76,
+"end": 89.18
+},
+{
+"text": "her.",
+"start": 89.18,
+"end": 89.58
+},
+{
+"text": "He",
+"start": 90.4,
+"end": 90.5
+},
+{
+"text": "looks",
+"start": 90.5,
+"end": 90.66
+},
+{
+"text": "at",
+"start": 90.66,
+"end": 90.8
+},
+{
+"text": "the",
+"start": 90.8,
+"end": 90.9
+},
+{
+"text": "raincoat",
+"start": 90.9,
+"end": 91.26
+},
+{
+"text": "by",
+"start": 91.26,
+"end": 91.4
+},
+{
+"text": "the",
+"start": 91.4,
+"end": 91.54
+},
+{
+"text": "door",
+"start": 91.54,
+"end": 91.78
+},
+{
+"text": "when",
+"start": 91.78,
+"end": 92.0
+},
+{
+"text": "he",
+"start": 92.0,
+"end": 92.18
+},
+{
+"text": "says",
+"start": 92.18,
+"end": 92.52
+},
+{
+"text": "that,",
+"start": 92.52,
+"end": 92.94
+},
+{
+"text": "and",
+"start": 93.12,
+"end": 93.32
+},
+{
+"text": "for",
+"start": 93.32,
+"end": 93.48
+},
+{
+"text": "the",
+"start": 93.48,
+"end": 93.6
+},
+{
+"text": "first",
+"start": 93.6,
+"end": 93.96
+},
+{
+"text": "time",
+"start": 93.96,
+"end": 94.38
+},
+{
+"text": "all",
+"start": 94.38,
+"end": 94.92
+},
+{
+"text": "day,",
+"start": 94.92,
+"end": 95.32
+},
+{
+"text": "he",
+"start": 95.52,
+"end": 95.68
+},
+{
+"text": "smiles",
+"start": 95.68,
+"end": 96.12
+},
+{
+"text": "like",
+"start": 96.12,
+"end": 96.42
+},
+{
+"text": "a",
+"start": 96.42,
+"end": 96.6
+},
+{
+"text": "normal",
+"start": 96.6,
+"end": 97.02
+},
+{
+"text": "grandpa.",
+"start": 97.02,
+"end": 97.74
+},
+{
+"text": "You",
+"start": 98.6,
+"end": 99.12
+},
+{
+"text": "want",
+"start": 99.12,
+"end": 99.62
+},
+{
+"text": "to",
+"start": 99.62,
+"end": 99.74
+},
+{
+"text": "ask",
+"start": 99.74,
+"end": 100.0
+},
+{
+"text": "him",
+"start": 100.0,
+"end": 100.16
+},
+{
+"text": "who",
+"start": 100.16,
+"end": 100.32
+},
+{
+"text": "she",
+"start": 100.32,
+"end": 100.5
+},
+{
+"text": "is.",
+"start": 100.5,
+"end": 100.82
+},
+{
+"text": "You",
+"start": 101.08,
+"end": 101.2
+},
+{
+"text": "want",
+"start": 101.2,
+"end": 101.36
+},
+{
+"text": "to",
+"start": 101.36,
+"end": 101.5
+},
+{
+"text": "ask",
+"start": 101.5,
+"end": 101.78
+},
+{
+"text": "him",
+"start": 101.78,
+"end": 102.02
+},
+{
+"text": "a",
+"start": 102.02,
+"end": 102.22
+},
+{
+"text": "hundred",
+"start": 102.22,
+"end": 102.68
+},
+{
+"text": "things.",
+"start": 102.68,
+"end": 103.18
+},
+{
+"text": "All",
+"start": 103.52,
+"end": 103.7
+},
+{
+"text": "you",
+"start": 103.7,
+"end": 103.86
+},
+{
+"text": "can",
+"start": 103.86,
+"end": 104.0
+},
+{
+"text": "do",
+"start": 104.0,
+"end": 104.14
+},
+{
+"text": "is",
+"start": 104.14,
+"end": 104.32
+},
+{
+"text": "grab",
+"start": 104.32,
+"end": 104.6
+},
+{
+"text": "his",
+"start": 104.6,
+"end": 104.82
+},
+{
+"text": "finger,",
+"start": 104.82,
+"end": 105.32
+},
+{
+"text": "his.",
+"start": 105.76,
+"end": 105.92
+}
+],
+"part5": [
+{
+"text": "There's",
+"start": 0.0,
+"end": 0.4
+},
+{
+"text": "one",
+"start": 0.4,
+"end": 0.58
+},
+{
+"text": "thing",
+"start": 0.58,
+"end": 0.82
+},
+{
+"text": "you",
+"start": 0.82,
+"end": 0.98
+},
+{
+"text": "need",
+"start": 0.98,
+"end": 1.12
+},
+{
+"text": "to",
+"start": 1.12,
+"end": 1.26
+},
+{
+"text": "know,",
+"start": 1.26,
+"end": 1.52
+},
+{
+"text": "does",
+"start": 1.84,
+"end": 2.0
+},
+{
+"text": "dad",
+"start": 2.0,
+"end": 2.48
+},
+{
+"text": "come",
+"start": 2.48,
+"end": 2.86
+},
+{
+"text": "back?",
+"start": 2.86,
+"end": 3.28
+},
+{
+"text": "You",
+"start": 4.2,
+"end": 4.38
+},
+{
+"text": "can't",
+"start": 4.38,
+"end": 4.7
+},
+{
+"text": "ask",
+"start": 4.7,
+"end": 4.86
+},
+{
+"text": "it,",
+"start": 4.86,
+"end": 5.04
+},
+{
+"text": "but",
+"start": 5.2,
+"end": 5.38
+},
+{
+"text": "he",
+"start": 5.38,
+"end": 5.52
+},
+{
+"text": "knows",
+"start": 5.52,
+"end": 5.7
+},
+{
+"text": "the",
+"start": 5.7,
+"end": 5.88
+},
+{
+"text": "question.",
+"start": 5.88,
+"end": 6.26
+},
+{
+"text": "He",
+"start": 6.66,
+"end": 6.78
+},
+{
+"text": "asked",
+"start": 6.78,
+"end": 7.02
+},
+{
+"text": "it",
+"start": 7.02,
+"end": 7.2
+},
+{
+"text": "too,",
+"start": 7.2,
+"end": 7.56
+},
+{
+"text": "60",
+"start": 7.98,
+"end": 8.22
+},
+{
+"text": "years",
+"start": 8.22,
+"end": 8.54
+},
+{
+"text": "ago.",
+"start": 8.54,
+"end": 8.9
+},
+{
+"text": "He",
+"start": 9.72,
+"end": 9.9
+},
+{
+"text": "looks",
+"start": 9.9,
+"end": 10.04
+},
+{
+"text": "out",
+"start": 10.04,
+"end": 10.22
+},
+{
+"text": "at",
+"start": 10.22,
+"end": 10.32
+},
+{
+"text": "the",
+"start": 10.32,
+"end": 10.42
+},
+{
+"text": "hallway",
+"start": 10.42,
+"end": 10.82
+},
+{
+"text": "where",
+"start": 10.82,
+"end": 11.22
+},
+{
+"text": "a",
+"start": 11.22,
+"end": 11.46
+},
+{
+"text": "gray",
+"start": 11.46,
+"end": 11.92
+},
+{
+"text": "jacket",
+"start": 11.92,
+"end": 12.48
+},
+{
+"text": "hangs",
+"start": 12.48,
+"end": 12.88
+},
+{
+"text": "on",
+"start": 12.88,
+"end": 13.12
+},
+{
+"text": "a",
+"start": 13.12,
+"end": 13.3
+},
+{
+"text": "coat",
+"start": 13.3,
+"end": 13.46
+},
+{
+"text": "stand.",
+"start": 13.46,
+"end": 13.88
+},
+{
+"text": "And",
+"start": 14.7,
+"end": 15.0
+},
+{
+"text": "he",
+"start": 15.0,
+"end": 15.2
+},
+{
+"text": "doesn't",
+"start": 15.2,
+"end": 15.5
+},
+{
+"text": "answer.",
+"start": 15.5,
+"end": 15.88
+},
+{
+"text": "He",
+"start": 16.74,
+"end": 17.0
+},
+{
+"text": "just",
+"start": 17.0,
+"end": 17.16
+},
+{
+"text": "says,",
+"start": 17.16,
+"end": 17.48
+},
+{
+"text": "some",
+"start": 17.7,
+"end": 18.04
+},
+{
+"text": "things",
+"start": 18.04,
+"end": 18.32
+},
+{
+"text": "you",
+"start": 18.32,
+"end": 18.54
+},
+{
+"text": "have",
+"start": 18.54,
+"end": 18.84
+},
+{
+"text": "to",
+"start": 18.84,
+"end": 19.06
+},
+{
+"text": "find",
+"start": 19.06,
+"end": 19.34
+},
+{
+"text": "out",
+"start": 19.34,
+"end": 19.64
+},
+{
+"text": "yourself.",
+"start": 19.64,
+"end": 20.16
+},
+{
+"text": "Then",
+"start": 21.2,
+"end": 21.4
+},
+{
+"text": "he",
+"start": 21.4,
+"end": 21.56
+},
+{
+"text": "rocks",
+"start": 21.56,
+"end": 21.88
+},
+{
+"text": "you,",
+"start": 21.88,
+"end": 22.34
+},
+{
+"text": "slowly,",
+"start": 22.36,
+"end": 22.92
+},
+{
+"text": "and",
+"start": 23.36,
+"end": 23.52
+},
+{
+"text": "tells",
+"start": 23.52,
+"end": 23.7
+},
+{
+"text": "you",
+"start": 23.7,
+"end": 23.88
+},
+{
+"text": "about",
+"start": 23.88,
+"end": 24.06
+},
+{
+"text": "the",
+"start": 24.06,
+"end": 24.22
+},
+{
+"text": "last",
+"start": 24.22,
+"end": 24.56
+},
+{
+"text": "60",
+"start": 24.56,
+"end": 25.14
+},
+{
+"text": "years.",
+"start": 25.14,
+"end": 25.66
+},
+{
+"text": "Not",
+"start": 26.18,
+"end": 26.52
+},
+{
+"text": "the",
+"start": 26.52,
+"end": 26.72
+},
+{
+"text": "big",
+"start": 26.72,
+"end": 26.94
+},
+{
+"text": "stuff,",
+"start": 26.94,
+"end": 27.3
+},
+{
+"text": "the",
+"start": 27.76,
+"end": 27.88
+},
+{
+"text": "small",
+"start": 27.88,
+"end": 28.4
+},
+{
+"text": "stuff.",
+"start": 28.4,
+"end": 28.88
+},
+{
+"text": "The",
+"start": 30.1,
+"end": 30.12
+},
+{
+"text": "pancakes",
+"start": 30.12,
+"end": 30.74
+},
+{
+"text": "mom",
+"start": 30.74,
+"end": 31.2
+},
+{
+"text": "still",
+"start": 31.2,
+"end": 31.54
+},
+{
+"text": "makes.",
+"start": 31.54,
+"end": 31.98
+},
+{
+"text": "The",
+"start": 32.9,
+"end": 32.92
+},
+{
+"text": "day",
+"start": 32.92,
+"end": 33.22
+},
+{
+"text": "June",
+"start": 33.22,
+"end": 33.62
+},
+{
+"text": "was",
+"start": 33.62,
+"end": 33.86
+},
+{
+"text": "born",
+"start": 33.86,
+"end": 34.24
+},
+{
+"text": "and",
+"start": 34.24,
+"end": 34.44
+},
+{
+"text": "he",
+"start": 34.44,
+"end": 34.58
+},
+{
+"text": "fainted.",
+"start": 34.58,
+"end": 35.02
+},
+{
+"text": "The",
+"start": 35.54,
+"end": 35.72
+},
+{
+"text": "night",
+"start": 35.72,
+"end": 35.88
+},
+{
+"text": "he",
+"start": 35.88,
+"end": 36.06
+},
+{
+"text": "finally",
+"start": 36.06,
+"end": 36.6
+},
+{
+"text": "learned",
+"start": 36.6,
+"end": 37.1
+},
+{
+"text": "to",
+"start": 37.1,
+"end": 37.42
+},
+{
+"text": "cook.",
+"start": 37.42,
+"end": 37.78
+},
+{
+"text": "Things",
+"start": 38.32,
+"end": 38.46
+},
+{
+"text": "you",
+"start": 38.46,
+"end": 38.7
+},
+{
+"text": "haven't",
+"start": 38.7,
+"end": 39.24
+},
+{
+"text": "lived",
+"start": 39.24,
+"end": 39.52
+},
+{
+"text": "yet.",
+"start": 39.52,
+"end": 39.94
+},
+{
+"text": "You",
+"start": 40.8,
+"end": 41.06
+},
+{
+"text": "fall",
+"start": 41.06,
+"end": 41.26
+},
+{
+"text": "asleep",
+"start": 41.26,
+"end": 41.54
+},
+{
+"text": "twice,",
+"start": 41.54,
+"end": 41.92
+},
+{
+"text": "he",
+"start": 42.4,
+"end": 42.52
+},
+{
+"text": "keeps",
+"start": 42.52,
+"end": 42.66
+},
+{
+"text": "talking",
+"start": 42.66,
+"end": 43.0
+},
+{
+"text": "anyway.",
+"start": 43.0,
+"end": 43.42
+},
+{
+"text": "10",
+"start": 44.52,
+"end": 44.66
+},
+{
+"text": "seconds",
+"start": 44.66,
+"end": 44.94
+},
+{
+"text": "left,",
+"start": 44.94,
+"end": 45.4
+},
+{
+"text": "you're",
+"start": 45.88,
+"end": 46.08
+},
+{
+"text": "still",
+"start": 46.08,
+"end": 46.26
+},
+{
+"text": "holding",
+"start": 46.26,
+"end": 46.56
+},
+{
+"text": "his",
+"start": 46.56,
+"end": 46.76
+},
+{
+"text": "finger.",
+"start": 46.76,
+"end": 47.12
+},
+{
+"text": "You",
+"start": 47.92,
+"end": 48.2
+},
+{
+"text": "squeeze",
+"start": 48.2,
+"end": 48.48
+},
+{
+"text": "it",
+"start": 48.48,
+"end": 48.66
+},
+{
+"text": "twice,",
+"start": 48.66,
+"end": 49.0
+},
+{
+"text": "he",
+"start": 49.42,
+"end": 49.54
+},
+{
+"text": "squeezes",
+"start": 49.54,
+"end": 50.26
+},
+{
+"text": "back",
+"start": 50.26,
+"end": 50.66
+},
+{
+"text": "twice.",
+"start": 50.66,
+"end": 51.22
+},
+{
+"text": "That's",
+"start": 51.8,
+"end": 52.08
+},
+{
+"text": "how",
+"start": 52.08,
+"end": 52.18
+},
+{
+"text": "I",
+"start": 52.18,
+"end": 52.3
+},
+{
+"text": "knew",
+"start": 52.3,
+"end": 52.46
+},
+{
+"text": "too,",
+"start": 52.46,
+"end": 52.82
+},
+{
+"text": "he",
+"start": 53.1,
+"end": 53.28
+},
+{
+"text": "says.",
+"start": 53.28,
+"end": 53.58
+},
+{
+"text": "Then",
+"start": 54.28,
+"end": 54.56
+},
+{
+"text": "everything",
+"start": 54.56,
+"end": 55.1
+},
+{
+"text": "goes",
+"start": 55.1,
+"end": 55.58
+},
+{
+"text": "white.",
+"start": 55.58,
+"end": 56.06
+},
+{
+"text": "You",
+"start": 57.1,
+"end": 57.18
+},
+{
+"text": "wake",
+"start": 57.18,
+"end": 57.36
+},
+{
+"text": "up",
+"start": 57.36,
+"end": 57.52
+},
+{
+"text": "in",
+"start": 57.52,
+"end": 57.6
+},
+{
+"text": "your",
+"start": 57.6,
+"end": 57.7
+},
+{
+"text": "own",
+"start": 57.7,
+"end": 57.86
+},
+{
+"text": "bed,",
+"start": 57.86,
+"end": 58.12
+},
+{
+"text": "19",
+"start": 58.5,
+"end": 58.74
+},
+{
+"text": "again,",
+"start": 58.74,
+"end": 59.14
+},
+{
+"text": "the",
+"start": 59.36,
+"end": 59.44
+},
+{
+"text": "stone",
+"start": 59.44,
+"end": 59.82
+},
+{
+"text": "is",
+"start": 59.82,
+"end": 60.04
+},
+{
+"text": "still",
+"start": 60.04,
+"end": 60.24
+},
+{
+"text": "warm.",
+"start": 60.24,
+"end": 60.6
+},
+{
+"text": "Your",
+"start": 61.36,
+"end": 61.52
+},
+{
+"text": "phone",
+"start": 61.52,
+"end": 61.88
+},
+{
+"text": "buzzes,",
+"start": 61.88,
+"end": 62.4
+},
+{
+"text": "a",
+"start": 62.6,
+"end": 62.78
+},
+{
+"text": "number",
+"start": 62.78,
+"end": 63.02
+},
+{
+"text": "you",
+"start": 63.02,
+"end": 63.28
+},
+{
+"text": "don't",
+"start": 63.28,
+"end": 63.46
+},
+{
+"text": "know.",
+"start": 63.46,
+"end": 63.78
+},
+{
+"text": "60",
+"start": 64.7,
+"end": 65.1
+},
+{
+"text": "years",
+"start": 65.1,
+"end": 65.48
+},
+{
+"text": "is",
+"start": 65.48,
+"end": 65.88
+},
+{
+"text": "a",
+"start": 65.88,
+"end": 66.16
+},
+{
+"text": "long",
+"start": 66.16,
+"end": 66.34
+},
+{
+"text": "way",
+"start": 66.34,
+"end": 66.6
+},
+{
+"text": "to",
+"start": 66.6,
+"end": 66.72
+},
+{
+"text": "go,",
+"start": 66.72,
+"end": 67.04
+},
+{
+"text": "glad",
+"start": 67.46,
+"end": 67.68
+},
+{
+"text": "you",
+"start": 67.68,
+"end": 67.88
+},
+{
+"text": "came",
+"start": 67.88,
+"end": 68.08
+},
+{
+"text": "back.",
+"start": 68.08,
+"end": 68.58
+},
+{
+"text": "D.",
+"start": 69.14,
+"end": 69.7
+},
+{
+"text": "So,",
+"start": 70.82,
+"end": 71.34
+},
+{
+"text": "if",
+"start": 71.68,
+"end": 71.86
+},
+{
+"text": "you",
+"start": 71.86,
+"end": 72.02
+},
+{
+"text": "woke",
+"start": 72.02,
+"end": 72.24
+},
+{
+"text": "up",
+"start": 72.24,
+"end": 72.46
+},
+{
+"text": "as",
+"start": 72.46,
+"end": 72.6
+},
+{
+"text": "your",
+"start": 72.6,
+"end": 72.74
+},
+{
+"text": "own",
+"start": 72.74,
+"end": 72.98
+},
+{
+"text": "grandchild",
+"start": 72.98,
+"end": 73.7
+},
+{
+"text": "for",
+"start": 73.7,
+"end": 74.02
+},
+{
+"text": "one",
+"start": 74.02,
+"end": 74.44
+},
+{
+"text": "day,",
+"start": 74.44,
+"end": 74.88
+},
+{
+"text": "what's",
+"start": 75.2,
+"end": 75.48
+},
+{
+"text": "the",
+"start": 75.48,
+"end": 75.6
+},
+{
+"text": "one",
+"start": 75.6,
+"end": 75.96
+},
+{
+"text": "thing",
+"start": 75.96,
+"end": 76.26
+},
+{
+"text": "you'd",
+"start": 76.26,
+"end": 76.54
+},
+{
+"text": "ask",
+"start": 76.54,
+"end": 76.78
+},
+{
+"text": "your",
+"start": 76.78,
+"end": 76.96
+},
+{
+"text": "old",
+"start": 76.96,
+"end": 77.14
+},
+{
+"text": "self?",
+"start": 77.14,
+"end": 77.48
+},
+{
+"text": "Tell",
+"start": 78.14,
+"end": 78.46
+},
+{
+"text": "me",
+"start": 78.46,
+"end": 78.68
+},
+{
+"text": "in",
+"start": 78.68,
+"end": 78.94
+},
+{
+"text": "the",
+"start": 78.94,
+"end": 79.14
+},
+{
+"text": "comments",
+"start": 79.14,
+"end": 79.62
+},
+{
+"text": "and",
+"start": 79.62,
+"end": 80.12
+},
+{
+"text": "subscribe",
+"start": 80.12,
+"end": 80.66
+},
+{
+"text": "because",
+"start": 80.66,
+"end": 81.24
+},
+{
+"text": "the",
+"start": 81.24,
+"end": 81.4
+},
+{
+"text": "notebook",
+"start": 81.4,
+"end": 81.88
+},
+{
+"text": "in",
+"start": 81.88,
+"end": 82.14
+},
+{
+"text": "the",
+"start": 82.14,
+"end": 82.24
+},
+{
+"text": "garage",
+"start": 82.24,
+"end": 82.66
+},
+{
+"text": "is",
+"start": 82.66,
+"end": 82.92
+},
+{
+"text": "real",
+"start": 82.92,
+"end": 83.38
+},
+{
+"text": "and",
+"start": 83.38,
+"end": 83.88
+},
+{
+"text": "Max",
+"start": 83.88,
+"end": 84.26
+},
+{
+"text": "is",
+"start": 84.26,
+"end": 84.54
+},
+{
+"text": "going",
+"start": 84.54,
+"end": 84.86
+},
+{
+"text": "to",
+"start": 84.86,
+"end": 85.18
+},
+{
+"text": "read",
+"start": 85.18,
+"end": 85.56
+},
+{
+"text": "it.",
+"start": 85.56,
+"end": 85.84
+}
+]
+}

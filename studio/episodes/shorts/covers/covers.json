@@ -1,0 +1,132 @@
+{
+ "v02_s1_game7": {
+  "bg": "covers/g7.png",
+  "cropX": 1330,
+  "cropY": 600,
+  "zoom": 1.25,
+  "bright": 1.7,
+  "top": "HE KNEW",
+  "bottom": "THE SCORE",
+  "bottomSize": 170
+ },
+ "v02_s2_bitcoin": {
+  "bg": "covers/btc.png",
+  "cropX": 840,
+  "top": "DAD SAID",
+  "bottom": "NO",
+  "bottomSize": 300
+ },
+ "v02_s3_fourth_grade": {
+  "bg": "covers/fg.png",
+  "cropX": 840,
+  "top": "19 IN",
+  "bottom": "4TH GRADE",
+  "bottomSize": 170
+ },
+ "v03_s1_least_useful": {
+  "bg": "covers/lu.png",
+  "cropX": 780,
+  "cropY": 540,
+  "zoom": 1.0,
+  "top": "USELESS",
+  "bottom": "HERE",
+  "bottomSize": 260,
+  "textY": 1380
+ },
+ "v03_s2_berries": {
+  "bg": "covers/be.png",
+  "cropX": 690,
+  "top": "DON'T",
+  "bottom": "EAT IT!",
+  "bottomSize": 220,
+  "circle": {
+   "x": 833,
+   "y": 773,
+   "r": 120
+  }
+ },
+ "v03_s3_sabertooth": {
+  "bg": "covers/st.png",
+  "cropX": 1250,
+  "top": "ONLY",
+  "bottom": "9% LEFT",
+  "bottomSize": 165,
+  "circle": {
+   "x": 800,
+   "y": 933,
+   "r": 330
+  },
+  "textY": 90
+ },
+ "v04_s1_professor": {
+  "shot": 16,
+  "t": 1.6,
+  "cam": {
+   "pos": [
+    1.2,
+    1.55,
+    -2.9
+   ],
+   "look": [
+    1.45,
+    1.5,
+    -5.0
+   ],
+   "fov": 55
+  },
+  "top": "30 YEARS",
+  "bottom": "UNSOLVED",
+  "bottomSize": 180
+ },
+ "v04_s2_lonely": {
+  "shot": 23,
+  "t": 2.0,
+  "cam": {
+   "pos": [
+    0.3,
+    1.35,
+    2.6
+   ],
+   "look": [
+    0.12,
+    0.95,
+    0
+   ],
+   "fov": 52
+  },
+  "top": "CHECKMATE",
+  "bottom": "IN 11",
+  "topSize": 140,
+  "bottomSize": 240,
+  "circle": {
+   "x": 520,
+   "y": 1140,
+   "r": 200
+  }
+ },
+ "v04_s3_bank": {
+  "shot": 24,
+  "t": 1.0,
+  "cam": {
+   "pos": [
+    -0.1,
+    1.35,
+    0.6
+   ],
+   "look": [
+    0.9,
+    1.05,
+    -0.4
+   ],
+   "fov": 52
+  },
+  "top": "HIDDEN",
+  "bottom": "FEE",
+  "bottomSize": 280,
+  "circle": {
+   "x": 330,
+   "y": 1070,
+   "r": 180
+  }
+ }
+}

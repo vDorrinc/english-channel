@@ -1,0 +1,16 @@
+{
+ "video": "C:/English Channel/video03/renders/chunks/_video_only.mp4",
+ "audio": "C:/English Channel/video03/audio_in/mix_full.wav",
+ "words": "C:/English Channel/video03/captions/groups.json",
+ "start": 338.9,
+ "end": 388.6,
+ "hook": "Your phone has 9% battery, and a saber-toothed cat is next to a child.",
+ "keywords": [
+  "strobe",
+  "alarm",
+  "cheering",
+  "nine"
+ ],
+ "out": "episodes/shorts/v03_s3_sabertooth.mp4",
+ "endcard": "FULL STORY ON THE CHANNEL"
+}

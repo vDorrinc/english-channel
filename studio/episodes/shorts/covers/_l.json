@@ -1,0 +1,1 @@
+{"panels": [{"src": "covers/v3_face.png", "x": 0, "w": 860, "cropX": 1110, "cropY": 520, "zoom": 1.05}, {"src": "covers/v3_cat.png", "x": 860, "w": 1060, "cropX": 860, "cropY": 420, "zoom": 1.3}], "top": "SABER-TOOTH", "bottom": "BEHIND YOU", "topSize": 140, "bottomSize": 180, "textY": 30}

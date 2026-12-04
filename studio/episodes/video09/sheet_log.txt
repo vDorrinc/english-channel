@@ -1,0 +1,56 @@
+Bundling 6%
+Bundling 18%
+Bundling 60%
+Bundling 65%
+Bundling 71%
+Bundling 76%
+Bundling 81%
+Bundling 87%
+Bundling 92%
+Bundling 98%
+Bundling 100%
+Copying public dir 27 MB
+Copying public dir 27.8 MB
+Copying public dir 70.2 MB
+Copying public dir 71.3 MB
+Copying public dir 72.1 MB
+Copying public dir 76.3 MB
+Copying public dir 101.2 MB
+Copying public dir 101.3 MB
+Copying public dir 124.4 MB
+Copying public dir 124.4 MB
+Copying public dir 182.6 MB
+Copying public dir 182.7 MB
+Copying public dir 229.1 MB
+Copying public dir 229.2 MB
+Getting composition
+[90mComposition          V09ShotSheet[39m
+[90mCodec                h264[39m
+[90mOutput               episodes/video09/sheet[39m
+[90mConcurrency          3x[39m
+Rendered 1/25
+Rendered 2/25
+Rendered 3/25
+Rendered 4/25
+Rendered 5/25
+Rendered 6/25
+Rendered 7/25
+Rendered 8/25
+Rendered 9/25
+Rendered 10/25
+Rendered 11/25
+Rendered 12/25
+Rendered 13/25
+Rendered 14/25
+Rendered 15/25
+Rendered 16/25
+Rendered 17/25
+Rendered 18/25
+Rendered 19/25
+Rendered 20/25
+Rendered 21/25
+Rendered 22/25
+Rendered 23/25
+Rendered 24/25
+Rendered 25/25
+[34m○                    episodes/video09/sheet[39m

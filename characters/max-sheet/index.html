@@ -1,0 +1,372 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=2400, height=3200" />
+    <script src="https://cdn.jsdelivr.net/npm/gsap@3.15.0/dist/gsap.min.js"></script>
+    <style>
+      * { margin: 0; padding: 0; box-sizing: border-box; }
+      html, body { width: 2400px; height: 3200px; overflow: hidden; background: #f6f1e7; }
+      #root { position: relative; width: 2400px; height: 3200px; font-family: "Nunito", sans-serif; color: #1b1a1f; }
+      .abs { position: absolute; }
+      .fig path, .fig ellipse, .fig circle, .fig rect, .fig line, .fig polygon {
+        stroke: #1b1a1f; stroke-width: 4.5; stroke-linejoin: round; stroke-linecap: round;
+      }
+      .fig .ns { stroke: none; }
+      .fig .thin { stroke-width: 3; }
+      .h1 { font-family: "Archivo Black", sans-serif; font-size: 120px; letter-spacing: -1px; }
+      .h2 { font-family: "Archivo Black", sans-serif; font-size: 56px; }
+      .sub { font-weight: 800; font-size: 40px; color: #4a4650; }
+      .lab { font-weight: 900; font-size: 36px; text-align: center; letter-spacing: 2px; }
+      .note { font-weight: 700; font-size: 30px; line-height: 1.35; }
+      .sw { display: flex; align-items: center; gap: 18px; margin-bottom: 14px; font-weight: 800; font-size: 28px; }
+      .sw i { display: inline-block; width: 64px; height: 64px; border-radius: 12px; border: 4px solid #1b1a1f; }
+      .rule { position: absolute; left: 80px; right: 80px; height: 6px; background: #1b1a1f; border-radius: 3px; }
+    </style>
+  </head>
+  <body>
+    <div id="root" data-composition-id="main" data-start="0" data-duration="1" data-width="2400" data-height="3200">
+      <div class="abs h1" style="left:80px; top:50px">MAX</div>
+      <div class="abs sub" style="left:430px; top:96px">Recurring lead · "What If…" series · 19 · Character reference sheet v2</div>
+      <div class="rule" style="top:200px"></div>
+
+      <div class="abs h2" style="left:80px; top:230px">TURNAROUND</div>
+      <div id="turn" class="abs" style="left:60px; top:320px; width:1800px; height:1150px"></div>
+      <div class="abs lab" style="left:60px; top:1470px; width:420px">FRONT</div>
+      <div class="abs lab" style="left:500px; top:1470px; width:420px">3/4</div>
+      <div class="abs lab" style="left:940px; top:1470px; width:420px">SIDE</div>
+      <div class="abs lab" style="left:1380px; top:1470px; width:420px">BACK</div>
+
+      <div class="abs" style="left:1890px; top:300px; width:460px">
+        <div class="h2" style="font-size:44px; margin-bottom:22px">PALETTE</div>
+        <div class="sw"><i style="background:#E9A77A"></i>Skin #E9A77A</div>
+        <div class="sw"><i style="background:#5A3D2B"></i>Hair #5A3D2B</div>
+        <div class="sw"><i style="background:#1D1B1F"></i>Glasses #1D1B1F</div>
+        <div class="sw"><i style="background:#1F2F5E"></i>Bomber #1F2F5E</div>
+        <div class="sw"><i style="background:#A9C8F0"></i>Hoodie #A9C8F0</div>
+        <div class="sw"><i style="background:#E8B04A"></i>"?" patch #E8B04A</div>
+        <div class="sw"><i style="background:#C9CCD1"></i>Watch #C9CCD1</div>
+        <div class="sw"><i style="background:#5C6170"></i>Jeans #5C6170</div>
+        <div class="sw"><i style="background:#F3EFE6"></i>Sneakers #F3EFE6</div>
+        <div class="h2" style="font-size:44px; margin:34px 0 14px">ALWAYS</div>
+        <div class="note">• Black rectangular glasses<br>• Wavy hair, front lock swept right<br>• Navy bomber + light-blue hoodie<br>• Yellow "?" patch on chest<br>• Silver watch, left wrist<br>• White sneakers, navy stripe<br>• ~5.5 heads tall</div>
+      </div>
+
+      <div class="rule" style="top:1550px"></div>
+      <div class="abs h2" style="left:80px; top:1580px">EXPRESSIONS</div>
+      <div id="expr" class="abs" style="left:80px; top:1670px; width:2240px; height:380px"></div>
+      <div id="exprlab" class="abs" style="left:80px; top:2050px; width:2240px; height:50px"></div>
+
+      <div class="rule" style="top:2130px"></div>
+      <div class="abs h2" style="left:80px; top:2160px">POSES</div>
+      <div id="poses" class="abs" style="left:80px; top:2240px; width:2240px; height:880px"></div>
+      <div id="poselab" class="abs" style="left:80px; top:3125px; width:2240px; height:50px"></div>
+    </div>
+
+    <script>
+      const K = {
+        skin: "#E9A77A", skinS: "#C9835A", hair: "#5A3D2B", hairH: "#7A5640", hairS: "#47301F", eye: "#4A2E1E", ink: "#1B1A1F", glass: "#1D1B1F",
+        jak: "#1F2F5E", jakS: "#16224A", hood: "#A9C8F0", hoodS: "#86A8D8", patch: "#E8B04A", watch: "#C9CCD1",
+        jean: "#5C6170", jeanS: "#4B4F5C", shoe: "#F3EFE6", mouth: "#6E2626",
+      };
+      const P = (d, f, a = "") => `<path d="${d}" fill="${f}" ${a}/>`;
+      const E = (cx, cy, rx, ry, f, a = "") => `<ellipse cx="${cx}" cy="${cy}" rx="${rx}" ry="${ry}" fill="${f}" ${a}/>`;
+      const L = (d, w = 4.5, c) => `<path d="${d}" fill="none" style="stroke-width:${w}${c ? "; stroke:" + c : ""}"/>`;
+      const G = (inner, rot = 0, ox = 0, oy = 0) => `<g transform="rotate(${rot} ${ox} ${oy})">${inner}</g>`;
+      const BIG = (inner) => `<g transform="translate(150 176) scale(1.1) translate(-150 -176)">${inner}</g>`;
+      // ---------- HANDS (wrist at 0,0) ----------
+      const HAND_FINGERS = [
+        "M-13 20 Q-15 34 -11 39 Q-6 41 -5 35 L-5 20 Z", "M-5 20 L-5 39 Q-1 45 3 39 L3 20 Z",
+        "M3 20 L3 37 Q6 42 9 37 L9 20 Z", "M9 18 L9 33 Q12 37 14 32 L13 18 Z",
+      ];
+      const hangHand = (thumb = true) =>
+        HAND_FINGERS.map(d => P(d, K.skin, 'class="thin"')).join("") +
+        P("M-13 -2 Q-15 12 -13 24 Q0 27 13 24 Q15 10 13 -2 Z", K.skin) +
+        (thumb ? P("M9 4 Q20 10 19 22 Q16 28 11 23 Q11 15 7 12 Z", K.skin, 'class="thin"') : "");
+      const openHand = () =>
+        ["M-13 -22 L-16 -44 Q-12 -49 -8 -45 L-5 -24 Z", "M-5 -24 L-5 -50 Q-1 -55 3 -50 L4 -24 Z",
+         "M4 -24 L7 -47 Q11 -51 14 -46 L12 -22 Z", "M11 -18 L19 -36 Q23 -38 23 -33 L15 -14 Z"]
+          .map(d => P(d, K.skin, 'class="thin"')).join("") +
+        P("M-14 0 Q-16 -14 -13 -26 Q0 -29 13 -26 Q16 -14 14 0 Q0 6 -14 0 Z", K.skin) +
+        P("M-12 -8 L-26 -20 Q-29 -26 -23 -27 L-10 -18 Z", K.skin, 'class="thin"');
+      const fist = () =>
+        P("M-17 -6 Q-19 12 -8 18 L10 18 Q19 10 17 -6 Z", K.skin) +
+        P("M-17 -6 Q-17 -16 -9 -15 Q-6 -19 0 -15 Q4 -19 9 -15 Q17 -16 17 -6 Z", K.skin) +
+        L("M-9 -15 L-8 2 M0 -15 L0 3 M9 -15 L8 2", 2.5) +
+        P("M-16 4 Q-4 12 10 6 Q12 12 4 15 Q-8 16 -16 10 Z", K.skin, 'class="thin"');
+      const hand = (x, y, rot, mirror, inner, s = 1) =>
+        `<g transform="translate(${x} ${y}) rotate(${rot}) scale(${mirror ? -s : s} ${s})">${inner}</g>`;
+      const glassesFront = (x1, w1, x2, w2) =>
+        `<rect x="${x1}" y="92" width="${w1}" height="28" rx="6" fill="#fff" fill-opacity=".12" style="stroke:${K.glass}; stroke-width:6"/>` +
+        `<rect x="${x2}" y="92" width="${w2}" height="28" rx="6" fill="#fff" fill-opacity=".12" style="stroke:${K.glass}; stroke-width:6"/>`;
+
+      // ---------- FRONT HEAD (young) ----------
+      function headFront(x = {}) {
+        const eyes = x.eyes || "open", brows = x.brows || "neutral", mouth = x.mouth || "smile";
+        const lx = x.lx || 0, ly = x.ly || 0;
+        const BR = {
+          neutral: ["M115 88 Q127 83 140 88", "M160 88 Q173 83 185 88"],
+          raised: ["M115 78 Q127 70 140 78", "M160 78 Q173 70 185 78"],
+          sad: ["M115 90 Q128 88 140 80", "M160 80 Q172 88 185 90"],
+          angry: ["M115 82 Q128 86 142 95", "M158 95 Q172 86 185 82"],
+          smug: ["M115 88 Q127 84 140 89", "M160 82 Q173 72 187 80"],
+        }[brows];
+        let ey = "";
+        if (eyes === "happy") ey = L("M117 108 Q127 98 137 108", 4) + L("M163 108 Q173 98 183 108", 4);
+        else {
+          const ry = eyes === "wide" ? 12 : eyes === "narrow" ? 6 : 10, r = eyes === "wide" ? 4.5 : 6;
+          ey = E(127, 106, 10.5, ry, "#fff", 'class="thin"') + E(173, 106, 10.5, ry, "#fff", 'class="thin"') +
+            `<circle class="ns" cx="${127 + lx}" cy="${107 + ly}" r="${r}" fill="${K.eye}"/>` +
+            `<circle class="ns" cx="${173 + lx}" cy="${107 + ly}" r="${r}" fill="${K.eye}"/>` +
+            `<circle class="ns" cx="${129.5 + lx}" cy="${104.5 + ly}" r="2.2" fill="#fff"/><circle class="ns" cx="${175.5 + lx}" cy="${104.5 + ly}" r="2.2" fill="#fff"/>`;
+        }
+        const MO = {
+          smile: L("M138 150 Q150 158 162 150", 4),
+          neutral: L("M141 153 L159 153", 4),
+          frown: L("M138 157 Q150 148 162 157", 4),
+          smirk: L("M140 153 Q155 156 167 145", 4),
+          big: P("M133 147 Q150 171 167 147 Z", K.mouth) + P("M137 149 L163 149 L161 154 L139 154 Z", "#fff", 'class="ns"'),
+          O: E(150, 156, 7, 10, K.mouth),
+          A: E(150, 155, 11, 9, K.mouth),
+          grit: `<rect x="136" y="147" width="28" height="11" rx="3" fill="#fff"/>` + L("M136 152.5 L164 152.5", 2.5),
+        }[mouth];
+        const sweat = x.sweat ? P("M212 70 Q221 86 212 93 Q203 86 212 70 Z", "#9fd0f0") : "";
+        const blush = (eyes === "happy" || mouth === "big") ? E(116, 132, 9, 5, "#e88a6a", 'class="ns" opacity=".55"') + E(184, 132, 9, 5, "#e88a6a", 'class="ns" opacity=".55"') : "";
+        return BIG([
+          E(100, 114, 9, 14, K.skin), E(200, 114, 9, 14, K.skin),
+          L("M97 108 Q93 116 99 123", 2.5), L("M203 108 Q207 116 201 123", 2.5),
+          P("M102 106 Q100 52 150 48 Q200 52 198 106 Q198 148 180 166 Q166 178 150 178 Q134 178 120 166 Q102 148 102 106 Z", K.skin),
+          P("M102 108 Q103 134 112 150 L108 114 Z", K.skinS, 'class="ns"'),
+          blush, MO,
+          L("M150 112 Q147 125 144 128 Q150 132 156 128", 3.5),
+          ey,
+          L(BR[0], 6.5), L(BR[1], 6.5),
+          glassesFront(108, 39, 153, 39),
+          L("M147 104 Q150 100 153 104", 5), L("M108 100 L100 103 M192 100 L200 103", 5),
+          P("M101 114 Q99 92 104 76 L112 76 Q108 92 109 110 L108 126 Q103 124 101 114 Z", K.hairS),
+          P("M199 114 Q201 92 196 76 L188 76 Q192 92 191 110 L192 126 Q197 124 199 114 Z", K.hairS),
+          P("M98 98 Q94 60 116 42 Q140 24 172 28 Q200 26 212 44 Q206 48 200 50 Q208 66 202 94 Q194 72 178 64 Q160 58 140 64 Q120 72 110 92 Q104 94 98 98 Z", K.hair),
+          P("M114 58 Q126 22 174 16 Q206 18 216 40 Q194 32 170 38 Q146 44 132 62 Z", K.hairH, 'class="thin"'),
+          L("M132 50 Q156 30 192 30 M148 58 Q170 42 202 46 M122 64 Q132 54 146 52", 2.5),
+          sweat,
+        ].join(""));
+      }
+
+      // ---------- 3/4 HEAD ----------
+      function head34(x = {}) {
+        const lx = x.lx || 0, ly = x.ly || 0;
+        return BIG([
+          E(104, 116, 9, 14, K.skin), L("M101 110 Q97 118 103 125", 2.5),
+          P("M104 106 Q102 52 154 48 Q202 52 208 100 Q212 116 210 128 Q208 150 190 166 Q172 178 154 178 Q136 178 122 166 Q104 148 104 106 Z", K.skin),
+          P("M106 108 Q107 134 116 150 L112 116 Z", K.skinS, 'class="ns"'),
+          L("M150 151 Q162 158 175 149", 4),
+          L("M170 110 Q176 124 178 129 Q171 134 162 130", 3.5),
+          E(138, 106, 10.5, 10, "#fff", 'class="thin"'), E(186, 106, 8, 10, "#fff", 'class="thin"'),
+          `<circle class="ns" cx="${141 + lx}" cy="${107 + ly}" r="6" fill="${K.eye}"/><circle class="ns" cx="${188 + lx}" cy="${107 + ly}" r="5.2" fill="${K.eye}"/>`,
+          `<circle class="ns" cx="${143.5 + lx}" cy="104.5" r="2.2" fill="#fff"/><circle class="ns" cx="${190 + lx}" cy="104.5" r="2" fill="#fff"/>`,
+          L("M123 88 Q136 83 150 88", 6.5), L("M173 87 Q185 83 197 88", 6.5),
+          glassesFront(117, 41, 166, 33),
+          L("M158 104 Q162 100 166 104", 5), L("M117 100 L106 104", 5),
+          P("M105 116 Q103 94 108 78 L116 78 Q112 94 113 112 L112 128 Q107 126 105 116 Z", K.hairS),
+          P("M208 102 Q211 88 206 78 L200 78 Q203 90 203 102 Z", K.hairS),
+          P("M102 98 Q98 60 120 42 Q144 24 176 28 Q204 26 216 44 Q210 48 204 50 Q212 66 206 92 Q198 72 182 64 Q164 58 144 64 Q124 72 114 92 Q108 94 102 98 Z", K.hair),
+          P("M118 58 Q130 22 178 16 Q210 18 220 40 Q198 32 174 38 Q150 44 136 62 Z", K.hairH, 'class="thin"'),
+          L("M136 50 Q160 30 196 30 M152 58 Q174 42 206 46 M126 64 Q136 54 150 52", 2.5),
+        ].join(""));
+      }
+
+      // ---------- SIDE HEAD ----------
+      function headSide() {
+        return BIG([
+          P("M110 110 Q106 54 152 48 Q194 48 202 96 Q206 106 212 116 Q206 120 202 122 Q204 132 198 136 Q202 146 194 160 Q178 178 156 178 Q128 176 116 158 Q108 140 110 110 Z", K.skin),
+          L("M188 149 L197 148", 4),
+          E(142, 114, 10, 15, K.skin), L("M138 108 Q145 114 140 121", 3),
+          E(189, 104, 6, 9, "#fff", 'class="thin"'), `<circle class="ns" cx="191" cy="105" r="4.6" fill="${K.eye}"/>`,
+          L("M179 87 Q190 83 201 88", 6.5),
+          `<rect x="178" y="92" width="27" height="25" rx="5" fill="#fff" fill-opacity=".12" style="stroke:${K.glass}; stroke-width:6"/>`,
+          L("M178 102 L148 105", 5),
+          P("M108 112 Q98 62 128 38 Q158 18 192 26 Q214 34 222 52 Q210 52 204 56 Q206 68 200 80 Q192 70 180 68 Q166 68 158 76 L156 98 L148 98 Q144 92 134 92 Q122 98 118 118 Q113 132 112 142 Q106 128 108 112 Z", K.hair),
+          P("M134 92 Q144 88 156 96 L154 102 Q144 98 136 100 Z M120 116 Q126 102 134 100 L132 112 Q126 118 122 132 Z", K.hairS),
+          P("M150 98 L158 98 L157 126 L151 124 Z", K.hairS),
+          P("M150 40 Q176 12 214 26 Q224 38 222 52 Q204 40 186 42 Q168 44 156 56 Z", K.hairH, 'class="thin"'),
+          L("M156 50 Q180 30 212 36 M140 60 Q156 50 172 52", 2.5),
+        ].join(""));
+      }
+
+      // ---------- BACK HEAD ----------
+      function headBack() {
+        return BIG([
+          E(100, 114, 9, 14, K.skin), E(200, 114, 9, 14, K.skin),
+          `<rect x="136" y="160" width="28" height="36" fill="${K.skinS}"/>`,
+          P("M96 112 Q90 50 150 40 Q210 50 204 112 Q202 138 190 150 L110 150 Q98 138 96 112 Z", K.hair),
+          P("M104 140 Q150 156 196 140 L192 162 Q150 174 108 162 Z", K.hairS),
+          L("M118 74 Q150 60 182 76 M110 108 Q150 96 190 110", 2.5),
+        ].join(""));
+      }
+
+      // ---------- BODY PARTS ----------
+      const shadow = E(150, 772, 88, 10, "#000", 'class="ns" fill-opacity=".14"');
+      const shoeL = (d) => P(d, K.shoe) + L("M96 748 Q116 742 138 748", 3.5, K.jak);
+      const shoeR = (d) => P(d, K.shoe) + L("M162 748 Q184 742 204 748", 3.5, K.jak);
+      function legsFront(rl = 0, rr = 0) {
+        const l = P("M102 424 L96 738 L140 738 L150 456 Z", K.jean) + shoeL("M90 734 L142 734 L144 764 Q96 770 80 760 Q78 742 90 734 Z");
+        const r = P("M198 424 L204 738 L160 738 L150 456 Z", K.jean) + shoeR("M158 734 L210 734 Q222 742 220 760 Q204 770 156 764 Z");
+        return P("M100 420 L200 420 L150 474 Z", K.jean, 'class="ns"') + G(l, rl, 125, 440) + G(r, rr, 175, 440);
+      }
+      const cuff = (x1, x2, y) => P(`M${x1} ${y} L${x2} ${y + 4} L${x2} ${y + 18} L${x1} ${y + 14} Z`, K.jakS);
+      function armL(open) {
+        return P("M96 222 Q68 300 70 396 L96 400 Q100 320 116 258 Z", K.jak) +
+          (open ? hand(83, 404, 180, false, openHand()) : hand(83, 404, 0, false, hangHand())) + cuff(69, 97, 392);
+      }
+      function armR(open) {
+        return P("M204 222 Q232 300 230 396 L204 400 Q200 320 184 258 Z", K.jak) +
+          (open ? hand(217, 404, 180, true, openHand()) : hand(217, 404, 0, true, hangHand())) +
+          `<rect x="203" y="402" width="28" height="11" rx="4" fill="${K.watch}" class="thin"/>` + cuff(231, 203, 390);
+      }
+      function torsoFront(dx = 0) {
+        const s = (d) => d.replace(/(-?\d+\.?\d*) (-?\d+\.?\d*)/g, (m, a, b) => `${+a + dx} ${b}`);
+        return [
+          P("M94 214 Q150 198 206 214 L212 418 L88 418 Z", K.jak),
+          P("M96 300 Q100 370 92 416 L88 418 Q90 360 94 300 Z", K.jakS, 'class="ns"'),
+          P(s("M126 202 L174 202 L176 418 L124 418 Z"), K.hood),
+          P(s("M130 362 L170 362 L174 412 L126 412 Z"), K.hoodS),
+          L(s("M141 214 L138 262"), 3.5), L(s("M159 214 L162 262"), 3.5),
+          `<circle cx="${138 + dx}" cy="266" r="4" fill="#fff" class="thin"/><circle cx="${162 + dx}" cy="266" r="4" fill="#fff" class="thin"/>`,
+          L(s("M126 206 L124 414"), 3.5, "#9aa0a8"), L(s("M174 206 L176 414"), 3.5, "#9aa0a8"),
+          `<rect x="86" y="408" width="128" height="26" rx="8" fill="${K.jakS}"/>`,
+          L("M100 412 L100 430 M116 412 L116 430 M184 412 L184 430 M200 412 L200 430", 2, "#2f3f72"),
+          `<circle cx="${187 + dx}" cy="262" r="14" fill="${K.patch}" class="thin"/>`,
+          `<text x="${187 + dx}" y="271" text-anchor="middle" font-family="Archivo Black" font-size="22" fill="${K.ink}">?</text>`,
+          P(s("M112 208 Q150 242 188 208 Q180 186 150 184 Q120 186 112 208 Z"), K.hood),
+          P(s("M120 210 Q150 232 180 210"), "none", 'class="thin"'),
+          `<rect x="${137 + dx}" y="168" width="26" height="30" fill="${K.skinS}" class="ns"/>`,
+        ].join("");
+      }
+      function figFront(o = {}) {
+        return shadow + legsFront(o.legL, o.legR) + G(armL(o.open), o.armL || 0, 100, 226) +
+          (o.customR ? "" : G(armR(o.open), o.armR || 0, 200, 226)) + torsoFront() + headFront(o.head) + (o.over || "");
+      }
+      function fig34(o = {}) {
+        const farLeg = P("M162 428 L172 738 L208 738 L198 426 Z", K.jeanS) + P("M168 734 L210 734 Q228 744 224 762 L166 764 Z", K.shoe);
+        const nearLeg = P("M104 426 L98 738 L144 738 L156 456 Z", K.jean) + P("M94 734 L146 734 Q172 744 168 764 L88 766 Q84 744 94 734 Z", K.shoe) + L("M100 750 Q126 742 150 750", 3.5, K.jak);
+        const farArm = P("M200 226 Q220 300 218 396 L198 400 Q196 320 186 262 Z", K.jakS) + hand(208, 400, 0, true, hangHand(false), 0.85);
+        const nearArm = P("M100 222 Q72 300 74 396 L100 400 Q104 320 120 258 Z", K.jak) + hand(87, 404, 0, false, hangHand()) + cuff(73, 101, 392);
+        return shadow + P("M106 420 L206 420 L160 474 Z", K.jeanS, 'class="ns"') + G(farLeg, o.legR || 0, 180, 440) +
+          G(farArm, o.armR || 0, 196, 228) + G(nearLeg, o.legL || 0, 128, 440) + torsoFront(10) + G(nearArm, o.armL || 0, 104, 226) + head34(o.head);
+      }
+      function figSide() {
+        return [
+          shadow,
+          P("M140 426 L146 738 L176 738 L174 428 Z", K.jeanS), P("M140 734 L180 734 Q206 742 208 762 L136 764 Z", K.shoe),
+          P("M120 212 Q160 198 194 214 L198 418 L114 418 Z", K.jak),
+          P("M118 214 Q96 232 106 268 L126 254 Z", K.hood),
+          P("M184 206 L198 218 L196 410 L188 410 Z", K.hood, 'class="thin"'),
+          `<rect x="112" y="408" width="90" height="26" rx="8" fill="${K.jakS}"/>`,
+          P("M120 426 L118 738 L160 738 L166 436 Z", K.jean), P("M112 734 L164 734 Q196 740 200 762 L108 766 Z", K.shoe),
+          L("M118 750 Q150 742 186 752", 3.5, K.jak),
+          P("M146 222 Q134 320 142 396 L166 396 Q166 320 172 232 Z", K.jak),
+          hand(154, 404, 0, true, hangHand(), 0.95), P("M141 392 L167 392 L167 408 L141 408 Z", K.jakS),
+          `<rect x="140" y="168" width="26" height="34" fill="${K.skinS}" class="ns"/>`,
+          headSide(),
+        ].join("");
+      }
+      function figBack() {
+        const legs = P("M100 420 L200 420 L150 474 Z", K.jean, 'class="ns"') + P("M102 424 L96 738 L140 738 L150 456 Z", K.jean) + P("M198 424 L204 738 L160 738 L150 456 Z", K.jean) +
+          P("M88 730 L142 730 L142 762 L84 762 Z", K.shoe) + P("M158 730 L212 730 L216 762 L158 762 Z", K.shoe);
+        return [
+          shadow, legs,
+          P("M96 222 Q68 300 70 396 L96 400 Q100 320 116 258 Z", K.jak), hand(83, 404, 0, true, hangHand(false)), cuff(69, 97, 392),
+          P("M204 222 Q232 300 230 396 L204 400 Q200 320 184 258 Z", K.jak), hand(217, 404, 0, false, hangHand(false)), cuff(231, 203, 392),
+          P("M94 214 Q150 198 206 214 L212 418 L88 418 Z", K.jak),
+          `<rect x="86" y="408" width="128" height="26" rx="8" fill="${K.jakS}"/>`,
+          P("M108 206 Q150 196 192 206 Q198 262 150 292 Q102 262 108 206 Z", K.hood),
+          L("M150 220 Q132 250 150 282", 3, K.hoodS),
+          headBack(),
+        ].join("");
+      }
+
+      // ---------- POSE EXTRAS ----------
+      const thinkArm = [
+        P("M204 222 Q238 280 230 336 L206 338 Q202 290 186 258 Z", K.jak),
+        P("M230 328 Q216 258 184 200 L164 210 Q194 268 206 338 Z", K.jak),
+        P("M184 200 L164 211 L170 222 L190 212 Z", K.jakS),
+        `<rect x="170" y="214" width="30" height="12" rx="4" fill="${K.watch}" transform="rotate(-60 185 220)" class="thin"/>`,
+        hand(168, 188, -18, false, fist(), 1.05),
+      ].join("");
+      const phoneArm = [
+        P("M204 222 Q234 290 226 330 L204 334 Q200 290 186 258 Z", K.jak),
+        P("M226 322 Q214 352 176 350 L176 328 Q200 328 206 314 Z", K.jak),
+        `<rect x="152" y="292" width="36" height="62" rx="7" fill="${K.ink}"/>`,
+        `<rect x="157" y="298" width="26" height="48" rx="4" fill="#6e8fb0" class="ns"/>`,
+        P("M184 312 Q200 322 198 346 Q192 358 176 356 L180 332 Z", K.skin),
+        P("M146 318 Q142 318 142 324 Q142 330 148 330 L153 330 L153 318 Z M146 331 Q142 331 142 337 Q142 343 148 343 L153 343 L153 331 Z M147 344 Q143 345 144 350 Q145 355 150 354 L154 353 L153 344 Z", K.skin, 'class="thin"'),
+        P("M194 336 Q180 334 170 326 Q164 320 170 316 Q182 320 196 326 Z", K.skin, 'class="thin"'),
+      ].join("");
+      function figSit() {
+        return [
+          E(160, 772, 130, 10, "#000", 'class="ns" fill-opacity=".14"'),
+          P("M30 770 Q24 600 110 566 Q190 544 236 596 Q262 650 256 770 Z", "#9a958c"),
+          L("M80 650 Q110 630 140 640 M170 710 Q200 700 220 710", 3),
+          // far leg
+          P("M150 520 Q200 512 246 520 L242 554 Q200 550 150 560 Z", K.jeanS),
+          P("M214 526 L222 726 L250 726 L246 522 Z", K.jeanS), P("M216 722 L254 722 Q282 730 284 750 L212 752 Z", K.shoe),
+          // torso
+          P("M124 312 Q160 298 192 314 L198 518 L118 518 Z", K.jak),
+          P("M122 314 Q100 332 110 368 L130 354 Z", K.hood),
+          P("M184 306 L198 318 L196 510 L188 510 Z", K.hood, 'class="thin"'),
+          `<rect x="116" y="506" width="88" height="26" rx="8" fill="${K.jakS}"/>`,
+          // near leg
+          P("M130 524 Q190 514 262 526 L258 566 Q190 562 130 572 Z", K.jean),
+          P("M228 534 L236 736 L268 736 L262 528 Z", K.jean), P("M228 732 L270 732 Q300 740 302 760 L224 762 Z", K.shoe),
+          // arm resting on knee
+          P("M150 324 Q160 420 220 476 L238 458 Q186 410 176 330 Z", K.jak), hand(232, 470, -45, true, hangHand(), 0.95),
+          `<rect x="142" y="268" width="26" height="44" fill="${K.skinS}" class="ns"/>`,
+          `<g transform="translate(0 100)">${headSide()}</g>`,
+        ].join("");
+      }
+
+      const svg = (inner, vb, w, h, x, y) =>
+        `<svg class="fig abs" style="left:${x}px; top:${y}px; width:${w}px; height:${h}px; overflow:visible" viewBox="${vb}">${inner}</svg>`;
+
+      const tw = 420, th = 1148;
+      document.getElementById("turn").innerHTML =
+        [0, 1, 2, 3, 4, 5].map(i => `<div class="abs" style="left:0; top:${(34 + i * 142) * (th / 820)}px; width:1760px; height:0; border-top:3px dashed #cfc6b4"></div>`).join("") +
+        svg(figFront({ head: {} }), "0 0 300 820", tw, th, 0, 0) +
+        svg(fig34({ head: {} }), "0 0 300 820", tw, th, 440, 0) +
+        svg(figSide(), "0 0 300 820", tw, th, 880, 0) +
+        svg(figBack(), "0 0 300 820", tw, th, 1320, 0);
+
+      const ex = [
+        ["NEUTRAL", { mouth: "neutral" }],
+        ["HAPPY", { eyes: "happy", mouth: "big" }],
+        ["THINKING", { brows: "smug", mouth: "smirk", lx: 2, ly: -1 }],
+        ["SAD", { brows: "sad", mouth: "frown", ly: 3 }],
+        ["WORRIED", { brows: "sad", eyes: "wide", mouth: "neutral", sweat: true }],
+        ["ANGRY", { brows: "angry", eyes: "narrow", mouth: "grit" }],
+        ["SURPRISED", { brows: "raised", eyes: "wide", mouth: "O" }],
+        ["SPEAKING", { mouth: "A" }],
+      ];
+      const ew = 270;
+      document.getElementById("expr").innerHTML = ex.map(([n, h], i) =>
+        `<div class="abs" style="left:${i * 280}px; top:0; width:${ew}px; height:370px; background:#fffaf0; border:4px solid #1b1a1f; border-radius:24px"></div>` +
+        svg(headFront(h), "72 4 156 196", ew - 30, 340, i * 280 + 15, 15)).join("");
+      document.getElementById("exprlab").innerHTML = ex.map(([n], i) =>
+        `<div class="abs lab" style="left:${i * 280}px; width:${ew}px; font-size:30px">${n}</div>`).join("");
+
+      const pw = 400, ph = 850;
+      const poses = [
+        ["THINKING", figFront({ customR: true, head: { brows: "smug", mouth: "smirk", lx: 2 }, over: thinkArm }), "0 0 300 820"],
+        ["WALKING", fig34({ legL: 14, legR: -12, armL: -16, armR: 14, head: {} }), "0 0 300 820"],
+        ["SHOCKED", figFront({ open: true, armL: 145, armR: -145, legL: -4, legR: 4, head: { brows: "raised", eyes: "wide", mouth: "O" } }), "0 -40 300 860"],
+        ["PHONE", figFront({ customR: true, head: { ly: 4, lx: 2, mouth: "neutral" }, over: phoneArm }), "0 0 300 820"],
+        ["SITTING", figSit(), "0 0 320 820"],
+      ];
+      document.getElementById("poses").innerHTML = poses.map(([n, s, vb], i) => svg(s, vb, pw, ph, i * 450, 0)).join("");
+      document.getElementById("poselab").innerHTML = poses.map(([n], i) =>
+        `<div class="abs lab" style="left:${i * 450}px; width:${pw}px; font-size:32px">${n}</div>`).join("");
+
+      window.__timelines = window.__timelines || {};
+      window.__timelines["main"] = gsap.timeline({ paused: true });
+    </script>
+  </body>
+</html>

@@ -1,0 +1,19 @@
+{
+ "video": "C:/English Channel/studio/episodes/video06/renders/v06_clean_nosubs.mp4",
+ "audio": "C:/English Channel/studio/episodes/video06/audio/mix_full.wav",
+ "words": "C:/English Channel/studio/public/episodes/video06/words.json",
+ "endcard": "FULL STORY ON THE CHANNEL",
+ "caps_to_end": true,
+ "fade_in": 0.02,
+ "start": 271.9,
+ "end": 305.7,
+ "hook": "What if your crush wrote down everything you felt since 7:02 AM?",
+ "keywords": [
+  "pinch",
+  "flinches.",
+  "sketchbook.",
+  "It's",
+  "you."
+ ],
+ "out": "episodes/shorts/v06_s3_library.mp4"
+}

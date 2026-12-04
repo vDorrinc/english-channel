@@ -1,0 +1,929 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=1920, height=1080" />
+    <script src="https://cdn.jsdelivr.net/npm/gsap@3.15.0/dist/gsap.min.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/three@0.160.0/build/three.min.js"></script>
+    <script src="assets/max3d.js"></script>
+    <script src="assets/world.js"></script>
+    <script src="assets/world2.js"></script>
+    <style>
+      * { margin: 0; padding: 0; box-sizing: border-box; }
+      html, body { width: 1920px; height: 1080px; overflow: hidden; background: #0b1224; }
+      #root { position: relative; width: 1920px; height: 1080px; font-family: "Nunito", sans-serif; }
+      #stage { position: absolute; left: 0; top: 0; width: 1920px; height: 1080px; }
+      .ov { position: absolute; inset: 0; pointer-events: none; }
+      .pill { position: absolute; display: inline-flex; align-items: center; gap: 14px; padding: 14px 30px; border-radius: 999px;
+        background: rgba(31, 47, 94, 0.92); border: 4px solid #E8B04A; color: #F6F1E7; font: 800 40px "Nunito", sans-serif; white-space: nowrap; }
+      .pill b { color: #E8B04A; font-weight: 900; }
+      .big { position: absolute; font-family: "Archivo Black", sans-serif; color: #E8B04A; text-shadow: 8px 8px 0 #1B1A1F; white-space: nowrap; }
+      .card { position: absolute; left: 150px; top: 170px; width: 1000px; padding: 56px 64px; border-radius: 28px;
+        background: #1F2F5E; border: 6px solid #E8B04A; box-shadow: 14px 14px 0 #1B1A1F;
+        background-image: linear-gradient(rgba(255,255,255,.05) 2px, transparent 2px), linear-gradient(90deg, rgba(255,255,255,.05) 2px, transparent 2px);
+        background-size: 60px 60px; color: #F6F1E7; }
+      .card h2 { font: 400 70px "Archivo Black", sans-serif; color: #E8B04A; line-height: 1.05; }
+      .card p { font: 800 42px "Nunito", sans-serif; margin-top: 26px; line-height: 1.3; }
+      .card .tag { display: inline-block; margin-top: 30px; padding: 10px 26px; border-radius: 12px; background: #E8B04A; color: #1B1A1F; font: 900 36px "Nunito", sans-serif; }
+      #vignette { background: radial-gradient(ellipse at 50% 50%, rgba(0,0,0,0) 55%, rgba(0,0,0,.38) 100%); }
+      .flash { background: #fff; }
+      .sepia { background: rgba(255, 170, 90, 0.16); mix-blend-mode: multiply; }
+    </style>
+  </head>
+  <body>
+    <div id="root" data-composition-id="main" data-start="0" data-duration="501.3" data-width="1920" data-height="1080">
+      <div id="t-text" class="clip" data-start="0" data-duration="2" data-track-index="9" style="z-index:50">
+        <div class="big" style="left:60px; top:60px; font-size:170px; text-align:left; width:760px; line-height:0.92; color:#E8B04A; text-shadow:12px 12px 0 #1B1A1F; -webkit-text-stroke:10px #1B1A1F; paint-order:stroke fill;">DON'T<br>MOVE</div>
+      </div>
+      <canvas id="stage" width="1920" height="1080"></canvas>
+      <div id="vignette" class="ov" style="z-index:5"></div>
+
+      <!-- flashback tint -->
+      <div id="o-sepia" class="ov sepia clip" data-start="32.14" data-duration="5.84" data-track-index="1" style="z-index:6"></div>
+      <div id="o-flash-label" class="clip" data-start="32.4" data-duration="5.5" data-track-index="2" style="z-index:20">
+        <div class="in pill" style="left:96px; top:84px">FLASHBACK · <b>WHITE SANDS, NEW MEXICO</b></div>
+      </div>
+
+      <!-- phone screen inserts -->
+      <div id="o-phone1" class="clip" data-start="10.56" data-duration="1.48" data-track-index="6" style="z-index:21">
+        <div class="in" style="position:absolute; left:1180px; top:120px; width:440px; height:840px; border-radius:64px; background:#1B1A1F; box-shadow:14px 14px 0 rgba(0,0,0,.35)">
+          <div style="position:absolute; left:26px; top:30px; right:26px; bottom:30px; border-radius:44px; background:#1F2F5E; color:#F6F1E7; text-align:center; font-family:'Nunito'">
+            <div style="position:absolute; right:30px; top:28px; font:900 30px Nunito">41%</div>
+            <div style="margin-top:150px; font:900 110px Nunito">6:12</div>
+            <div class="ns" style="margin-top:60px; font:900 58px Nunito; color:#ff6b5a">No Service</div>
+          </div>
+        </div>
+      </div>
+      <div id="o-phone2" class="clip" data-start="96.97" data-duration="3.2" data-track-index="6" style="z-index:21">
+        <div class="in" style="position:absolute; left:1180px; top:120px; width:440px; height:840px; border-radius:64px; background:#1B1A1F; box-shadow:14px 14px 0 rgba(0,0,0,.35)">
+          <div style="position:absolute; left:26px; top:30px; right:26px; bottom:30px; border-radius:44px; background:#1F2F5E; color:#F6F1E7; text-align:center; font-family:'Nunito'">
+            <div style="margin-top:210px; font:900 60px Nunito">BATTERY</div>
+            <div class="bp" style="margin-top:20px; font:400 170px 'Archivo Black'; color:#E8B04A">41%</div>
+          </div>
+        </div>
+      </div>
+
+      <!-- title -->
+      <div id="o-title" class="clip" data-start="18.2" data-duration="2.9" data-track-index="2" style="z-index:20">
+        <div class="in big" style="left:150px; top:330px; font-size:230px; line-height:.95">20,000<br><span style="color:#F6F1E7; font-size:140px">YEARS AGO</span></div>
+      </div>
+
+      <!-- no cities / roads / america -->
+      <div id="o-no1" class="clip" data-start="21.12" data-duration="1.1" data-track-index="2" style="z-index:20"><div class="in big" style="left:150px; top:420px; font-size:150px; color:#F6F1E7">NO CITIES</div><div class="x" style="position:absolute; left:130px; top:500px; width:980px; height:26px; background:#ff4d4d; border-radius:13px; transform-origin:0 50%"></div></div>
+      <div id="o-no2" class="clip" data-start="22.22" data-duration="1.05" data-track-index="2" style="z-index:20"><div class="in big" style="left:150px; top:420px; font-size:150px; color:#F6F1E7">NO ROADS</div><div class="x" style="position:absolute; left:130px; top:500px; width:920px; height:26px; background:#ff4d4d; border-radius:13px; transform-origin:0 50%"></div></div>
+      <div id="o-no3" class="clip" data-start="23.27" data-duration="1.4" data-track-index="2" style="z-index:20"><div class="in big" style="left:150px; top:420px; font-size:150px; color:#F6F1E7">NO AMERICA</div><div class="x" style="position:absolute; left:130px; top:500px; width:1180px; height:26px; background:#ff4d4d; border-radius:13px; transform-origin:0 50%"></div></div>
+
+      <!-- mystery: someone got here first -->
+      <div id="o-mystery" class="clip" data-start="24.67" data-duration="5.9" data-track-index="3" style="z-index:15">
+        <div class="in ov" style="background:#0b1224">
+          <svg style="position:absolute; left:1080px; top:150px; width:620px; height:820px" viewBox="0 0 620 820">
+            <ellipse cx="310" cy="760" rx="200" ry="26" fill="#000" opacity=".4"/>
+            <circle cx="310" cy="190" r="92" fill="#8f949c"/>
+            <path d="M190 300 L430 300 L456 640 L164 640 Z" fill="#8f949c"/>
+            <rect x="350" y="380" width="54" height="40" fill="#E8B04A"/>
+            <path d="M210 640 L210 760 M410 640 L410 760" stroke="#8f949c" stroke-width="58" stroke-linecap="round"/>
+            <g id="m-waves" fill="none" stroke="#E8B04A" stroke-width="12" stroke-linecap="round">
+              <path d="M170 130 Q140 190 170 250"/><path d="M130 100 Q90 190 130 280"/>
+              <path d="M450 130 Q480 190 450 250"/><path d="M490 100 Q530 190 490 280"/>
+            </g>
+          </svg>
+          <div class="big" style="left:190px; top:380px; font-size:300px; color:#E8B04A">???</div>
+        </div>
+      </div>
+
+      <!-- name tag -->
+      <div id="o-name" class="clip" data-start="31.0" data-duration="3.3" data-track-index="2" style="z-index:20"><div class="in pill" style="left:1180px; top:700px; font-size:52px">MAX · <b>19</b></div></div>
+      <!-- necklace age -->
+      <div id="o-age" class="clip" data-start="44.5" data-duration="3.4" data-track-index="2" style="z-index:20"><div class="in pill" style="left:1220px; top:260px; font-size:50px">AGE: <b>???</b></div></div>
+      <!-- mammoth height -->
+      <div id="o-height" class="clip" data-start="58.5" data-duration="3.0" data-track-index="2" style="z-index:20"><div class="in pill" style="left:120px; top:110px">COLUMBIAN MAMMOTH · <b>UP TO ~4 M TALL</b></div></div>
+      <!-- camera UI + flash + saved -->
+      <div id="o-cam" class="clip" data-start="70.49" data-duration="2.67" data-track-index="3" style="z-index:18">
+        <div class="in ov">
+          <div style="position:absolute; left:60px; top:60px; right:60px; bottom:60px; border:6px solid rgba(255,255,255,.85); border-radius:30px"></div>
+          <div style="position:absolute; left:50%; bottom:110px; width:120px; height:120px; margin-left:-60px; border-radius:50%; border:10px solid #fff"></div>
+          <div class="pill" style="left:110px; top:100px; font-size:30px; padding:8px 20px">PHOTO</div>
+        </div>
+      </div>
+      <div id="o-shutter" class="ov flash clip" data-start="72.2" data-duration="0.4" data-track-index="4" style="z-index:30"></div>
+      <div id="o-saved" class="clip" data-start="73.3" data-duration="2.7" data-track-index="2" style="z-index:20"><div class="in pill" style="left:1260px; top:120px">PHOTO <b>SAVED</b></div></div>
+      <!-- expected / reality -->
+      <div id="o-expect" class="clip" data-start="80.6" data-duration="2.4" data-track-index="2" style="z-index:20"><div class="in big" style="left:120px; top:90px; font-size:110px; color:#F6F1E7">EXPECTED</div></div>
+      <div id="o-reality" class="clip" data-start="83.0" data-duration="1.95" data-track-index="2" style="z-index:20"><div class="in big" style="left:120px; top:90px; font-size:110px">REALITY</div></div>
+      <!-- ice age card -->
+      <div id="o-ice" class="clip" data-start="90.6" data-duration="6.3" data-track-index="3" style="z-index:20">
+        <div class="in card"><h2>LAST ICE AGE</h2><p>About 20,000 years ago, New Mexico was <b style="color:#E8B04A">colder</b> and <b style="color:#E8B04A">wetter</b>. Lakes filled the desert.</p><div class="tag">WHITE SANDS = A GIANT LAKE</div></div>
+      </div>
+      <!-- battery HUD -->
+      <div id="o-batt41" class="clip" data-start="97.2" data-duration="40.83" data-track-index="5" style="z-index:22"><div class="in pill" style="left:60px; top:50px; font-size:34px; padding:10px 24px">BATTERY <b>41%</b></div></div>
+      <div id="o-batt38" class="clip" data-start="138.03" data-duration="218.53" data-track-index="5" style="z-index:22"><div class="in pill" style="left:60px; top:50px; font-size:34px; padding:10px 24px">BATTERY <b>38%</b></div></div>
+      <!-- 45 minutes later -->
+      <div id="o-later" class="clip" data-start="108.5" data-duration="2.8" data-track-index="2" style="z-index:20"><div class="in big" style="left:150px; top:820px; font-size:90px; color:#F6F1E7">45 MINUTES LATER…</div></div>
+      <!-- creature labels -->
+      <div id="o-wolf" class="clip" data-start="121.6" data-duration="5.0" data-track-index="2" style="z-index:20"><div class="in pill" style="left:120px; top:880px">DIRE WOLF · <b>BIGGER THAN A GRAY WOLF</b></div></div>
+      <div id="o-sloth" class="clip" data-start="168.0" data-duration="5.4" data-track-index="2" style="z-index:20"><div class="in pill" style="left:120px; top:880px">GIANT <b>GROUND SLOTH</b></div></div>
+      <div id="o-cat" class="clip" data-start="184.5" data-duration="4.9" data-track-index="2" style="z-index:20"><div class="in pill" style="left:120px; top:880px">SABER-TOOTHED <b>CAT</b></div></div>
+      <!-- footprints card -->
+      <div id="o-fp" class="clip" data-start="206.9" data-duration="14.6" data-track-index="3" style="z-index:20">
+        <div class="in card"><h2>WHITE SANDS FOOTPRINTS</h2><p>Scientists estimate some human footprints here are about <b style="color:#E8B04A">21,000–23,000 years old</b>.</p><div id="fp-tag" class="tag">STILL DEBATED</div></div>
+      </div>
+
+      <!-- ===== SECOND HALF OVERLAYS ===== -->
+      <div id="o-skills" class="clip" data-start="264.81" data-duration="4.8" data-track-index="7" style="z-index:20">
+        <div class="in card" style="left:1080px; top:150px; width:680px">
+          <h2 style="font-size:54px">MAX'S SKILLS</h2>
+          <p class="sk" style="margin-top:22px">• The internet</p>
+          <p class="sk" style="margin-top:8px">• Smartphones</p>
+          <p class="sk" style="margin-top:8px">• All of science</p>
+        </div>
+      </div>
+      <div id="o-useless" class="clip" data-start="269.63" data-duration="4.0" data-track-index="7" style="z-index:20">
+        <div class="in pill" style="left:120px; top:110px; font-size:44px">USEFULNESS HERE: <b style="color:#ff6b5a">1/10</b></div>
+      </div>
+      <div id="o-timer" class="clip" data-start="273.9" data-duration="3.6" data-track-index="7" style="z-index:20"><div class="in pill" style="left:120px; top:110px">FIRE IN <b>0:30</b></div></div>
+      <div id="o-toxic" class="clip" data-start="301.64" data-duration="1.4" data-track-index="7" style="z-index:20"><div class="in pill" style="left:120px; top:110px; border-color:#ff6b5a">TOXIC <b style="color:#ff6b5a">BERRIES</b></div></div>
+      <div id="o-shiny" class="clip" data-start="302.98" data-duration="4.0" data-track-index="7" style="z-index:20">
+        <div class="in" style="position:absolute; left:120px; top:100px">
+          <div class="pill" style="position:relative; font-size:46px">NAME: <span class="old" style="position:relative; margin-left:12px">MAX<i class="st" style="position:absolute; left:-6px; right:-6px; top:50%; height:8px; background:#ff6b5a; border-radius:4px; transform-origin:0 50%"></i></span> <b class="new" style="margin-left:16px">SHINY HANDS</b></div>
+        </div>
+      </div>
+      <div id="o-gray2" class="clip" data-start="336.01" data-duration="2.9" data-track-index="7" style="z-index:15">
+        <div class="in ov" style="background:rgba(11,18,36,0.86)">
+          <svg style="position:absolute; left:650px; top:130px; width:620px; height:820px" viewBox="0 0 620 820">
+            <circle cx="310" cy="190" r="92" fill="#8f949c"/><path d="M190 300 L430 300 L456 640 L164 640 Z" fill="#8f949c"/>
+            <rect x="350" y="380" width="54" height="40" fill="#E8B04A"/>
+            <path d="M210 640 L210 760 M410 640 L410 760" stroke="#8f949c" stroke-width="58" stroke-linecap="round"/>
+            <g class="wv" fill="none" stroke="#E8B04A" stroke-width="12" stroke-linecap="round"><path d="M170 130 Q140 190 170 250"/><path d="M130 100 Q90 190 130 280"/><path d="M450 130 Q480 190 450 250"/><path d="M490 100 Q530 190 490 280"/></g>
+          </svg>
+        </div>
+      </div>
+      <div id="o-batt9" class="clip" data-start="356.56" data-duration="32.15" data-track-index="5" style="z-index:22"><div class="in pill" style="left:60px; top:50px; font-size:34px; padding:10px 24px">BATTERY <b style="color:#ff9a5a">9%</b></div></div>
+      <div id="o-batt1" class="clip" data-start="388.71" data-duration="15.83" data-track-index="5" style="z-index:22"><div class="in pill" style="left:60px; top:50px; font-size:34px; padding:10px 24px; border-color:#ff5a4a">BATTERY <b style="color:#ff5a4a">1%</b></div></div>
+      <div id="o-phone9" class="clip" data-start="356.56" data-duration="3.9" data-track-index="6" style="z-index:21">
+        <div class="in" style="position:absolute; left:1180px; top:120px; width:440px; height:840px; border-radius:64px; background:#1B1A1F">
+          <div style="position:absolute; left:26px; top:30px; right:26px; bottom:30px; border-radius:44px; background:#1F2F5E; text-align:center; color:#F6F1E7">
+            <div style="margin-top:210px; font:900 60px Nunito">BATTERY</div><div class="bp" style="margin-top:20px; font:400 190px 'Archivo Black'; color:#ff9a5a">9%</div>
+          </div>
+        </div>
+      </div>
+      <div id="o-strobe" class="ov clip" data-start="362.65" data-duration="3.5" data-track-index="8" style="z-index:24; background:#fff8e0"></div>
+      <div id="o-alarm" class="clip" data-start="362.65" data-duration="3.5" data-track-index="7" style="z-index:25"><div class="in big" style="left:150px; top:120px; font-size:120px; color:#ff5a4a">BEEP! BEEP! BEEP!</div></div>
+      <div id="o-phone1" class="clip" data-start="388.71" data-duration="3.0" data-track-index="6" style="z-index:21">
+        <div class="in" style="position:absolute; left:1180px; top:120px; width:440px; height:840px; border-radius:64px; background:#1B1A1F">
+          <div style="position:absolute; left:26px; top:30px; right:26px; bottom:30px; border-radius:44px; background:#1F2F5E; text-align:center; color:#F6F1E7">
+            <div style="margin-top:210px; font:900 60px Nunito">BATTERY</div><div class="bp" style="margin-top:20px; font:400 190px 'Archivo Black'; color:#ff5a4a">1%</div>
+          </div>
+        </div>
+      </div>
+      <div id="o-dead" class="clip" data-start="404.54" data-duration="2.2" data-track-index="6" style="z-index:21">
+        <div class="in" style="position:absolute; left:1180px; top:120px; width:440px; height:840px; border-radius:64px; background:#1B1A1F">
+          <div style="position:absolute; left:26px; top:30px; right:26px; bottom:30px; border-radius:44px; background:#050505">
+            <div class="bat" style="position:absolute; left:120px; top:360px; width:150px; height:72px; border:8px solid #ff5a4a; border-radius:14px"></div>
+            <div style="position:absolute; left:278px; top:384px; width:14px; height:28px; background:#ff5a4a; border-radius:4px"></div>
+          </div>
+        </div>
+      </div>
+      <div id="o-black" class="ov clip" data-start="412.3" data-duration="1.4" data-track-index="8" style="z-index:40; background:#000"></div>
+      <div id="o-age2" class="clip" data-start="427.7" data-duration="6.0" data-track-index="7" style="z-index:20"><div class="in pill" style="left:1220px; top:260px; font-size:50px">AGE: <b>???</b></div></div>
+      <div id="o-age3" class="clip" data-start="433.7" data-duration="6.3" data-track-index="7" style="z-index:20"><div class="in pill" style="left:1080px; top:260px; font-size:58px; padding:18px 36px">AGE: <b>20,000 YEARS</b></div></div>
+      <div id="o-tree" class="clip" data-start="443.26" data-duration="8.03" data-track-index="7" style="z-index:20">
+        <div class="in" style="position:absolute; left:120px; top:120px; width:900px; height:860px">
+          <div class="nd n1" style="position:absolute; left:0; top:0; width:260px; height:120px; border-radius:24px; background:#c8562b; border:6px solid #1B1A1F; color:#F6F1E7; font:900 40px Nunito; display:flex; align-items:center; justify-content:center">THE GIRL</div>
+          <div class="ln" style="position:absolute; left:124px; top:126px; width:12px; height:180px; background:#E8B04A; transform-origin:50% 0"></div>
+          <div class="nd n2" style="position:absolute; left:0; top:310px; width:520px; height:110px; border-radius:24px; background:#1F2F5E; border:6px solid #E8B04A; color:#F6F1E7; font:900 38px Nunito; display:flex; align-items:center; justify-content:center">~800 GENERATIONS</div>
+          <div class="ln" style="position:absolute; left:124px; top:426px; width:12px; height:120px; background:#E8B04A; transform-origin:50% 0"></div>
+          <div class="nd n3" style="position:absolute; left:0; top:550px; width:260px; height:110px; border-radius:24px; background:#3f7a66; border:6px solid #1B1A1F; color:#F6F1E7; font:900 40px Nunito; display:flex; align-items:center; justify-content:center">MOM</div>
+          <div class="ln" style="position:absolute; left:124px; top:666px; width:12px; height:70px; background:#E8B04A; transform-origin:50% 0"></div>
+          <div class="nd n4" style="position:absolute; left:0; top:740px; width:260px; height:110px; border-radius:24px; background:#E8B04A; border:6px solid #1B1A1F; color:#1B1A1F; font:900 44px Nunito; display:flex; align-items:center; justify-content:center">MAX</div>
+          <svg class="xx" style="position:absolute; left:-10px; top:-14px; width:280px; height:150px" viewBox="0 0 280 150"><path d="M20 20 L260 130 M260 20 L20 130" stroke="#ff4d4d" stroke-width="22" stroke-linecap="round"/></svg>
+        </div>
+      </div>
+      <div id="o-dad" class="clip" data-start="457.18" data-duration="9.1" data-track-index="7" style="z-index:15">
+        <div class="in ov" style="background:radial-gradient(ellipse at 50% 50%, rgba(11,18,36,0) 35%, rgba(11,18,36,.85) 100%)">
+          <svg style="position:absolute; left:1340px; top:160px; width:440px; height:600px; opacity:.55" viewBox="0 0 620 820">
+            <circle cx="310" cy="190" r="92" fill="#8f949c"/><path d="M190 300 L430 300 L456 640 L164 640 Z" fill="#8f949c"/>
+            <rect x="350" y="380" width="54" height="40" fill="#E8B04A"/>
+            <g class="dw" fill="none" stroke="#E8B04A" stroke-width="12" stroke-linecap="round"><path d="M170 130 Q140 190 170 250"/><path d="M130 100 Q90 190 130 280"/><path d="M450 130 Q480 190 450 250"/><path d="M490 100 Q530 190 490 280"/></g>
+          </svg>
+        </div>
+      </div>
+      <div id="o-phoneC" class="clip" data-start="466.3" data-duration="8.56" data-track-index="6" style="z-index:21">
+        <div class="in" style="position:absolute; left:1180px; top:120px; width:440px; height:840px; border-radius:64px; background:#1B1A1F">
+          <div style="position:absolute; left:26px; top:30px; right:26px; bottom:30px; border-radius:44px; background:#1F2F5E; overflow:hidden; color:#F6F1E7; text-align:center">
+            <div class="s1" style="position:absolute; inset:0"><div style="margin-top:250px; font:900 64px Nunito; color:#E8B04A">CHARGING</div><div style="font:900 52px Nunito">3%</div></div>
+            <div class="s2" style="position:absolute; inset:0; background:#101826; opacity:0">
+              <div style="font:900 34px Nunito; margin-top:40px">Camera Roll</div>
+              <div style="display:grid; grid-template-columns:repeat(3,1fr); gap:6px; padding:20px">
+                <img src="assets/mammoth_photo.jpg" style="width:100%; height:120px; object-fit:cover"/><div style="height:120px; background:#2a3a5a"></div><div style="height:120px; background:#3a3a4a"></div>
+                <div style="height:120px; background:#3a4a5a"></div><div style="height:120px; background:#2a3a4a"></div><div style="height:120px; background:#4a4a5a"></div>
+              </div>
+            </div>
+            <img class="s3" src="assets/mammoth_photo.jpg" style="position:absolute; left:0; top:0; width:100%; height:100%; object-fit:cover; opacity:0"/>
+          </div>
+        </div>
+      </div>
+      <div id="o-news" class="clip" data-start="474.86" data-duration="9.6" data-track-index="7" style="z-index:22">
+        <div class="in" style="position:absolute; left:120px; top:90px; width:1100px; padding:30px 40px; border-radius:30px; background:#F6F1E7; color:#1B1A1F; box-shadow:12px 12px 0 rgba(0,0,0,.35); border:6px solid #1B1A1F">
+          <div style="font:900 30px Nunito; color:#c8562b">BREAKING · WHITE SANDS, NM</div>
+          <div style="font:900 50px Nunito; margin-top:10px; line-height:1.15">Scientists baffled: a <span style="background:#E8B04A; padding:0 10px">modern sneaker print</span> found next to ancient footprints</div>
+        </div>
+      </div>
+      <div id="o-end" class="clip" data-start="488.55" data-duration="12.75" data-track-index="7" style="z-index:20">
+        <div class="in" style="position:absolute; left:110px; top:140px; width:980px">
+          <div class="big" style="position:relative; font-size:96px; line-height:1.0">HOW LONG<br><span style="color:#F6F1E7">WOULD YOU SURVIVE?</span></div>
+          <div class="opts" style="display:flex; gap:24px; margin-top:40px">
+            <div class="pill" style="position:relative">1 DAY</div><div class="pill" style="position:relative">1 WEEK</div><div class="pill" style="position:relative">FOREVER</div>
+          </div>
+          <div class="cm pill" style="position:relative; margin-top:40px; font-size:44px">TELL ME IN THE <b>COMMENTS</b></div>
+          <div class="sub" style="display:inline-block; margin-top:40px; padding:22px 54px; border-radius:18px; background:#ff3b3b; color:#fff; font:900 56px Nunito; box-shadow:10px 10px 0 #1B1A1F">SUBSCRIBE</div>
+        </div>
+      </div>
+    </div>
+
+    <script>
+      // ================= RENDERER / SCENE =================
+      const renderer = new THREE.WebGLRenderer({ canvas: document.getElementById("stage"), antialias: true, preserveDrawingBuffer: true });
+      renderer.setPixelRatio(1); renderer.setSize(1920, 1080, false);
+      renderer.outputColorSpace = THREE.SRGBColorSpace;
+      renderer.shadowMap.enabled = true; renderer.shadowMap.type = THREE.PCFSoftShadowMap;
+      const scene = new THREE.Scene();
+      scene.fog = new THREE.FogExp2(0xd5e8f2, 0.011);
+      const camera = new THREE.PerspectiveCamera(38, 1920 / 1080, 0.03, 900);
+
+      const M = buildMax(THREE, scene);
+      M.max.traverse(o => { if (o.isMesh) o.castShadow = true; });
+      const W = buildWorld(THREE, scene, M);
+      // extra expression: open "O" mouth
+      const mouthO = M.mk(new THREE.SphereGeometry(0.03, 16, 12), 0x3a1414, { p: [0, -0.1, 0.185], s: [1, 1.35, 0.5], line: false });
+      M.head.add(mouthO);
+      W.frost.visible = false; M.max.add(W.frost);
+
+      // lights
+      const hemi = new THREE.HemisphereLight(0xffffff, 0x8aa0b0, 1.0); scene.add(hemi);
+      const sun = new THREE.DirectionalLight(0xfff2dd, 2.4); sun.castShadow = true;
+      sun.shadow.mapSize.set(2048, 2048); sun.shadow.bias = -0.0004; sun.shadow.normalBias = 0.02;
+      const sc = sun.shadow.camera; sc.left = -14; sc.right = 14; sc.top = 14; sc.bottom = -14; sc.near = 1; sc.far = 120;
+      scene.add(sun); scene.add(sun.target);
+      const rim = new THREE.DirectionalLight(0x8fb4ff, 1.2); scene.add(rim); scene.add(rim.target);
+      const fire = new THREE.PointLight(0xff9a40, 0, 9, 1.6); fire.position.set(302.4, 0.6, 1.6); scene.add(fire);
+
+      const L = {
+        night_desert: { bg: 0x101a38, fog: [0x101a38, 0.012], hemi: [0x5a6aa8, 0x202030, 0.55], sun: [0xa8b8ff, 0.9, [-2, 4, 2]], rim: [0x6f8fff, 0.8], fire: 2.5, stars: 1 },
+        dusk_desert: { bg: 0x7a6a9a, fog: [0x9a7a8a, 0.01], hemi: [0xffc9a0, 0x403050, 0.8], sun: [0xff9a60, 1.8, [-5, 1.6, 1]], rim: [0x9fb4ff, 0.9], fire: 1.5, stars: 0.2 },
+        day_desert: { bg: 0xbfe0f0, fog: [0xd8eaf2, 0.008], hemi: [0xffffff, 0xb0a890, 1.1], sun: [0xfff2dd, 2.4, [3, 5, 4]], rim: [0xbfd4ff, 0.6], fire: 0, stars: 0 },
+        day: { bg: 0xbfe0f0, fog: [0xd5e8f2, 0.011], hemi: [0xffffff, 0x8aa0b0, 1.0], sun: [0xfff2dd, 2.4, [3, 5, 4]], rim: [0x9fc4ff, 0.9], fire: 0, stars: 0 },
+        sunset: { bg: 0xe39a6c, fog: [0xe8a57a, 0.014], hemi: [0xffc9a0, 0x4a3a5a, 0.8], sun: [0xff8a4a, 2.3, [-6, 1.5, -2]], rim: [0x8f9fff, 1.0], fire: 0, stars: 0 },
+        dusk: { bg: 0x3a3a6a, fog: [0x3a3a6a, 0.022], hemi: [0x8a8ac0, 0x201a30, 0.55], sun: [0xff8a6a, 0.8, [-6, 1, -2]], rim: [0x8fa4ff, 0.8], fire: 0, stars: 0.3 },
+        night: { bg: 0x0b1224, fog: [0x0b1224, 0.032], hemi: [0x6a7ab8, 0x10101a, 0.45], sun: [0x9fb6ff, 0.85, [2, 4, -3]], rim: [0x7f9fff, 1.1], fire: 0, stars: 1 },
+        sunrise: { bg: 0xf0b896, fog: [0xf2c6a6, 0.012], hemi: [0xffe0c8, 0x5a4a6a, 0.9], sun: [0xffb380, 2.2, [6, 1.6, 3]], rim: [0xa0b8ff, 0.9], fire: 0, stars: 0 },
+        studio: { bg: 0x1f2f5e, fog: [0x1f2f5e, 0.0], hemi: [0xc9d8ff, 0x1a2040, 1.0], sun: [0xffe2bd, 2.2, [2, 3, 4]], rim: [0xffb347, 1.6], fire: 0, stars: 0 },
+      };
+      const bgCol = new THREE.Color();
+      function applyLight(name, focus) {
+        const p = L[name];
+        bgCol.setHex(p.bg); scene.background = bgCol;
+        scene.fog.color.setHex(p.fog[0]); scene.fog.density = p.fog[1];
+        hemi.color.setHex(p.hemi[0]); hemi.groundColor.setHex(p.hemi[1]); hemi.intensity = p.hemi[2];
+        sun.color.setHex(p.sun[0]); sun.intensity = p.sun[1];
+        const d = new THREE.Vector3(...p.sun[2]).normalize();
+        sun.target.position.copy(focus); sun.position.copy(focus).addScaledVector(d, 40);
+        rim.color.setHex(p.rim[0]); rim.intensity = p.rim[1];
+        rim.target.position.copy(focus); rim.position.copy(focus).add(new THREE.Vector3(-d.x * 30, 12, -d.z * 30));
+        fire.intensity = p.fire; W.stars.material.opacity = p.stars;
+        W.flame.visible = p.fire > 0;
+      }
+
+      // ================= HELPERS =================
+      const clamp = (v, a = 0, b = 1) => Math.max(a, Math.min(b, v));
+      const sm = (k) => { k = clamp(k); return k * k * (3 - 2 * k); };
+      const lerp = (a, b, k) => a + (b - a) * k;
+      const V = (x, y, z) => new THREE.Vector3(x, y, z);
+      const tmp = new THREE.Vector3(), tmp2 = new THREE.Vector3();
+      const HIDE = V(0, -200, 0);
+      const wp = (o) => o.getWorldPosition(new THREE.Vector3());
+
+      // ================= MAX POSES =================
+      function resetMax() {
+        const m = M.max; m.position.set(0, 0, 0); m.rotation.set(0, 0, 0); m.visible = true;
+        [M.legL, M.legR].forEach(l => { l.hip.rotation.set(0, 0, 0); l.knee.rotation.set(0, 0, 0); });
+        [[M.armL, -1], [M.armR, 1]].forEach(([a, s]) => { a.sh.rotation.set(0, 0, 0.13 * s); a.el.rotation.set(-0.12, 0, 0); a.wr.rotation.set(0, 0, 0); });
+        M.head.rotation.set(0, 0, 0); M.head.position.set(0, 1.64, 0);
+        M.eyes.scale.set(1, 1, 1); M.mouth.visible = true; M.mouth.scale.set(1, 1, 1); M.mouth.rotation.set(0.2, 0, Math.PI); M.mouth.position.set(0, -0.098, 0.18);
+        mouthO.visible = false; mouthO.scale.set(1, 1.35, 0.5);
+        W.frost.visible = false;
+        if (W.phone.parent) W.phone.parent.remove(W.phone);
+        if (W.necklaceSmall.parent) W.necklaceSmall.parent.remove(W.necklaceSmall);
+      }
+      function sitLegs(k = 1) {
+        [M.legL, M.legR].forEach(l => { l.hip.rotation.x = -1.45 * k; l.knee.rotation.x = 1.35 * k; });
+        M.max.position.y -= 0.55 * k;
+      }
+      function pose(name, lt) {
+        const A = M.armL, B = M.armR;
+        switch (name) {
+          case "lie": M.max.rotation.x = -Math.PI / 2; M.max.position.y += 0.27; A.sh.rotation.set(0, 0, -0.25); B.sh.rotation.set(0, 0, 0.25); break;
+          case "sit": sitLegs(); A.sh.rotation.set(-0.35, 0, -0.25); B.sh.rotation.set(-0.35, 0, 0.25); A.el.rotation.x = -0.6; B.el.rotation.x = -0.6; break;
+          case "shiver": sitLegs(); A.sh.rotation.set(-0.7, 0, 0.35); B.sh.rotation.set(-0.7, 0, -0.35); A.el.rotation.x = -1.7; B.el.rotation.x = -1.7;
+            M.max.rotation.z = Math.sin(lt * 70) * 0.012; M.head.rotation.z = Math.sin(lt * 63) * 0.02; break;
+          case "shiverStand": A.sh.rotation.set(-0.7, 0, 0.35); B.sh.rotation.set(-0.7, 0, -0.35); A.el.rotation.x = -1.7; B.el.rotation.x = -1.7;
+            M.max.rotation.z = Math.sin(lt * 70) * 0.012; M.head.rotation.z = Math.sin(lt * 63) * 0.02; break;
+          case "phoneSit": sitLegs(); A.sh.rotation.set(-0.35, 0, -0.25); A.el.rotation.x = -0.6;
+          // falls through
+          case "phone": B.sh.rotation.set(-0.85, 0, 0.3); B.el.rotation.set(-1.45, 0, 0); B.wr.add(W.phone); W.phone.position.set(0, -0.11, 0.03); W.phone.rotation.set(0.5, 0, 0); M.head.rotation.x = 0.35; break;
+          case "phoneUp": sitLegs(); B.sh.rotation.set(-1.45, 0, 0.05); B.el.rotation.set(-0.3, 0, 0); B.wr.add(W.phone); W.phone.position.set(0, -0.12, 0.02); W.phone.rotation.set(Math.PI / 2, Math.PI, 0); break;
+          case "reachNeck": sitLegs(); B.sh.rotation.set(-0.55, 0, -0.35); B.el.rotation.set(-2.1, 0, 0); A.sh.rotation.set(-0.35, 0, -0.25); A.el.rotation.x = -0.6; M.head.rotation.x = 0.3; break;
+          case "standUp": { const k = sm(lt / 0.9); sitLegs(1 - k); A.sh.rotation.set(-0.35 * (1 - k), 0, -0.13); B.sh.rotation.set(-0.35 * (1 - k), 0, 0.13); break; }
+          case "sticks": sitLegs(); { const o = Math.sin(lt * 26) * 0.14; A.sh.rotation.set(-1.0 + o, 0, 0.12); B.sh.rotation.set(-1.0 - o, 0, -0.12); A.el.rotation.x = -0.55; B.el.rotation.x = -0.55; } break;
+          case "tired": sitLegs(); A.sh.rotation.set(-0.5, 0, -0.1); B.sh.rotation.set(-0.5, 0, 0.1); A.el.rotation.x = -0.9; B.el.rotation.x = -0.9; M.head.rotation.x = 0.45; break;
+          case "run": { const w = lt * 11, s = Math.sin(w);
+            M.legL.hip.rotation.x = 0.85 * s; M.legR.hip.rotation.x = -0.85 * s;
+            M.legL.knee.rotation.x = 1.0 * Math.max(0, Math.sin(w - 1.2)); M.legR.knee.rotation.x = 1.0 * Math.max(0, -Math.sin(w - 1.2));
+            A.sh.rotation.set(-0.8 * s, 0, -0.15); B.sh.rotation.set(0.8 * s, 0, 0.15); A.el.rotation.x = -1.3; B.el.rotation.x = -1.3;
+            M.max.rotation.x = 0.16; M.max.position.y += 0.05 * Math.abs(Math.cos(w)); break; }
+          case "walk": { const w = lt * 5, s = Math.sin(w);
+            M.legL.hip.rotation.x = 0.45 * s; M.legR.hip.rotation.x = -0.45 * s;
+            M.legL.knee.rotation.x = 0.5 * Math.max(0, Math.sin(w - 1)); M.legR.knee.rotation.x = 0.5 * Math.max(0, -Math.sin(w - 1));
+            A.sh.rotation.set(-0.35 * s, 0, -0.13); B.sh.rotation.set(0.35 * s, 0, 0.13); M.max.position.y += 0.02 * Math.abs(Math.cos(w)); break; }
+          case "climb": { const w = lt * 6, s = Math.sin(w);
+            A.sh.rotation.set(-2.7 + 0.25 * s, 0, 0.2); B.sh.rotation.set(-2.7 - 0.25 * s, 0, -0.2); A.el.rotation.x = -0.4; B.el.rotation.x = -0.4;
+            M.legL.hip.rotation.x = -0.9 * Math.max(0, s); M.legR.hip.rotation.x = -0.9 * Math.max(0, -s); M.legL.knee.rotation.x = 1.2 * Math.max(0, s); M.legR.knee.rotation.x = 1.2 * Math.max(0, -s); break; }
+          case "hug": sitLegs(); M.max.position.y += 0.55; [M.legL, M.legR].forEach(l => { l.hip.rotation.x = -1.3; l.knee.rotation.x = 1.5; });
+            A.sh.rotation.set(-0.25, 0, -1.35); A.el.rotation.set(-0.9, 0, 0); B.sh.rotation.set(-0.4, 0, 0.2); B.el.rotation.x = -0.8; break;
+          case "crouch": [M.legL, M.legR].forEach(l => { l.hip.rotation.x = -1.9; l.knee.rotation.x = 2.25; }); M.max.position.y -= 0.62;
+            A.sh.rotation.set(-0.7, 0, -0.15); B.sh.rotation.set(-0.9, 0, 0.15); A.el.rotation.x = -0.8; B.el.rotation.x = -0.6; M.head.rotation.x = 0.6; break;
+          case "stand": default: break;
+        }
+      }
+      function expr(e, lt) {
+        const blink = (lt % 3.3) > 3.15;
+        switch (e) {
+          case "sleep": M.eyes.scale.y = 0.08; break;
+          case "wake": M.eyes.scale.y = lt < 0.5 ? 0.08 : (lt < 0.7 ? 0.5 : (lt < 0.85 ? 0.1 : 1)); break;
+          case "shock": M.eyes.scale.set(1.18, 1.25, 1); M.mouth.visible = false; mouthO.visible = true; break;
+          case "gasp": M.eyes.scale.set(1.12, 1.18, 1); M.mouth.visible = false; mouthO.visible = true; mouthO.scale.set(0.8, 1.0, 0.5); break;
+          case "grin": M.mouth.scale.set(1.45, 1.45, 1); if (blink) M.eyes.scale.y = 0.1; break;
+          case "worried": M.mouth.rotation.z = 0; M.mouth.position.y = -0.125; M.eyes.scale.set(1.08, 1.12, 1); break;
+          case "flat": M.mouth.scale.set(1.2, 0.25, 1); break;
+          case "soft": M.mouth.scale.set(1.1, 0.8, 1); M.eyes.scale.y = 0.85; break;
+          default: if (blink) M.eyes.scale.y = 0.1;
+        }
+      }
+
+      // ================= CREATURES DEFAULTS =================
+      function resetCreatures() {
+        W.mammoth.g.position.copy(HIDE); W.mammoth.g.rotation.set(0, 0, 0); W.mammoth.head.rotation.set(0, 0, 0); W.mammoth.lids.visible = false;
+        W.mammoth.trunk.forEach((s, i) => s.rotation.set(0.12, 0, 0)); W.mammoth.legs.forEach(l => l.rotation.set(0, 0, 0));
+        W.wolves.forEach(w => { w.g.position.copy(HIDE); w.g.rotation.set(0, 0, 0); w.eyes.visible = true; w.legs.forEach(l => l.rotation.set(0, 0, 0)); w.head.rotation.set(0, 0, 0); });
+        W.sloth.g.position.copy(HIDE); W.sloth.g.rotation.set(0, -0.6, 0); W.sloth.head.rotation.set(0, 0, 0); W.sloth.jaw.position.y = -0.3;
+        W.cat.g.position.set(20.3, 0, -15.6); W.cat.g.rotation.set(0, -0.6, 0); W.cat.head.rotation.set(0.5, 0, 0);
+        W.puffs.children.forEach(p => { p.material.opacity = 0; p.position.copy(HIDE); });
+        W.sticks.position.copy(HIDE); W.smoke.material.opacity = 0;
+        W.wetMat.opacity = 0;
+        W.necklaceBig.rotation.set(0, 0, 0);
+      }
+      function mammothAt(x, z, ry, walkT) {
+        const m = W.mammoth; m.g.position.set(x, 0, z); m.g.rotation.y = ry;
+        if (walkT !== undefined) m.legs.forEach((l, i) => { l.rotation.x = Math.sin(walkT * 3 + (i % 2 ? Math.PI : 0) + (i > 1 ? Math.PI / 2 : 0)) * 0.3; });
+      }
+      function trunkSway(t, amt = 0.08, curl = 0.12) { W.mammoth.trunk.forEach((s, i) => { s.rotation.x = curl + Math.sin(t * 1.6 + i * 0.6) * amt; s.rotation.z = Math.sin(t * 1.1 + i * 0.5) * amt * 0.6; }); }
+      function puffs(t, from, dir) {
+        W.puffs.children.forEach((p, i) => {
+          const ph = ((t * 0.9 + i / 6) % 1);
+          p.position.copy(from).addScaledVector(dir, ph * 1.1); p.position.y += Math.sin(i * 2.1) * 0.06;
+          p.scale.setScalar(0.35 + ph * 1.3); p.material.opacity = 0.32 * Math.sin(ph * Math.PI);
+        });
+      }
+      function wolfWalk(w, t) { w.legs.forEach((l, i) => { l.rotation.x = Math.sin(t * 7 + (i === 0 || i === 3 ? 0 : Math.PI)) * 0.45; }); }
+
+      // ================= SHOTS =================
+      // c: [px,py,pz, lx,ly,lz] start; c2: end (optional). f: focus for light. ease default smooth.
+      const D = 300, S = -300;
+      const BR = W.branchSeat;
+      const slothOn = () => W.sloth.g.position.set(10.8, 0, -1.6);
+      const shots = [];
+      const shot = (t0, t1, o) => shots.push(Object.assign({ t0, t1 }, o));
+
+      // ---- PART 1 ----
+      shot(0, 4.14, { light: "night_desert", f: V(D, 0, 0), c: [D + 2.4, 1.5, 4.4, D, 0.35, 0.2], c2: [D + 1.1, 0.9, 2.6, D, 0.3, 0.3],
+        max: { at: [D, 0, 1.75], pose: "lie", expr: "sleep", fx: () => { M.armL.wr.add(W.necklaceSmall); W.necklaceSmall.position.set(0, -0.12, 0.05); } },
+        fx: (t) => { W.bag.position.set(D, 0.22, 1.0); W.flame.scale.y = 1 + Math.sin(t * 13) * 0.15; fire.intensity = 2.5 + Math.sin(t * 17) * 0.3; } });
+      shot(4.14, 5.7, { light: "day", f: V(0, 0, 0), c: [0.05, 2.0, -1.25, 0, 0.3, -1.62], c2: [0.03, 1.3, -1.45, 0, 0.3, -1.62],
+        max: { at: [0, 0, 0], pose: "lie", expr: "wake" } });
+      shot(5.7, 7.65, { light: "day", f: V(0, 0, 0), c: [3.4, 1.6, 5.2, 0, 0.6, 0], c2: [2.4, 1.25, 3.8, 0, 0.6, 0],
+        max: { at: [0, 0, 0], pose: "shiver", expr: "worried" }, fx: (t) => puffs(t, V(0, 1.0, 0.25), V(0, 0.2, 1)) });
+      shot(7.65, 10.56, { light: "day", f: V(0, 0, 0), c: [0.85, 1.12, 1.25, 0, 0.82, 0], c2: [0.62, 1.05, 0.95, 0, 0.85, 0],
+        max: { at: [0, 0, 0], pose: "shiver", expr: "worried", fx: () => { W.frost.visible = true; } }, fx: (t) => puffs(t, V(0, 1.0, 0.25), V(0, 0.2, 1)) });
+      shot(10.56, 12.04, { light: "day", f: V(0, 0, 0), cam: "max", co: [-1.3, 1.2, 1.5], co2: [-1.1, 1.15, 1.3], lo: [0, 0.75, 0],
+        max: { at: [0, 0, 0], pose: "phoneSit", expr: "worried", fx: () => W.drawScreen("No Service", 41) } });
+      shot(12.04, 14.2, { light: "day", lightDir: [0, 4, 6], f: V(0, 0, 1.5), c: [0, 0.98, 1.05, 0, 0.9, 0], c2: [0, 0.97, 0.8, 0, 0.92, 0],
+        max: { at: [0, 0, 0], pose: "sit", expr: "worried" }, fx: (t) => { mammothAt(0, 4.4, Math.PI); trunkSway(t); puffs(t, V(0, 1.15, 0.9), V(0, -0.05, -1)); } });
+      shot(14.2, 16.25, { light: "day", lightDir: [0, 4, 6], f: V(0, 0, 1.5), cam: "head", co: [0, 0.02, 0.62], co2: [0, 0.02, 0.46],
+        max: { at: [0, 0, 0], pose: "sit", expr: "shock", fx: (t) => { M.head.rotation.x = -0.05 + Math.sin(t * 9) * 0.01; } }, fx: (t) => { mammothAt(0, 4.4, Math.PI); puffs(t, V(0, 1.15, 0.8), V(0, -0.05, -1)); } });
+      shot(16.25, 17.83, { light: "day", lightDir: [0, 4, 6], f: V(0, 0, 1), c: [1.45, 0.88, 0.75, 0, 0.88, 0.1], c2: [1.25, 0.9, 0.6, 0, 0.9, 0.1],
+        max: { at: [0, 0, 0], pose: "sit", expr: "shock" }, fx: (t) => { mammothAt(0, 4.4, Math.PI); trunkSway(t, 0.1); } });
+      shot(17.83, 21.12, { light: "day", f: V(0, 0, -10), c: [0, 1.5, 3.2, 0, 0.8, 0], c2: [0, 16, 24, 0, 0, -28], ease: "inout",
+        max: { at: [0, 0, 0], pose: "sit", expr: "shock" } });
+      shot(21.12, 24.67, { light: "day", f: V(0, 0, -30), c: [-22, 9, 12, 0, 2, -60], c2: [12, 9, 12, 0, 2, -60], max: { at: [0, 0, 0], pose: "sit" } });
+      shot(24.67, 30.83, { light: "day", f: V(0, 0, -30), c: [12, 9, 12, 0, 2, -60], c2: [16, 9, 10, 0, 2, -60], max: { at: [0, 0, 0], pose: "sit" } });
+      shot(30.83, 32.14, { light: "day", f: V(0, 0, 0), cam: "max", co: [1.7, 1.45, 3.1], co2: [1.35, 1.42, 2.6], lo: [0, 1.25, 0],
+        max: { at: [0, 0, 0], ry: 0.25, pose: "stand", expr: "grin" } });
+      shot(32.14, 37.98, { light: "dusk_desert", f: V(D, 0, 0), c: [D + 3.4, 1.6, 5.4, D + 0.4, 0.7, 0.8], c2: [D + 2.4, 1.3, 4.2, D + 0.4, 0.7, 0.8],
+        max: { at: [D + 0.7, 0, 1.6], ry: -0.4, pose: "phoneSit", expr: "flat", fx: () => W.drawScreen("No Service", 87) },
+        fx: (t) => { W.bag.position.set(D - 0.6, 0.22, 0.6); W.flame.scale.y = 1 + Math.sin(t * 13) * 0.15; } });
+      shot(37.98, 44.32, { light: "studio", f: V(S, 1, 0), c: [S + 0.6, 1.35, 4.4, S, 1.25, 0], c2: [S + 0.2, 1.3, 3.4, S, 1.25, 0],
+        max: { hide: true }, fx: (t) => { W.necklaceBig.rotation.y = -0.5 + t * 0.12; W.necklaceBig.rotation.z = Math.sin(t * 0.8) * 0.05; } });
+      shot(44.32, 47.91, { light: "studio", f: V(S, 1, 0), c: [S - 0.5, 1.2, 2.4, S, 1.15, 0], c2: [S - 0.3, 1.18, 2.0, S, 1.15, 0],
+        max: { hide: true }, fx: (t) => { W.necklaceBig.rotation.y = 0.25 + t * 0.1; } });
+      shot(47.91, 49.51, { light: "day", f: V(0, 0, 0), c: [0.55, 1.02, 1.05, 0, 0.85, 0], c2: [0.45, 1.0, 0.9, 0, 0.85, 0],
+        max: { at: [0, 0, 0], pose: "reachNeck", expr: "worried" } });
+      shot(49.51, 51.28, { light: "day", f: V(0, 0, 0), cam: "head", co: [0, 0.0, 0.85], co2: [0, 0.0, 0.5], ease: "in",
+        max: { at: [0, 0, 0], pose: "sit", expr: "shock" } });
+
+      // ---- PART 2 ----
+      shot(51.28, 55.9, { light: "day", f: V(0, 0, 2), c: [0.55, 0.62, -1.7, 0, 2.3, 2.2], c2: [0.35, 0.5, -1.25, 0, 3.0, 2.2],
+        max: { at: [0, 0, 0], pose: "sit", expr: "shock", fx: (t) => { M.head.rotation.x = -0.55 * sm(t / 2.5); } }, fx: (t) => { mammothAt(0, 3.7, Math.PI); trunkSway(t, 0.1); } });
+      shot(55.9, 56.68, { light: "day", f: V(0, 0, 2), c: [5.2, 0.35, -3.8, 0, 2.6, 3.0], max: { at: [0, 0, 0], pose: "sit", expr: "shock" }, fx: (t) => { mammothAt(0, 3.7, Math.PI); trunkSway(t, 0.1); } });
+      shot(56.68, 58.1, { light: "day", f: V(0, 0, 2), c: [-0.75, 3.75, -0.35, -0.5, 3.7, 0.95], c2: [-0.68, 3.72, -0.1, -0.5, 3.7, 0.95],
+        max: { at: [0, 0, 0], pose: "sit", expr: "shock" }, fx: (t) => { mammothAt(0, 3.7, Math.PI); W.mammoth.lids.visible = t > 0.6 && t < 0.85; } });
+      shot(58.1, 61.5, { light: "day", f: V(0, 0, 2), c: [9.5, 2.2, 1.0, 0, 1.9, 1.8], c2: [8.6, 2.1, 1.3, 0, 1.9, 1.8],
+        max: { at: [0, 0, 0], pose: "sit", expr: "shock" }, fx: (t) => { mammothAt(0, 3.7, Math.PI); trunkSway(t, 0.1); } });
+      shot(61.5, 65.44, { light: "day", f: V(0, 0, 2), c: [1.05, 1.3, -0.75, 0, 1.25, 1.4], c2: [0.9, 1.25, -0.4, 0, 1.25, 1.6],
+        max: { at: [0, 0, 0], pose: "sit", expr: "shock" }, fx: (t) => { mammothAt(0, 3.5, Math.PI); trunkSway(t, 0.08); } });
+      shot(65.44, 66.98, { light: "day", f: V(0, 0, 2), c: [1.05, 1.25, 0.95, 0, 1.15, 0.2],
+        max: { at: [0, 0, 0], pose: "sit", expr: "gasp" }, fx: (t) => { mammothAt(0, 3.5, Math.PI); trunkSway(t * 3, 0.16, 0.24); M.head.rotation.z = Math.sin(t * 12) * 0.03; } });
+      shot(66.98, 68.95, { light: "day", f: V(0, 0, 2), c: [3.2, 2.9, -1.2, 0, 3.1, 1.6],
+        max: { at: [0, 0, 0], pose: "sit", expr: "shock" }, fx: (t) => { mammothAt(0, 3.6, Math.PI); W.mammoth.head.rotation.y = -0.6 * sm(t / 1.6); W.mammoth.lids.visible = t < 0.9; } });
+      shot(68.95, 70.49, { light: "day", f: V(2, 0, 3), c: [-4.2, 1.6, -4.0, 1.5, 1.5, 2.5],
+        max: { at: [0, 0, 0], pose: "sit", expr: "shock" }, fx: (t) => { mammothAt(0 + t * 1.6, 3.8 + t * 0.4, Math.PI / 2 + 0.3, t); trunkSway(t); } });
+      shot(70.49, 73.16, { light: "day", f: V(3, 0, 4), cam: "phone", co: [0.02, 0.06, -0.32], lookAbs: [5, 2.0, 5.2],
+        max: { at: [0, 0, 0], pose: "phoneUp", expr: "default" }, fx: (t) => { mammothAt(3.0 + t * 1.2, 4.6 + t * 0.3, Math.PI / 2 + 0.3, t + 2); trunkSway(t); } });
+      shot(73.16, 78.44, { light: "day", f: V(0, 0, 0), cam: "max", co: [0.85, 1.1, 1.45], co2: [0.7, 1.05, 1.2], lo: [0, 0.85, 0],
+        max: { at: [0, 0, 0], pose: "phoneSit", expr: "grin", fx: (t) => { W.drawScreen("PHOTO SAVED", 41); if (t > 3.2) { M.mouth.scale.set(1.2, 0.25, 1); } } } });
+      shot(78.44, 80.55, { light: "day", f: V(0, 0, 0), c: [2.6, 1.4, 3.3, 0, 1.0, 0], c2: [2.3, 1.5, 3.0, 0, 1.25, 0],
+        max: { at: [0, 0, 0], pose: "standUp", expr: "default" } });
+      shot(80.55, 83.0, { light: "day_desert", f: V(D, 0, 0), c: [D, 7, 15, D, 0, -12], c2: [D + 2, 6.5, 13, D, 0, -12], max: { at: [D, 0, 2.2], pose: "stand", expr: "grin" } });
+      shot(83.0, 84.97, { light: "day", f: V(0, 0, 0), c: [0, 7, 15, 0, 0, -12], c2: [2, 6.5, 13, 0, 0, -12], max: { at: [0, 0, 0], pose: "stand", expr: "shock" } });
+      shot(84.97, 90.51, { light: "day", f: V(0, 0, -20), c: [0, 3.5, 6, 0, 1, -40], c2: [0, 9, -12, 0, 0, -60], max: { at: [0, 0, 0], ry: Math.PI, pose: "stand" } });
+      shot(90.51, 96.97, { light: "day", f: V(0, 0, -46), c: [-32, 22, -16, 0, 0, -46], c2: [26, 22, -14, 0, 0, -46], max: { at: [0, 0, 0], ry: Math.PI, pose: "stand" } });
+      shot(96.97, 100.2, { light: "day", f: V(0, 0, 0), cam: "max", co: [-1.4, 1.6, 1.8], co2: [-1.2, 1.55, 1.55], lo: [0, 1.25, 0],
+        max: { at: [0, 0, 0], pose: "phone", expr: "worried", fx: () => W.drawScreen("No Service", 41) } });
+
+      // ---- PART 3 ----
+      shot(100.2, 102.91, { light: "day", f: V(0, 0, 0), cam: "max", co: [1.4, 1.5, 2.3], co2: [1.1, 1.45, 1.9], lo: [0, 1.3, 0],
+        max: { at: [0, 0, 0], pose: "shiverStand", expr: "worried", fx: () => { W.frost.visible = true; } }, fx: (t) => puffs(t, V(0, 1.55, 0.25), V(0, 0.2, 1)) });
+      shot(102.91, 105.6, { light: "day", f: V(0, 0, 0), c: [1.6, 1.0, 2.1, 0, 0.6, 0.2], c2: [1.3, 0.95, 1.8, 0, 0.6, 0.2],
+        max: { at: [0, 0, 0], pose: "sticks", expr: "default" }, fx: (t) => { W.sticks.position.set(0, 0.45, 0.62); W.stickB.rotation.z = Math.sin(t * 26) * 0.3; } });
+      shot(105.6, 108.43, { light: "day", f: V(0, 0, 0), c: [0.45, 0.62, 1.25, 0, 0.45, 0.6], c2: [0.38, 0.6, 1.1, 0, 0.45, 0.6],
+        max: { at: [0, 0, 0], pose: "sticks", expr: "default" }, fx: (t) => { W.sticks.position.set(0, 0.45, 0.62); W.stickB.rotation.z = Math.sin(t * 34) * 0.35; } });
+      shot(108.43, 114.62, { light: "sunset", f: V(0, 0, 0), c: [4.2, 1.6, 3.2, 0, 0.6, 0], c2: [3.6, 1.4, 2.6, 0, 0.6, 0],
+        max: { at: [0, 0, 0], pose: "tired", expr: "flat" }, fx: (t) => { W.sticks.position.set(0, 0.05, 0.75); W.smoke.position.set(0, 0.1 + (t % 2) * 0.15, 0); W.smoke.material.opacity = t > 3 ? 0.5 * (1 - (t % 2) / 2) : 0; } });
+      shot(114.62, 116.19, { light: "dusk", f: V(0, 0, 0), cam: "head", co: [0.35, 0.05, 0.6], co2: [0.3, 0.05, 0.5],
+        max: { at: [0, 0, 0], pose: "tired", expr: "shock", fx: (t) => { M.head.rotation.x = 0.45 - 0.6 * sm(t / 0.3); M.head.rotation.y = -0.4 * sm(t / 0.3); } }, fx: () => { W.sticks.position.set(0, 0.05, 0.75); } });
+      shot(116.19, 117.59, { light: "night", f: V(0, 0, -15), c: [0, 2.2, 8, 0, 3.5, -30], c2: [0, 2.0, 7, 0, 3.5, -30], max: { at: [0, 0, 0], pose: "tired" } });
+      shot(117.59, 118.1, { light: "night", f: V(0, 0, -15), c: [10, 2, 5, -10, 2.5, -20], max: { at: [0, 0, 0], pose: "tired" } });
+      shot(118.1, 121.33, { light: "night", f: V(0, 0, -10), c: [0, 0.9, 0.6, 0, 0.9, -12],
+        max: { hide: true }, fx: (t) => { W.wolves.forEach((w, i) => { w.g.position.set(-5 + i * 2, 0, -12 - (i % 2) * 1.5); w.g.rotation.y = 0; w.g.visible = true; w.eyes.visible = t > i * 0.42; }); } });
+      shot(121.33, 126.87, { light: "night", f: V(0, 0, -9), c: [0.6, 0.55, -3.6, 0, 0.9, -10], c2: [0.4, 0.5, -4.2, 0, 0.9, -10],
+        max: { hide: true }, fx: (t) => { W.wolves.forEach((w, i) => { w.g.position.set(-5 + i * 2, 0, -12.5 - (i % 2) * 1.5 + t * 0.5); w.g.rotation.y = 0; wolfWalk(w, t + i); w.head.rotation.x = Math.sin(t * 2 + i) * 0.05; }); } });
+      shot(126.87, 129.5, { light: "night", f: V(4, 0, -3), cam: "max", co: [3.5, 1.4, 1.5], lo: [0, 0.9, 0],
+        max: { atFn: (t) => { const k = clamp(t / 2.6); return [lerp(0, 7.3, k), 0, lerp(0, -5.3, k)]; }, ry: 2.2, pose: "run", expr: "shock" },
+        fx: (t) => { W.wolves.forEach((w, i) => { w.g.position.set(-4 + i * 1.6, 0, -9 + t * 1.2); wolfWalk(w, t * 2 + i); }); } });
+      shot(129.5, 133.29, { light: "night", f: V(8, 0, -6), c: [13.8, 0.7, -0.6, 8, 2.0, -6], c2: [13.4, 0.8, -1.0, 8, 2.6, -6],
+        max: { atFn: (t) => [8.45, lerp(0, BR.y - 0.95, sm(t / 3.3)), -6.0], ry: -Math.PI / 2, pose: "climb", expr: "shock" },
+        fx: (t) => { W.wolves.forEach((w, i) => { const a = i * 1.05 + t * 0.4; w.g.position.set(8 + Math.cos(a) * 3, 0, -6 + Math.sin(a) * 3); w.g.rotation.y = -a; wolfWalk(w, t * 1.5 + i); }); } });
+      shot(133.29, 138.03, { light: "night", f: V(8, 0, -6), c: [14, 4.6, 0.5, 8.6, 1.3, -6], c2: [13.2, 4.3, -0.2, 8.6, 1.4, -6],
+        max: { at: [BR.x, BR.y - 0.95, BR.z], ry: 0, pose: "hug", expr: "worried" },
+        fx: (t) => { W.wolves.forEach((w, i) => { const a = i * 1.05 + t * 0.35; w.g.position.set(8 + Math.cos(a) * 2.6, 0, -6 + Math.sin(a) * 2.6); w.g.rotation.y = -a; wolfWalk(w, t * 1.2 + i); }); } });
+      shot(138.03, 141.89, { light: "night", f: V(8, 0, -6), cam: "head", co: [0.25, 0.05, 0.98], co2: [0.2, 0.05, 0.82],
+        max: { at: [BR.x, BR.y - 0.95, BR.z], ry: 0, pose: "hug", expr: "worried" } });
+      shot(141.89, 145.5, { light: "night", f: V(8, 0, -6), c: [14, 6, 2, 8, 0.5, -6],
+        max: { at: [BR.x, BR.y - 0.95, BR.z], ry: 0, pose: "hug", expr: "worried" },
+        fx: (t) => { W.wolves.forEach((w, i) => { const a = i * 1.05; w.g.position.set(8 + Math.cos(a) * (2.6 + t * 2.2), 0, -6 + Math.sin(a) * (2.6 + t * 2.2)); w.g.rotation.y = Math.PI / 2 - a; wolfWalk(w, t * 1.5 + i); }); } });
+      shot(145.5, 148.79, { light: "night", f: V(8, 0, -6), cam: "head", co: [0.25, -0.38, 1.0], co2: [0.2, -0.35, 0.88],
+        max: { at: [BR.x, BR.y - 0.95, BR.z], ry: 0, pose: "hug", expr: "soft", fx: (t) => { M.head.rotation.x = -0.6 * sm(t / 1.2); } } });
+      shot(148.79, 155.15, { light: "night", f: V(8, 0, -6), cam: "head", co: [0.35, -0.25, 1.1], lookFn: (t) => { const k = sm(t / 5); const h = wp(M.head); return V(lerp(h.x, 30, k), lerp(h.y, 60, k), lerp(h.z, 30, k)); },
+        max: { at: [BR.x, BR.y - 0.95, BR.z], ry: 0, pose: "hug", expr: "soft", fx: () => { M.head.rotation.x = -0.6; } }, fx: () => { W.stars.material.opacity = 1; scene.fog.density = 0.02; } });
+      shot(155.15, 158.41, { light: "night", f: V(8, 0, -6), cam: "head", co: [0.12, -0.03, 0.88], co2: [0.1, -0.03, 0.76],
+        max: { at: [BR.x, BR.y - 0.95, BR.z], ry: 0, pose: "hug", expr: "soft", fx: () => { M.head.rotation.x = -0.3; } } });
+      shot(158.41, 161.89, { light: "night", f: V(8, 0, -6), cam: "head", co: [0.3, 0.0, 0.95], shake: 0.03,
+        max: { at: [BR.x, BR.y - 0.95, BR.z], ry: 0, pose: "hug", expr: "shock", fx: (t) => { if (t > 0.15) M.max.position.y -= 0.05; } } });
+
+      // ---- PART 4 ----
+      shot(162.34, 167.42, { light: "sunrise", f: V(8, 0, -6), c: [8.7, 4.3, -8.0, 10.8, 1.3, -1.6], c2: [8.8, 4.1, -7.6, 10.8, 1.3, -1.6],
+        max: { at: [BR.x, BR.y - 0.95, BR.z], ry: 0, pose: "hug", expr: "default" }, fx: (t) => { slothOn(); W.sloth.head.rotation.x = 0.2; } });
+      shot(167.42, 173.74, { light: "sunrise", f: V(9, 0, -4), c: [12.2, 2.0, 3.0, 10.8, 2.3, -1.4], c2: [11.9, 2.2, 2.4, 10.8, 2.5, -1.4],
+        max: { at: [BR.x, BR.y - 0.95, BR.z], ry: 0, pose: "hug" }, fx: (t) => { slothOn(); W.sloth.jaw.position.y = -0.3 + Math.sin(t * 2.2) * 0.04; W.sloth.head.rotation.set(-0.15 * sm(t / 3), 0.5 * sm(t / 3), 0); } });
+      shot(173.74, 175.54, { light: "sunrise", f: V(8, 0, -6), cam: "head", co: [0.15, 0.0, 0.88],
+        max: { at: [BR.x, BR.y - 0.95, BR.z], ry: 0, pose: "hug", expr: "grin" } });
+      shot(175.54, 180.52, { light: "sunrise", f: V(15, 0, -10), cam: "abs", c: [9.2, 2.9, -6.5, 12, 1.2, -8], lookFn: (t) => { const k = sm(t / 4.5); return V(lerp(12, 20, k), lerp(1.2, 0.5, k), lerp(-8, -14, k)); },
+        max: { at: [BR.x, BR.y - 0.95, BR.z], ry: 0, pose: "hug" }, fx: () => { W.cat.g.position.copy(HIDE); } });
+      shot(180.52, 184.42, { light: "sunrise", f: V(20, 0, -14), c: [16.8, 1.3, -9.2, 20.2, 0.8, -15], c2: [17.4, 1.15, -10.2, 20.2, 0.8, -15],
+        max: { hide: true }, fx: (t) => { W.cat.head.rotation.x = 0.5; } });
+      shot(184.42, 186.01, { light: "sunrise", f: V(20, 0, -14), cam: "cat", co: [0.35, 0.42, 1.65], co2: [0.28, 0.36, 1.3],
+        max: { hide: true }, fx: () => { W.cat.head.rotation.x = 0.35; } });
+      shot(186.01, 189.68, { light: "sunrise", f: V(20, 0, -14), cam: "cat", co: [-0.6, 0.45, 1.45], co2: [-0.4, 0.35, 1.0],
+        max: { hide: true }, fx: (t) => { const k = sm(t / 1.4); W.cat.head.rotation.set(lerp(0.5, -0.15, k), lerp(0, -0.7, k), 0); } });
+      shot(189.68, 191.53, { light: "sunrise", f: V(8, 0, -6), cam: "head", co: [0.12, 0.0, 0.88], co2: [0.1, 0.0, 0.72],
+        max: { at: [BR.x, BR.y - 0.95, BR.z], ry: 0, pose: "hug", expr: "shock" } });
+      shot(191.53, 196.8, { light: "sunrise", f: V(5, 0, -12), cam: "max", co: [2.6, 1.3, 1.6], lo: [0, 1.0, 0],
+        max: { atFn: (t) => { const k = clamp(t / 5.2); return [lerp(7.4, 3.3, k), 0, lerp(-6.4, -16.4, k)]; }, ry: Math.PI + 0.38, pose: "run", expr: "shock" } });
+      shot(196.8, 202.39, { light: "sunrise", f: V(3, 0, -18), c: [3.6, 1.7, -14.6, 3.1, 0.3, -19], c2: [3.5, 1.3, -15.6, 3.1, 0.1, -19.5],
+        max: { atFn: (t) => [3.3, 0, lerp(-16.4, -17.3, sm(t / 2))], ry: Math.PI, pose: "walk", expr: "default", fx: (t) => { if (t > 2.2) { resetMax(); M.max.position.set(3.3, 0, -17.3); M.max.rotation.y = Math.PI; pose("crouch", t); expr("gasp", t); } } } });
+      shot(202.39, 203.91, { light: "sunrise", f: V(3, 0, -20), c: [3.1, 3.4, -19.7, 3.05, 0, -20.4], c2: [3.1, 2.8, -19.8, 3.05, 0, -20.4],
+        max: { at: [3.3, 0, -17.3], ry: Math.PI, pose: "crouch", expr: "gasp" } });
+      shot(203.91, 206.84, { light: "sunrise", f: V(3, 0, -20), c: [1.9, 0.6, -18.6, 3.0, 0.0, -20], c2: [2.0, 0.6, -21.4, 3.0, 0.0, -23],
+        max: { at: [3.3, 0, -17.3], ry: Math.PI, pose: "crouch", expr: "gasp" } });
+      shot(206.84, 221.57, { light: "sunrise", f: V(3, 0, -20), cam: "abs", c: [7, 3.5, -15, 3, 0.3, -20], c2: [6, 3.0, -24, 3, 0.3, -20],
+        max: { at: [3.3, 0, -17.3], ry: Math.PI, pose: "crouch", expr: "default" } });
+      shot(221.57, 223.82, { light: "sunrise", f: V(3, 0, -19), cam: "head", co: [0.55, 0.25, 0.55], lookAbs: [2.9, 0.05, -19.4],
+        max: { at: [3.3, 0, -17.3], ry: Math.PI, pose: "crouch", expr: "gasp" } });
+      shot(223.82, 225.6, { light: "sunrise", f: V(3, 0, -19), c: [3.25, 0.32, -19.45, 2.75, 0.04, -19.75], c2: [3.15, 0.24, -19.55, 2.75, 0.04, -19.75],
+        max: { at: [3.3, 0, -17.3], ry: Math.PI, pose: "crouch", expr: "gasp" }, fx: (t) => { W.wetMat.opacity = 0.75 * sm(t / 1.2); } });
+
+      // ================= SECOND HALF (parts 5–8) =================
+      const W2 = buildWorld2(THREE, scene, M, W);
+      W2.makeMud(M);
+      Object.assign(L, {
+        cave: { bg: 0x050302, fog: [0x050302, 0.05], hemi: [0x4a3424, 0x050302, 0.28], sun: [0xffa040, 0.25, [1, 5, 3]], rim: [0x553322, 0.25], fire: 0, stars: 0 },
+        evening: { bg: 0x3e3456, fog: [0x3e3456, 0.02], hemi: [0xffb070, 0x201828, 0.45], sun: [0xff7a40, 0.7, [-6, 1, -2]], rim: [0x7f8fff, 0.6], fire: 0, stars: 0.6 },
+      });
+      const CW = W2.CAMP;
+      const CL = (x, y, z) => [CW.x + x, y, CW.z + z];
+      const toLocal = (wx, wz) => [wx - CW.x, wz - CW.z];
+      const P = W2.people;
+      const base = new Map([
+        [W2.girl, [1.0, 0.9]], [W2.mother, [1.7, 0.3]], [W2.brother, [-0.9, 1.4]], [W2.elder, [0.2, -1.3]],
+        [W2.hunters[0], [2.4, -1.7]], [W2.hunters[1], [-2.5, -0.5]], [W2.hunters[2], [-1.7, -2.2]],
+        [W2.extras[0], [-2.9, 1.9]], [W2.extras[1], [3.1, 0.6]], [W2.extras[2], [-0.3, 2.5]],
+      ]);
+      const MAXC = [5.0, 4.0];
+      const faceYaw = (fx, fz, tx, tz) => Math.atan2(tx - fx, tz - fz);
+      function resetPeople() {
+        P.forEach(p => {
+          const b = base.get(p); p.g.visible = true; p.g.position.set(b[0], 0, b[1]); p.g.rotation.set(0, faceYaw(b[0], b[1], 0, 0), 0);
+          [[p.armL, -1], [p.armR, 1]].forEach(([a, s]) => { a.sh.rotation.set(0, 0, 0.12 * s); a.el.rotation.set(-0.1, 0, 0); });
+          [p.legL, p.legR].forEach(l => { l.hip.rotation.set(0, 0, 0); l.knee.rotation.set(0, 0, 0); });
+          p.head.rotation.set(0, 0, 0); p.eyes.scale.set(1, 1, 1); p.mouth.visible = true; p.mouth.scale.set(1, 1, 1); p.mouthO.visible = false; p.tongue.visible = false;
+        });
+        W2.spears.forEach(s => s.visible = true);
+        W2.flame.visible = true; W2.fireLight.intensity = 0; W2.flame.scale.set(1, 1, 1);
+        W2.beam.material.opacity = 0; W2.spot.intensity = 0;
+        if (W2.torch.parent !== scene) scene.add(W2.torch); W2.torch.position.copy(HIDE); W2.torchLight.intensity = 0;
+        [W2.stoneBlank, W2.stoneCarved, W2.flint, W2.berries].forEach(o => { if (o.parent !== scene) scene.add(o); o.position.copy(HIDE); o.rotation.set(0, 0, 0); });
+        W2.mud.forEach(m => m.visible = false);
+      }
+      const lookAtMax = (p) => { const b = p.g.position; p.g.rotation.y = faceYaw(b.x, b.z, MAXC[0], MAXC[1]); };
+      function ppose(p, name, lt = 0) {
+        const A = p.armL, B = p.armR, h = p.h;
+        const sit = () => { [p.legL, p.legR].forEach(l => { l.hip.rotation.x = -1.45; l.knee.rotation.x = 1.35; }); p.g.position.y -= 0.55 * h; };
+        switch (name) {
+          case "gasp": p.mouth.visible = false; p.mouthO.visible = true; p.eyes.scale.set(1.15, 1.25, 1); A.sh.rotation.x = -0.5; B.sh.rotation.x = -0.5; A.el.rotation.x = -1.2; B.el.rotation.x = -1.2; break;
+          case "point": B.sh.rotation.set(-1.5, 0, 0.1); B.el.rotation.x = 0; break;
+          case "pointUp": B.sh.rotation.set(-2.2, 0, 0.1); B.el.rotation.x = 0; break;
+          case "reach": B.sh.rotation.set(-1.1, 0, -0.1); B.el.rotation.x = -0.3; break;
+          case "hide": [p.legL, p.legR].forEach(l => { l.hip.rotation.x = -0.7; l.knee.rotation.x = 1.2; }); p.g.position.y -= 0.1 * h; A.sh.rotation.x = -1.0; B.sh.rotation.x = -1.0; break;
+          case "sitWork": sit(); { const o = Math.sin(lt * 9) * 0.25; A.sh.rotation.set(-1.0, 0, 0.15); B.sh.rotation.set(-1.0 + o, 0, -0.15); A.el.rotation.x = -0.8; B.el.rotation.x = -0.8 - o; p.head.rotation.x = 0.4; } break;
+          case "sit": sit(); A.sh.rotation.x = -0.4; B.sh.rotation.x = -0.4; A.el.rotation.x = -0.7; B.el.rotation.x = -0.7; break;
+          case "fall": p.g.rotation.x = -Math.PI / 2; p.g.position.y += 0.17 * h; A.sh.rotation.z = -1.2; B.sh.rotation.z = 1.2; p.mouth.visible = false; p.mouthO.visible = true; p.tongue.visible = true; p.eyes.scale.y = 0.15; break;
+          case "cheer": { const w = Math.sin(lt * 9); A.sh.rotation.set(-2.9 + w * 0.15, 0, -0.3); B.sh.rotation.set(-2.9 - w * 0.15, 0, 0.3); A.el.rotation.x = -0.3; B.el.rotation.x = -0.3; p.g.position.y += Math.max(0, Math.sin(lt * 8 + h * 9)) * 0.08; p.mouth.scale.set(1.4, 1.4, 1); break; }
+          case "run": { const w = lt * 11, s = Math.sin(w); p.legL.hip.rotation.x = 0.85 * s; p.legR.hip.rotation.x = -0.85 * s; p.legL.knee.rotation.x = Math.max(0, Math.sin(w - 1.2)); p.legR.knee.rotation.x = Math.max(0, -Math.sin(w - 1.2)); A.sh.rotation.x = -0.8 * s; B.sh.rotation.x = 0.8 * s; A.el.rotation.x = -1.3; B.el.rotation.x = -1.3; p.g.rotation.x = 0.15; break; }
+          case "lift": A.sh.rotation.set(-2.8, 0, 0.25); B.sh.rotation.set(-2.8, 0, -0.25); A.el.rotation.x = -0.6; B.el.rotation.x = -0.6; p.mouth.scale.set(1.4, 1.4, 1); break;
+          case "nod": p.head.rotation.x = 0.18 + Math.sin(lt * 2.2) * 0.15; p.mouth.scale.set(1.1, 0.8, 1); break;
+          case "grab": B.sh.rotation.set(-1.2, 0, -0.25); B.el.rotation.x = -0.5; A.sh.rotation.set(-0.9, 0, 0.2); A.el.rotation.x = -0.8; p.mouth.scale.set(1.3, 1.3, 1); break;
+          case "spear": B.sh.rotation.set(-0.9, 0, 0.15); B.el.rotation.x = -1.2; break;
+          case "scared": p.mouth.visible = false; p.mouthO.visible = true; p.eyes.scale.set(1.2, 1.3, 1); A.sh.rotation.set(-1.4, 0, 0.3); B.sh.rotation.set(-1.4, 0, -0.3); A.el.rotation.x = -1.6; B.el.rotation.x = -1.6; break;
+          case "smile": p.mouth.scale.set(1.3, 1.3, 1); break;
+        }
+      }
+      function maxPose2(name, lt) {
+        const A = M.armL, B = M.armR;
+        switch (name) {
+          case "handsUp": A.sh.rotation.set(-2.5, 0, -0.35); B.sh.rotation.set(-2.5, 0, 0.35); A.el.rotation.x = -0.35; B.el.rotation.x = -0.35; return true;
+          case "flashlight": A.sh.rotation.set(-0.4, 0, -0.2); B.sh.rotation.set(-1.45, 0, 0.05); B.el.rotation.set(-0.15, 0, 0); B.wr.add(W.phone); W.phone.position.set(0, -0.12, 0.02); W.phone.rotation.set(Math.PI / 2, Math.PI, 0); return true;
+          case "pointSelf": B.sh.rotation.set(-0.6, 0, -0.45); B.el.rotation.set(-2.0, 0, 0); return true;
+          case "shrug": A.sh.rotation.set(-0.3, 0, -0.55); B.sh.rotation.set(-0.3, 0, 0.55); A.el.rotation.set(-1.4, 0, 0); B.el.rotation.set(-1.4, 0, 0); M.head.rotation.z = 0.12; return true;
+          case "eat": B.sh.rotation.set(-1.25, 0, -0.55); B.el.rotation.set(-2.05 * sm(lt / 1.2), 0, 0); return true;
+          case "cheer": { const w = Math.sin(lt * 9); A.sh.rotation.set(-2.9 + w * 0.15, 0, -0.3); B.sh.rotation.set(-2.9 - w * 0.15, 0, 0.3); A.el.rotation.x = -0.3; B.el.rotation.x = -0.3; return true; }
+          case "lifted": sitLegs(); M.max.position.y += 1.15 + Math.sin(lt * 8) * 0.05; A.sh.rotation.set(-2.9, 0, -0.3); B.sh.rotation.set(-2.9, 0, 0.3); A.el.rotation.x = -0.3; B.el.rotation.x = -0.3; return true;
+          case "sitFire": sitLegs(); A.sh.rotation.set(-0.5, 0, -0.2); B.sh.rotation.set(-0.7, 0, 0.1); A.el.rotation.x = -0.9; B.el.rotation.x = -1.2; return true;
+          case "sitUp": sitLegs(); A.sh.rotation.set(-0.3, 0, -0.25); B.sh.rotation.set(-1.0, 0, 0.1); B.el.rotation.set(-0.9, 0, 0); return true;
+          case "lookDown": M.head.rotation.x = 0.65; return true;
+          case "think": B.sh.rotation.set(-0.95, 0, -0.35); B.el.rotation.set(-2.2, 0, 0); A.sh.rotation.set(-0.5, 0, 0.45); A.el.rotation.set(-1.5, 0, 0); return true;
+          case "wave": B.sh.rotation.set(0.15, 0, 0.85); B.el.rotation.set(0, 0, 2.05 + Math.sin(lt * 7) * 0.25); return true;
+        }
+        return false;
+      }
+      const stoneIn = (obj, hand, p, r) => { hand.add(obj); obj.position.set(...p); if (r) obj.rotation.set(...r); };
+      const fireOn = (k = 1) => { W2.fireLight.intensity = 3 * k; W2.flame.scale.set(1, Math.max(0.05, k), 1); };
+      const flick = (t) => 0.85 + Math.sin(t * 17) * 0.1 + Math.sin(t * 29) * 0.05;
+      const CAVE = 600;
+      const EL = W2.elder, GI = W2.girl, HU = W2.hunters;
+      const MY = faceYaw(5, 4, 0, 0);
+
+      // ---- PART 5: the camp ----
+      shot(226.02, 228.84, { light: "day", f: V(CW.x + 8, 0, CW.z + 6), c: CL(9.6, 0.7, 8.6).concat(CL(1, 1.2, 0)), c2: CL(9.2, 1.0, 8.0).concat(CL(1, 1.2, 0)),
+        max: { atFn: (t) => CL(lerp(8.5, 6.2, t / 2.8), 0, lerp(7.0, 5.0, t / 2.8)), ry: faceYaw(8.5, 7, 0, 0), pose: "walk" } });
+      shot(228.84, 233.25, { light: "day", f: V(CW.x, 0, CW.z), c: CL(9, 4.5, 9).concat(CL(0, 0.6, 0)), c2: CL(7.5, 3.8, 8).concat(CL(0, 0.6, 0)),
+        max: { at: CL(MAXC[0], 0, MAXC[1]), ry: MY, pose: "stand" }, fx: (t) => { fireOn(flick(t)); P.forEach((p, i) => { if (i === 4 || i === 5) ppose(p, "spear"); else if (i === 2) ppose(p, "sitWork", t); }); } });
+      shot(233.25, 235.69, { light: "day", f: V(CW.x, 0, CW.z), c: CL(-3.8, 2.6, -4.6).concat(CL(4.6, 1.2, 3.8)), c2: CL(-3.4, 2.5, -4.2).concat(CL(4.6, 1.2, 3.8)),
+        max: { at: CL(MAXC[0], 0, MAXC[1]), ry: MY, pose: "stand", expr: "worried" },
+        fx: (t) => { fireOn(flick(t)); P.forEach((p, i) => { const b = p.g.position; const k = sm((t - i * 0.12) / 0.5); p.g.rotation.y = lerp(p.g.rotation.y, faceYaw(b.x, b.z, MAXC[0], MAXC[1]), k); if (i >= 4 && i <= 6) ppose(p, "spear"); }); } });
+      shot(235.69, 238.38, { light: "day", f: V(CW.x, 0, CW.z), cam: "max", co: [0.9, 1.4, 2.4], co2: [0.7, 1.35, 2.0], lo: [0, 1.3, 0],
+        max: { at: CL(MAXC[0], 0, MAXC[1]), ry: MY, pose: "handsUp", expr: "worried" }, fx: () => { P.forEach(p => lookAtMax(p)); } });
+      shot(238.38, 242.48, { light: "day", f: V(CW.x, 0, CW.z), c: CL(7.2, 1.4, 5.3).concat(CL(1.2, 1.0, 0.6)), c2: CL(6.8, 1.35, 5.0).concat(CL(1.2, 1.0, 0.6)),
+        max: { at: CL(MAXC[0], 0, MAXC[1]), ry: MY, pose: "flashlight", expr: "worried" },
+        fx: (t) => { P.forEach(p => lookAtMax(p)); if (t > 1.6) { W2.beam.material.opacity = 0.22; W2.spot.intensity = 30; } } });
+      shot(242.48, 245.89, { light: "day", f: V(CW.x, 0, CW.z), c: CL(4.7, 2.4, 3.9).concat(CL(0.6, 1.0, 0.2)), c2: CL(4.4, 2.3, 3.6).concat(CL(0.6, 1.0, 0.2)),
+        max: { at: CL(MAXC[0], 0, MAXC[1]), ry: MY, pose: "flashlight" },
+        fx: () => { W2.beam.material.opacity = 0.22; W2.spot.intensity = 30; P.forEach(p => { lookAtMax(p); ppose(p, "gasp"); }); } });
+      shot(245.89, 247.04, { light: "day", f: V(CW.x, 0, CW.z), c: CL(3.4, 0.9, 2.6).concat(CL(1.5, 0.6, 0.5)),
+        max: { hide: true }, fx: (t) => { [GI, W2.mother].forEach(p => lookAtMax(p)); const k = sm(t / 0.6); GI.g.position.set(lerp(1.0, 1.95, k), 0, lerp(0.9, 0.0, k)); ppose(GI, "hide"); GI.head.rotation.y = 0.4; } });
+      shot(247.04, 250.26, { light: "day", f: V(CW.x, 0, CW.z), c: CL(2.8, 1.75, 2.3).concat(CL(1.4, 1.6, 0.6)), c2: CL(2.6, 1.7, 2.1).concat(CL(1.4, 1.6, 0.6)),
+        max: { hide: true }, fx: (t) => { const k = sm(t / 2); EL.g.position.set(lerp(0.2, 1.6, k), 0, lerp(-1.3, 0.8, k)); lookAtMax(EL); EL.eyes.scale.set(1, 0.6, 1); } });
+      shot(250.26, 255.55, { light: "day", f: V(CW.x, 0, CW.z), c: CL(2.3, 1.55, 4.6).concat(CL(3.9, 1.25, 3.0)), c2: CL(2.5, 1.5, 4.4).concat(CL(3.9, 1.25, 3.0)),
+        max: { at: CL(MAXC[0] - 0.4, 0, MAXC[1] - 0.3), ry: MY, pose: "flashlight", expr: "worried", fx: (t) => { M.armR.sh.rotation.x = lerp(-1.45, -0.4, sm((t - 1.2) / 1.5)); } },
+        fx: (t) => { EL.g.position.set(3.4, 0, 2.4); lookAtMax(EL); ppose(EL, "reach"); EL.armR.sh.rotation.x = lerp(-1.1, -0.5, sm((t - 1.2) / 1.5)); if (t < 1.4) W2.beam.material.opacity = 0.2; } });
+      shot(255.55, 258.17, { light: "day", f: V(CW.x, 0, CW.z), cam: "max", co: [1.0, 1.4, 2.0], co2: [0.85, 1.38, 1.7], lo: [0, 1.3, 0],
+        max: { at: CL(MAXC[0], 0, MAXC[1]), ry: MY, pose: "pointSelf", expr: "grin" } });
+      shot(258.17, 260.24, { light: "day", f: V(CW.x, 0, CW.z), c: CL(3.0, 0.9, 2.6).concat(CL(1.5, 0.75, 0.6)),
+        max: { hide: true }, fx: () => { GI.g.position.set(1.6, 0, 0.7); lookAtMax(GI); ppose(GI, "point"); ppose(GI, "smile"); } });
+      shot(260.24, 261.71, { light: "day", f: V(CW.x, 0, CW.z), cam: "head", co: [0.1, 0.0, 0.9], max: { at: CL(MAXC[0], 0, MAXC[1]), ry: MY, pose: "shrug", expr: "grin" } });
+      shot(261.71, 269.63, { light: "day", f: V(CW.x, 0, CW.z), cam: "max", co: [-1.6, 1.4, 2.4], co2: [-1.2, 1.35, 1.9], lo: [0, 1.2, 0],
+        max: { at: CL(MAXC[0], 0, MAXC[1]), ry: MY, pose: "stand", expr: "grin" }, fx: (t) => { fireOn(flick(t)); } });
+      shot(269.63, 273.65, { light: "day", f: V(CW.x, 0, CW.z), c: CL(8, 2.6, 7).concat(CL(2, 0.8, 1.5)), c2: CL(7.4, 2.4, 6.4).concat(CL(2, 0.8, 1.5)),
+        max: { at: CL(MAXC[0], 0, MAXC[1]), ry: MY, pose: "stand", expr: "flat" }, fx: (t) => { fireOn(flick(t)); P.forEach((p, i) => { if (i !== 0) ppose(p, i % 2 ? "sitWork" : "spear", t + i); }); } });
+      shot(273.65, 277.6, { light: "day", f: V(CW.x, 0, CW.z), c: CL(-1.0, 0.95, -0.8).concat(CL(0.5, 0.35, 0.4)), c2: CL(-0.8, 0.85, -0.6).concat(CL(0.5, 0.35, 0.4)),
+        max: { hide: true }, fx: (t) => { GI.g.position.set(0.7, 0, 0.55); GI.g.rotation.y = faceYaw(0.7, 0.55, 0, 0); ppose(GI, "sitWork", t * 1.8); const k = sm((t - 1) / 2.5); fireOn(Math.max(0.05, k) * flick(t)); } });
+      shot(277.6, 280.32, { light: "day", f: V(CW.x, 0, CW.z), c: CL(-0.2, 1.0, 2.6).concat(CL(-0.9, 0.5, 1.4)),
+        max: { hide: true }, fx: (t) => { fireOn(flick(t)); ppose(W2.brother, "sitWork", t * 1.6); } });
+      shot(280.32, 283.68, { light: "day", f: V(CW.x, 0, CW.z), c: CL(2.8, 1.0, 1.4).concat(CL(1.7, 0.5, 0.3)),
+        max: { hide: true }, fx: (t) => { fireOn(flick(t)); ppose(W2.mother, "sitWork", t * 0.8); } });
+      shot(283.68, 285.44, { light: "day", f: V(CW.x, 0, CW.z), cam: "max", co: [0.9, 1.35, 1.7], lo: [0, 1.15, 0],
+        max: { at: CL(MAXC[0], 0, MAXC[1]), ry: MY, pose: "phone", expr: "flat", fx: () => W.drawScreen("No Service", 38) } });
+
+      // ---- PART 6: berries, Shiny Hands, the cave ----
+      const BY = faceYaw(5, 3.4, 5.6, 2.6);
+      shot(285.44, 290.06, { light: "day", f: V(CW.x + 5, 0, CW.z + 2.6), c: CL(7.6, 1.5, 4.5).concat(CL(5.4, 1.0, 2.8)), c2: CL(7.2, 1.45, 4.2).concat(CL(5.4, 1.1, 2.8)),
+        max: { at: CL(5.0, 0, 3.4), ry: BY, pose: "stand", expr: "grin", fx: (t) => { maxPose2("eat", t - 2); M.armR.wr.add(W2.berries); W2.berries.position.set(0, -0.12, 0.04); } } });
+      shot(290.06, 293.94, { light: "day", f: V(CW.x + 5, 0, CW.z + 2.6), c: CL(6.8, 1.2, 4.8).concat(CL(4.8, 0.9, 3.2)),
+        max: { at: CL(5.0, 0, 3.4), ry: BY, pose: "stand", expr: "shock", fx: (t) => { maxPose2("eat", 1); if (t < 0.5) { M.armR.wr.add(W2.berries); W2.berries.position.set(0, -0.12, 0.04); } else { const k = t - 0.5; W2.berries.position.set(CW.x + 5.3 + k * 1.6, Math.max(0.03, 1.5 + k * 2 - 4.9 * k * k), CW.z + 3.0 + k * 0.6); } } },
+        fx: (t) => { GI.g.position.set(4.4, 0, 3.0); lookAtMax(GI); ppose(GI, "point"); GI.armR.sh.rotation.x = t < 0.5 ? -1.5 - sm(t / 0.5) * 0.9 : -2.4 + sm((t - 0.5) / 0.3) * 1.4; } });
+      shot(293.94, 297.82, { light: "day", f: V(CW.x + 4, 0, CW.z + 3), c: CL(6.3, 1.1, 5.4).concat(CL(4.3, 0.4, 3.0)),
+        max: { hide: true }, fx: (t) => { GI.g.position.set(4.4, 0, 3.0); lookAtMax(GI); if (t < 1.4) ppose(GI, "point"); else ppose(GI, "fall"); } });
+      shot(297.82, 301.64, { light: "day", f: V(CW.x + 4, 0, CW.z + 3), cam: "head", co: [0.12, 0.0, 0.85], co2: [0.1, 0.0, 0.7],
+        max: { at: CL(5.0, 0, 3.4), ry: faceYaw(5, 3.4, 4.4, 3.0), pose: "lookDown", expr: "flat" }, fx: () => { GI.g.position.set(4.4, 0, 3.0); ppose(GI, "fall"); } });
+      shot(301.64, 306.99, { light: "day", f: V(CW.x, 0, CW.z), c: CL(1.6, 1.8, 0.8).concat(CL(4.8, 1.2, 3.2)), c2: CL(2.0, 1.7, 1.2).concat(CL(4.8, 1.2, 3.2)),
+        max: { at: CL(5.0, 0, 3.4), ry: faceYaw(5, 3.4, 0, 0), pose: "shrug", expr: "grin" }, fx: (t) => { fireOn(flick(t)); GI.g.position.set(4.2, 0, 2.6); lookAtMax(GI); ppose(GI, "point"); if (t > 1.3) [W2.brother, W2.extras[2], W2.mother].forEach(p => { lookAtMax(p); ppose(p, "point"); }); } });
+      // cave (x=600)
+      const caveFx = (t, at) => {
+        const lo = toLocal(CAVE + at[0], at[1]); EL.g.position.set(lo[0], 0, lo[1]);
+        stoneIn(W2.torch, EL.armL.hand, [0, 0.05, 0.05], [0.3, 0, 0]); EL.armL.sh.rotation.set(-1.1, 0, -0.2); EL.armL.el.rotation.x = -0.6;
+        W2.torchLight.intensity = 4 * flick(t); P.forEach(p => { if (p !== EL) p.g.visible = false; });
+      };
+      shot(306.99, 312.37, { light: "cave", f: V(CAVE, 0, -2), c: [CAVE + 1.6, 1.5, 5.5, CAVE, 1.3, -2], c2: [CAVE + 1.0, 1.45, 3.4, CAVE, 1.3, -3],
+        max: { atFn: (t) => [CAVE + 0.9, 0, lerp(4.2, 2.0, t / 5.4)], ry: Math.PI, pose: "walk", expr: "worried" },
+        fx: (t) => { caveFx(t, [-0.3, lerp(3.2, 1.0, t / 5.4)]); EL.g.rotation.y = Math.PI; } });
+      shot(312.37, 315.52, { light: "cave", f: V(CAVE - 2, 0, -6), c: [CAVE - 4.2, 1.8, -3.8, CAVE - 3.2, 1.9, -6.6], c2: [CAVE - 0.6, 1.8, -3.8, CAVE + 0.2, 1.9, -6.6],
+        max: { at: [CAVE + 0.6, 0, -2.2], ry: Math.PI, pose: "stand" }, fx: (t) => { caveFx(t, [-1.6, -4.4]); EL.g.rotation.y = Math.PI; } });
+      shot(315.52, 319.37, { light: "cave", f: V(CAVE + 3, 0, -5), c: [CAVE + 0.4, 1.6, -1.6, CAVE + 3.6, 1.6, -5.4], c2: [CAVE + 1.2, 1.6, -2.6, CAVE + 3.6, 1.6, -5.4],
+        max: { hide: true }, fx: (t) => { caveFx(t, [1.6, -3.4]); EL.g.rotation.y = faceYaw(1.6, -3.4, 3.6, -5.4); W2.torchLight.intensity = 2.2 * flick(t); } });
+      shot(319.37, 326.11, { light: "cave", f: V(CAVE + 3.6, 0, -5.4), c: [CAVE + 2.2, 1.7, -3.2, CAVE + 3.6, 1.7, -5.4], c2: [CAVE + 2.8, 1.75, -4.1, CAVE + 3.6, 1.8, -5.4],
+        max: { hide: true }, fx: (t) => { caveFx(t, [2.3, -3.9]); EL.g.rotation.y = faceYaw(2.3, -3.9, 3.6, -5.4); W2.torchLight.intensity = 4.5 * flick(t); } });
+      shot(326.11, 330.4, { light: "cave", f: V(CAVE + 3.6, 0, -5.4), c: [CAVE + 3.0, 2.5, -4.4, CAVE + 3.6, 2.45, -5.4], c2: [CAVE + 3.15, 2.5, -4.65, CAVE + 3.6, 2.45, -5.4],
+        max: { hide: true }, fx: (t) => { caveFx(t, [2.3, -3.9]); W2.torchLight.intensity = 4.5 * flick(t); } });
+      shot(330.4, 333.9, { light: "cave", f: V(CAVE + 3, 0, -4.5), c: [CAVE - 0.8, 1.8, -3.8, CAVE + 2.2, 1.3, -4.0],
+        max: { at: [CAVE + 1.0, 0, -2.6], ry: faceYaw(1.0, -2.6, 3.6, -5.4), pose: "stand", expr: "shock" },
+        fx: (t) => { caveFx(t, [2.3, -3.9]); if (t < 2.3) { EL.g.rotation.y = faceYaw(2.3, -3.9, 3.6, -5.4); ppose(EL, "pointUp"); } else { EL.g.rotation.y = faceYaw(2.3, -3.9, 1.0, -2.6); ppose(EL, "point"); } } });
+      shot(333.9, 336.01, { light: "cave", f: V(CAVE + 1, 0, -2.6), cam: "head", co: [0.15, 0.0, 0.85], co2: [0.1, 0.0, 0.62],
+        max: { at: [CAVE + 1.0, 0, -2.6], ry: faceYaw(1.0, -2.6, 2.3, -3.9), pose: "stand", expr: "shock" }, fx: (t) => { caveFx(t, [2.3, -3.9]); } });
+      shot(336.01, 338.92, { light: "cave", f: V(CAVE + 3.6, 0, -5.4), c: [CAVE + 2.6, 1.7, -3.9, CAVE + 3.6, 1.7, -5.4], c2: [CAVE + 3.0, 1.7, -4.4, CAVE + 3.6, 1.7, -5.4],
+        max: { hide: true }, fx: (t) => { caveFx(t, [2.3, -3.9]); W2.torchLight.intensity = 4.5 * flick(t); } });
+
+      // ---- PART 7A: the attack, the gift, the twist ----
+      const CAT = W.cat;
+      const catAt = (lx, lz, ry) => { CAT.g.position.set(CW.x + lx, 0, CW.z + lz); CAT.g.rotation.y = ry; CAT.head.rotation.set(0, 0, 0); };
+      const GZ = faceYaw(3.6, -3, 1.2, -0.6);
+      shot(338.92, 342.13, { light: "sunrise", f: V(CW.x, 0, CW.z), c: CL(9, 4, -6).concat(CL(0, 0.8, 0)), c2: CL(8, 3.6, -5.4).concat(CL(0, 0.8, 0)),
+        max: { at: CL(-3.2, 0, 3.3), ry: 0, pose: "stand", expr: "shock" }, fx: (t) => { fireOn(0.5 * flick(t)); P.forEach((p, i) => { if (i > 0) { ppose(p, "run", t + i); p.g.position.x += Math.sin(i) * t * 0.4; } }); } });
+      shot(342.13, 345.72, { light: "sunrise", f: V(CW.x + 4, 0, CW.z - 3), c: CL(7.0, 0.7, 0.8).concat(CL(5.6, 0.7, -3.6)), c2: CL(6.6, 0.7, 0.4).concat(CL(4.4, 0.7, -3.2)),
+        max: { hide: true }, fx: (t) => { catAt(lerp(8.2, 4.0, t / 3.6), lerp(-4.2, -3.2, t / 3.6), faceYaw(8.2, -4.2, 1.4, -0.8)); CAT.head.rotation.x = 0.25; } });
+      shot(345.72, 349.48, { light: "sunrise", f: V(CW.x + 2, 0, CW.z - 1), c: CL(-4.2, 3.4, 3.2).concat(CL(2.0, 0.6, -1.6)), c2: CL(-3.8, 3.2, 2.8).concat(CL(2.0, 0.6, -1.6)),
+        max: { at: CL(-1.6, 0, 3.0), ry: faceYaw(-1.6, 3, 3, -2), pose: "stand", expr: "shock" },
+        fx: (t) => { fireOn(0.5 * flick(t)); catAt(3.6, -3.0, GZ); GI.g.position.set(1.4, 0, -0.8); GI.g.rotation.y = faceYaw(1.4, -0.8, 3.6, -3); ppose(GI, "scared"); } });
+      shot(349.48, 354.48, { light: "sunrise", f: V(CW.x - 5, 0, CW.z - 6), c: CL(-7.5, 1.6, 1.5).concat(CL(-6.6, 0.8, -8.0)),
+        max: { hide: true }, fx: (t) => { HU.forEach((h, i) => { h.g.position.set(lerp(-9 + i, -6 + i, t / 5), 0, lerp(-9, -7.5, t / 5)); h.g.rotation.y = faceYaw(-9, -9, 3, -3); ppose(h, "run", t * 1.2 + i); }); } });
+      shot(354.48, 356.56, { light: "sunrise", f: V(CW.x, 0, CW.z), cam: "head", co: [0.15, 0.0, 0.9], co2: [0.1, 0.0, 0.7], max: { at: CL(-1.6, 0, 3.0), ry: faceYaw(-1.6, 3, 3, -2), pose: "stand", expr: "worried" } });
+      shot(356.56, 360.45, { light: "sunrise", f: V(CW.x, 0, CW.z), cam: "max", co: [-1.4, 1.6, 1.8], lo: [0, 1.25, 0], max: { at: CL(-1.6, 0, 3.0), ry: faceYaw(-1.6, 3, 3, -2), pose: "phone", expr: "worried", fx: () => W.drawScreen("9%", 9) } });
+      shot(360.45, 366.18, { light: "sunrise", f: V(CW.x + 1, 0, CW.z), c: CL(-3.4, 1.4, 4.8).concat(CL(2.2, 0.8, -1.4)), c2: CL(-2.4, 1.3, 3.6).concat(CL(2.6, 0.8, -1.8)),
+        max: { atFn: (t) => { const k = sm(t / 2.2); return CL(lerp(-1.6, 1.0, k), 0, lerp(3.0, -0.4, k)); }, ry: faceYaw(-1.6, 3, 3.6, -3), pose: "run", expr: "shock",
+          fx: (t) => { if (t > 2.2) { resetMax(); M.max.position.set(...CL(1.0, 0, -0.4)); M.max.rotation.y = faceYaw(1, -0.4, 3.6, -3); maxPose2("flashlight", t); expr("shock", t); const on = Math.sin(t * 34) > 0; W2.beam.material.opacity = on ? 0.35 : 0.05; W2.spot.intensity = on ? 60 : 0; } } },
+        fx: () => { catAt(3.6, -3.0, GZ); GI.g.position.set(1.4, 0, -0.8); GI.g.rotation.y = faceYaw(1.4, -0.8, 3.6, -3); ppose(GI, "scared"); } });
+      shot(366.18, 370.66, { light: "sunrise", f: V(CW.x + 3, 0, CW.z - 3), c: CL(1.0, 1.5, 0.7).concat(CL(3.8, 0.8, -3.2)), shake: 0.04,
+        max: { hide: true }, fx: (t) => { catAt(3.6 + sm(t / 0.6) * 0.8, -3.0 - sm(t / 0.6) * 0.8, GZ); CAT.head.rotation.x = -0.5; CAT.g.rotation.x = -0.25 * Math.sin(Math.min(1, t / 0.6) * Math.PI); } });
+      shot(370.66, 374.64, { light: "sunrise", f: V(CW.x + 5, 0, CW.z - 5), c: CL(0.5, 1.4, 1.2).concat(CL(6, 0.8, -6)),
+        max: { hide: true }, fx: (t) => { const k = sm(t / 1.0); catAt(4.4 + t * 4.5, -3.8 - t * 4.5, lerp(GZ, faceYaw(0, 0, 1, -1), k)); } });
+      shot(374.64, 379.32, { light: "sunrise", f: V(CW.x, 0, CW.z), c: CL(5.6, 2.4, 4.6).concat(CL(1.0, 1.0, -0.2)), c2: CL(5.0, 2.2, 4.0).concat(CL(1.0, 1.0, -0.2)),
+        max: { at: CL(1.0, 0, -0.4), ry: faceYaw(1, -0.4, 5, 4), pose: "stand", expr: "shock", fx: (t) => { if (t > 1.6) { maxPose2("cheer", t); expr("grin", t); } } },
+        fx: (t) => { P.forEach(p => { const b = p.g.position; p.g.rotation.y = faceYaw(b.x, b.z, 1, -0.4); if (t > 1.5) ppose(p, "cheer", t); }); } });
+      shot(379.32, 381.5, { light: "sunrise", f: V(CW.x, 0, CW.z), c: CL(4.2, 1.2, 3.6).concat(CL(1.0, 1.8, -0.4)),
+        max: { at: CL(1.0, 0, -0.4), ry: faceYaw(1, -0.4, 5, 4), pose: "lifted", expr: "grin" },
+        fx: (t) => { HU[0].g.position.set(0.6, 0, -0.5); HU[1].g.position.set(1.4, 0, -0.3); [HU[0], HU[1]].forEach(h => { h.g.rotation.y = faceYaw(1, -0.4, 5, 4); ppose(h, "lift"); }); W2.spears.forEach(s => s.visible = false); P.forEach(p => { if (!HU.includes(p)) { const b = p.g.position; p.g.rotation.y = faceYaw(b.x, b.z, 1, -0.4); ppose(p, "cheer", t); } }); } });
+      shot(381.5, 385.81, { light: "sunrise", f: V(CW.x, 0, CW.z), c: CL(1.6, 1.75, 1.6).concat(CL(0.2, 1.55, -0.3)), c2: CL(1.4, 1.72, 1.4).concat(CL(0.2, 1.55, -0.3)),
+        max: { hide: true }, fx: (t) => { EL.g.position.set(0.2, 0, -0.4); EL.g.rotation.y = faceYaw(0.2, -0.4, 1.6, 1.6); ppose(EL, "nod", t); } });
+      shot(385.81, 388.71, { light: "sunrise", f: V(CW.x, 0, CW.z), c: CL(2.6, 1.0, 1.4).concat(CL(1.3, 0.85, -0.1)),
+        max: { at: CL(1.0, 0, -0.4), ry: faceYaw(1, -0.4, 5, 4), pose: "stand", expr: "grin" }, fx: () => { GI.g.position.set(1.55, 0, 0.05); GI.g.rotation.y = faceYaw(1.55, 0.05, 1.0, -0.4); ppose(GI, "grab"); } });
+      shot(388.71, 391.72, { light: "sunrise", f: V(CW.x, 0, CW.z), cam: "max", co: [-1.3, 1.5, 1.7], lo: [0, 1.2, 0], max: { at: CL(1.0, 0, -0.4), ry: faceYaw(1, -0.4, 5, 4), pose: "phone", expr: "flat", fx: () => W.drawScreen("1%", 1) } });
+      // evening by the fire
+      const eveFx = (t) => { fireOn(flick(t)); P.forEach(p => { if (p !== GI) p.g.visible = false; }); GI.g.position.set(0.9, 0, 1.0); GI.g.rotation.y = faceYaw(0.9, 1.0, 0, 0); ppose(GI, "sit"); };
+      const MAXF = CL(-0.1, 0, 1.55), FY = faceYaw(-0.1, 1.55, 0, 0);
+      shot(391.72, 394.9, { light: "evening", f: V(CW.x, 0, CW.z), c: CL(3.2, 1.4, 4.4).concat(CL(0.3, 0.6, 0.6)), c2: CL(2.7, 1.3, 3.8).concat(CL(0.3, 0.6, 0.6)),
+        max: { at: MAXF, ry: FY, pose: "sitFire", expr: "soft" }, fx: eveFx });
+      shot(394.9, 399.8, { light: "evening", f: V(CW.x, 0, CW.z), c: CL(0.1, 0.85, 1.4).concat(CL(0.85, 0.45, 0.95)), c2: CL(0.2, 0.8, 1.35).concat(CL(0.85, 0.45, 0.95)),
+        max: { at: MAXF, ry: FY, pose: "sitFire" },
+        fx: (t) => { eveFx(t); ppose(GI, "sitWork", t * 1.4); stoneIn(W2.stoneBlank, GI.armL.hand, [0, -0.05, 0.05]); stoneIn(W2.flint, GI.armR.hand, [0, -0.05, 0.04]); } });
+      shot(399.8, 401.04, { light: "evening", f: V(CW.x, 0, CW.z), camObj: () => W2.stoneBlank, co: [-0.32, 0.12, 0.12], co2: [-0.26, 0.1, 0.1],
+        max: { hide: true }, fx: (t) => { eveFx(t); ppose(GI, "sitWork", t * 0.7); stoneIn(W2.stoneBlank, GI.armL.hand, [0, -0.05, 0.05]); stoneIn(W2.flint, GI.armR.hand, [0, -0.05, 0.04]); } });
+      shot(401.04, 403.32, { light: "evening", f: V(CW.x, 0, CW.z), camObj: () => W2.stoneCarved, co: [-0.34, 0.1, 0.1], co2: [-0.24, 0.08, 0.07],
+        max: { hide: true }, fx: (t) => { eveFx(t); GI.armL.sh.rotation.set(-1.2, 0, 0.1); GI.armL.el.rotation.x = -0.9; stoneIn(W2.stoneCarved, GI.armL.hand, [0, -0.04, 0.06], [0.3, 0, 0]); W2.stoneCarved.scale.setScalar(1.8); } });
+      shot(403.32, 404.54, { light: "evening", f: V(CW.x, 0, CW.z), c: CL(0.9, 1.1, 2.4).concat(CL(0.4, 0.55, 1.2)),
+        max: { at: MAXF, ry: FY, pose: "sitFire", expr: "soft", fx: () => { M.armR.sh.rotation.set(-1.0, 0, 0.3); M.armR.el.rotation.x = -0.6; stoneIn(W2.stoneCarved, M.armR.wr, [0, -0.13, 0.03]); W2.stoneCarved.scale.setScalar(1.6); } },
+        fx: (t) => { eveFx(t); ppose(GI, "reach"); ppose(GI, "smile"); } });
+      shot(404.54, 409.17, { light: "evening", f: V(CW.x, 0, CW.z), c: CL(4.6, 1.8, 5.2).concat(CL(0.2, 0.5, 0.8)), c2: CL(4.0, 1.6, 4.6).concat(CL(0.2, 0.5, 0.8)),
+        max: { at: MAXF, ry: FY, pose: "sitFire", expr: "soft" }, fx: (t) => { eveFx(t); W.stars.material.opacity = 0.8; } });
+      shot(409.17, 413.5, { light: "evening", f: V(CW.x, 0, CW.z), cam: "head", co: [0.25, -0.02, 0.95], co2: [0.2, -0.02, 0.8],
+        max: { at: MAXF, ry: FY, pose: "sitFire", expr: "soft", fx: (t) => { if (t > 2.9) M.eyes.scale.y = Math.max(0.08, 1 - (t - 2.9) * 2); } }, fx: eveFx });
+      // morning in the tent (present day)
+      shot(413.5, 417.66, { light: "day_desert", f: V(D, 0, 0), c: [D + 0.8, 0.95, 0.75, D, 0.33, 0.1], c2: [D + 0.6, 0.8, 0.6, D, 0.33, 0.1],
+        max: { at: [D, 0, 1.75], pose: "lie", expr: "wake" }, fx: () => { W.bag.position.set(D, 0.22, 1.0); } });
+      shot(417.66, 420.61, { light: "day_desert", f: V(D, 0, 0), c: [D + 2.0, 1.2, 3.6, D, 0.6, 1.3], c2: [D + 1.7, 1.15, 3.2, D, 0.65, 1.3],
+        max: { at: [D, 0, 1.4], pose: "sitUp", expr: "grin" }, fx: () => { W.bag.position.set(D, 0.22, 1.0); } });
+      shot(420.61, 423.34, { light: "day_desert", f: V(D, 0, 0), camObj: () => M.armR.wr, co: [0.28, 0.22, 0.38], co2: [0.2, 0.16, 0.28],
+        max: { at: [D, 0, 1.4], pose: "sitUp", expr: "worried", fx: (t) => { if (t > 1.2) stoneIn(W.necklaceSmall, M.armR.wr, [0, -0.12, 0.05]); } } });
+      const studioNeck = (t, r0) => { W.necklaceBig.rotation.y = r0 + t * 0.12; };
+      shot(423.34, 433.7, { light: "studio", f: V(S, 1, 0), c: [S + 0.5, 1.3, 4.0, S, 1.2, 0], c2: [S + 0.1, 1.25, 2.8, S, 1.2, 0], max: { hide: true }, fx: (t) => studioNeck(t, -0.3) });
+      shot(433.7, 436.44, { light: "studio", f: V(S, 1, 0), c: [S - 0.4, 1.2, 2.3, S, 1.15, 0], max: { hide: true }, fx: (t) => studioNeck(t, 0.4) });
+      shot(436.44, 440.15, { light: "evening", f: V(CW.x, 0, CW.z), camObj: () => W2.stoneBlank, co: [-0.4, 0.16, 0.15], co2: [-0.3, 0.12, 0.12],
+        max: { hide: true }, fx: (t) => { eveFx(t); ppose(GI, "sitWork", t * 0.7); stoneIn(W2.stoneBlank, GI.armL.hand, [0, -0.05, 0.05]); stoneIn(W2.flint, GI.armR.hand, [0, -0.05, 0.04]); } });
+      shot(440.15, 443.26, { light: "evening", f: V(CW.x, 0, CW.z), c: CL(1.55, 0.95, 1.95).concat(CL(0.9, 0.85, 1.0)), c2: CL(1.45, 0.92, 1.8).concat(CL(0.9, 0.85, 1.0)),
+        max: { hide: true }, fx: (t) => { eveFx(t); GI.g.rotation.y = faceYaw(0.9, 1.0, 1.6, 2.0); ppose(GI, "smile"); } });
+      shot(443.26, 451.29, { light: "studio", f: V(S, 1, 0), c: [S + 2.4, 1.3, 5.2, S + 2.4, 1.2, 0], max: { hide: true }, fx: (t) => studioNeck(t, 0.8) });
+      shot(451.29, 457.18, { light: "day_desert", f: V(D, 0, 0), cam: "head", co: [0.1, 0.0, 0.95], co2: [0.06, 0.0, 0.62],
+        max: { at: [D, 0, 1.4], pose: "sitUp", expr: "shock", fx: () => { stoneIn(W.necklaceSmall, M.armR.wr, [0, -0.12, 0.05]); } } });
+      shot(457.18, 466.3, { light: "day_desert", f: V(D, 0, 0), cam: "head", co: [0.05, 0.0, 0.62], co2: [0.03, 0.0, 0.42], ease: "in",
+        max: { at: [D, 0, 1.4], pose: "sitUp", expr: "shock", fx: () => { stoneIn(W.necklaceSmall, M.armR.wr, [0, -0.12, 0.05]); } } });
+
+      // ---- PART 8: proof + outro ----
+      shot(466.3, 478.83, { light: "day_desert", f: V(D, 0, 0), cam: "max", co: [-1.4, 1.6, 2.0], co2: [-1.2, 1.55, 1.8], lo: [0, 1.2, 0],
+        max: { at: [D + 1.6, 0, 3.0], ry: 0.3, pose: "phone", expr: "default", fx: () => W.drawScreen("3%", 3) } });
+      shot(478.83, 484.47, { light: "day_desert", f: V(D - 3, 0, 4), c: [D - 2.5, 2.4, 2.4, D - 2.6, 0, 4.2], c2: [D - 2.45, 1.6, 2.9, D - 2.45, 0, 3.6], max: { hide: true } });
+      shot(484.47, 487.07, { light: "day_desert", f: V(D, 0, 0), cam: "max", co: [0.9, 1.6, 1.6], co2: [0.6, 1.0, 1.1], lo: [0, 0.4, 0],
+        max: { at: [D + 1.6, 0, 3.0], ry: 0.3, pose: "lookDown", expr: "shock" } });
+      shot(487.07, 488.55, { light: "day_desert", f: V(D, 0, 0), cam: "max", co: [0.35, 0.35, 0.75], lo: [0, 0.05, 0.05],
+        max: { at: [D + 1.6, 0, 3.0], ry: 0.3, pose: "lookDown", expr: "shock", fx: () => { W2.mud.forEach(m => m.visible = true); } } });
+      shot(488.55, 501.3, { light: "studio", f: V(S, 0, 0), c: [S + 1.2, 1.45, 4.3, S + 1.2, 1.15, 0], c2: [S + 1.1, 1.42, 3.9, S + 1.2, 1.2, 0],
+        max: { at: [S + 1.9, 0, 0], ry: -0.3, pose: "stand", expr: "grin", fx: (t) => { if (t < 5.4) maxPose2("think", t); else maxPose2("wave", t); } }, fx: () => { W.necklaceBig.position.copy(HIDE); } });
+
+      // ================= RENDER =================
+      function ease(k, e) { if (e === "in") return k * k; if (e === "inout") return sm(k); return sm(k); }
+      function render(T) {
+        let s = shots[shots.length - 1];
+        for (const sh of shots) { if (T >= sh.t0 && T < sh.t1) { s = sh; break; } }
+        const lt = T - s.t0, dur = s.t1 - s.t0, k = ease(clamp(lt / dur), s.ease);
+
+        resetMax(); resetCreatures(); resetPeople(); W.necklaceBig.position.set(0, 1.2, 0); W2.stoneCarved.scale.setScalar(1);
+        // Max placement
+        const mx = s.max || {};
+        if (mx.hide) M.max.visible = false;
+        else {
+          const at = mx.atFn ? mx.atFn(lt) : (mx.at || [0, 0, 0]);
+          M.max.position.set(at[0], at[1], at[2]); M.max.rotation.y = mx.ry || 0;
+          if (!maxPose2(mx.pose, lt)) pose(mx.pose || "stand", lt); expr(mx.expr || "default", lt);
+          if (mx.fx) mx.fx(lt);
+        }
+        if (s.fx) s.fx(lt);
+        applyLight(s.light, s.f || V(0, 0, 0));
+        if (s.lightDir) { const d = V(...s.lightDir).normalize(); sun.position.copy(s.f).addScaledVector(d, 40); }
+        if (s.fx && s.light === "night" && s.t0 >= 148) s.fx(lt);
+        M.max.updateMatrixWorld(true); scene.updateMatrixWorld(true);
+
+        // camera
+        let pos, look;
+        if (s.camObj) {
+          const base = wp(s.camObj()); const o1 = V(...s.co), o2 = s.co2 ? V(...s.co2) : o1;
+          pos = base.clone().add(o1.clone().lerp(o2, k)); look = base;
+        } else if (s.cam === "head" || s.cam === "phone" || s.cam === "max" || s.cam === "cat") {
+          const obj = s.cam === "head" ? M.head : s.cam === "phone" ? W.phone : s.cam === "cat" ? W.cat.head : M.max;
+          const base = wp(obj);
+          const o1 = V(...s.co), o2 = s.co2 ? V(...s.co2) : o1;
+          // offsets are in Max-facing space for head/max/phone (rotate by Max yaw)
+          const yaw = s.cam === "cat" ? W.cat.g.rotation.y : M.max.rotation.y;
+          const off = o1.clone().lerp(o2, k).applyAxisAngle(V(0, 1, 0), yaw);
+          pos = base.clone().add(off);
+          look = s.lookFn ? s.lookFn(lt) : s.lookAbs ? V(...s.lookAbs) : s.lo ? base.clone().add(V(...s.lo).applyAxisAngle(V(0, 1, 0), yaw)).sub(V(0, base.y - M.max.position.y, 0)) : base.clone();
+          if (s.cam === "max" && s.lo) { look = wp(M.max).add(V(...s.lo)); }
+        } else {
+          const a = s.c, b = s.c2 || s.c;
+          pos = V(lerp(a[0], b[0], k), lerp(a[1], b[1], k), lerp(a[2], b[2], k));
+          look = s.lookFn ? s.lookFn(lt) : V(lerp(a[3], b[3], k), lerp(a[4], b[4], k), lerp(a[5], b[5], k));
+        }
+        // subtle handheld drift + optional shake
+        const amp = 0.006 + (s.shake && lt < 0.6 ? s.shake * (1 - lt / 0.6) : 0);
+        pos.x += Math.sin(T * 1.7) * amp; pos.y += Math.sin(T * 2.3 + 1) * amp;
+        if (s.shake && lt < 0.6) { pos.x += Math.sin(T * 61) * s.shake * (1 - lt / 0.6); pos.y += Math.sin(T * 47) * s.shake * (1 - lt / 0.6); }
+        camera.position.copy(pos); camera.lookAt(look);
+        renderer.render(scene, camera);
+      }
+      window.addEventListener("hf-seek", (e) => render(e.detail.time));
+
+      // ---- THUMBNAIL SHOT ----
+      shot(0, 2, { light: "day", f: V(0, 0, 0), c: [0.05, 0.95, 4.75, 0.45, 2.15, -1.0],
+        max: { at: [-0.38, 0, 2.85], ry: 0.5, pose: "sit", expr: "shock", fx: (t) => { M.head.rotation.y = 0.15; M.head.rotation.x = -0.3; } },
+        fx: (t) => { mammothAt(0.7, -3.3, -0.2); W.mammoth.head.rotation.x = 0.2; trunkSway(0.7, 0.15, 0.35); } });
+      shots.unshift(shots.pop());
+      render(0);
+
+      // ================= OVERLAY TIMELINE =================
+      window.__timelines = window.__timelines || {};
+      const tl = gsap.timeline({ paused: true });
+      const pop = (sel, t, dur) => {
+        tl.fromTo(sel + " .in", { scale: 0.6, opacity: 0, transformOrigin: "0% 50%" }, { scale: 1, opacity: 1, duration: 0.28, ease: "back.out(2)" }, t);
+        tl.to(sel + " .in", { opacity: 0, duration: 0.2, ease: "power2.in" }, t + dur - 0.22);
+      };
+      pop("#o-flash-label", 32.4, 5.5);
+      tl.fromTo("#o-phone1 .in", { y: 700 }, { y: 0, duration: 0.3, ease: "power3.out" }, 10.56);
+      tl.fromTo("#o-phone1 .ns", { scale: 0.5, opacity: 0 }, { scale: 1, opacity: 1, duration: 0.25, ease: "back.out(2.5)" }, 10.95);
+      tl.fromTo("#o-phone2 .in", { y: 700 }, { y: 0, duration: 0.3, ease: "power3.out" }, 96.97);
+      tl.fromTo("#o-phone2 .bp", { scale: 0.5, opacity: 0 }, { scale: 1, opacity: 1, duration: 0.3, ease: "back.out(2.5)" }, 98.0);
+      tl.fromTo("#o-title .in", { scale: 1.5, opacity: 0, transformOrigin: "0% 50%" }, { scale: 1, opacity: 1, duration: 0.35, ease: "back.out(1.8)" }, 18.2);
+      tl.to("#o-title .in", { opacity: 0, duration: 0.2 }, 20.85);
+      [["#o-no1", 21.12, 1.1], ["#o-no2", 22.22, 1.05], ["#o-no3", 23.27, 1.4]].forEach(([s, t, d]) => {
+        tl.fromTo(s + " .in", { scale: 0.8, opacity: 0, transformOrigin: "0% 50%" }, { scale: 1, opacity: 1, duration: 0.2, ease: "back.out(2)" }, t);
+        tl.fromTo(s + " .x", { scaleX: 0 }, { scaleX: 1, duration: 0.18, ease: "power4.out" }, t + 0.35);
+      });
+      tl.fromTo("#o-mystery .in", { opacity: 0 }, { opacity: 1, duration: 0.25 }, 24.67);
+      tl.fromTo("#m-waves", { opacity: 0.2 }, { opacity: 1, duration: 0.5, yoyo: true, repeat: 9, ease: "sine.inOut" }, 25.0);
+      tl.to("#o-mystery .in", { opacity: 0, duration: 0.25 }, 30.3);
+      pop("#o-name", 31.0, 3.3); pop("#o-age", 44.5, 3.4); pop("#o-height", 58.5, 3.0);
+      tl.fromTo("#o-cam .in", { opacity: 0 }, { opacity: 1, duration: 0.2 }, 70.49);
+      tl.fromTo("#o-shutter", { opacity: 1 }, { opacity: 0, duration: 0.38, ease: "power2.out" }, 72.2);
+      pop("#o-saved", 73.3, 2.7); pop("#o-expect", 80.6, 2.4); pop("#o-reality", 83.0, 1.95);
+      tl.fromTo("#o-ice .in", { y: 60, opacity: 0 }, { y: 0, opacity: 1, duration: 0.35, ease: "power3.out" }, 90.6);
+      tl.to("#o-ice .in", { opacity: 0, duration: 0.25 }, 96.6);
+      tl.fromTo("#o-batt41 .in", { scale: 0.5, opacity: 0, transformOrigin: "0% 50%" }, { scale: 1, opacity: 1, duration: 0.3, ease: "back.out(2)" }, 97.2);
+      tl.fromTo("#o-batt38 .in", { scale: 1.3, transformOrigin: "0% 50%" }, { scale: 1, duration: 0.35, ease: "back.out(2)" }, 138.03);
+      pop("#o-later", 108.5, 2.8); pop("#o-wolf", 121.6, 5.0); pop("#o-sloth", 168.0, 5.4); pop("#o-cat", 184.5, 4.9);
+      tl.fromTo("#o-fp .in", { y: 60, opacity: 0 }, { y: 0, opacity: 1, duration: 0.35, ease: "power3.out" }, 206.9);
+      tl.fromTo("#fp-tag", { scale: 0, opacity: 0, transformOrigin: "0% 50%" }, { scale: 1, opacity: 1, duration: 0.3, ease: "back.out(2.5)" }, 215.7);
+      tl.to("#o-fp .in", { opacity: 0, duration: 0.25 }, 221.2);
+      // ---- second-half overlays ----
+      tl.fromTo("#o-skills .in", { x: 80, opacity: 0 }, { x: 0, opacity: 1, duration: 0.3, ease: "power3.out" }, 264.81);
+      tl.fromTo("#o-skills .sk", { opacity: 0, x: -30 }, { opacity: 1, x: 0, duration: 0.25, stagger: 0.7, ease: "power2.out" }, 265.4);
+      tl.to("#o-skills .in", { opacity: 0, duration: 0.2 }, 269.4);
+      pop("#o-useless", 269.63, 4.0); pop("#o-timer", 273.9, 3.6); pop("#o-toxic", 301.64, 1.4);
+      tl.fromTo("#o-shiny .in", { scale: 0.6, opacity: 0, transformOrigin: "0% 50%" }, { scale: 1, opacity: 1, duration: 0.28, ease: "back.out(2)" }, 302.98);
+      tl.fromTo("#o-shiny .st", { scaleX: 0 }, { scaleX: 1, duration: 0.2, ease: "power4.out" }, 303.6);
+      tl.fromTo("#o-shiny .new", { scale: 0, opacity: 0, transformOrigin: "0% 50%" }, { scale: 1, opacity: 1, duration: 0.3, ease: "back.out(2.5)" }, 304.0);
+      tl.to("#o-shiny .in", { opacity: 0, duration: 0.2 }, 306.75);
+      tl.fromTo("#o-gray2 .in", { opacity: 0 }, { opacity: 1, duration: 0.2 }, 336.01);
+      tl.fromTo("#o-gray2 .wv", { opacity: 0.2 }, { opacity: 1, duration: 0.35, yoyo: true, repeat: 6, ease: "sine.inOut" }, 336.2);
+      tl.to("#o-gray2 .in", { opacity: 0, duration: 0.2 }, 338.7);
+      tl.fromTo("#o-batt9 .in", { scale: 1.4, transformOrigin: "0% 50%" }, { scale: 1, duration: 0.35, ease: "back.out(2)" }, 356.56);
+      tl.fromTo("#o-batt1 .in", { scale: 1.4, transformOrigin: "0% 50%" }, { scale: 1, duration: 0.35, ease: "back.out(2)" }, 388.71);
+      [["#o-phone9", 356.56, 3.9], ["#o-phone1", 388.71, 3.0]].forEach(([s, t, d]) => {
+        tl.fromTo(s + " .in", { y: 700 }, { y: 0, duration: 0.3, ease: "power3.out" }, t);
+        tl.fromTo(s + " .bp", { scale: 0.5, opacity: 0 }, { scale: 1, opacity: 1, duration: 0.3, ease: "back.out(2.5)" }, t + 0.6);
+        tl.to(s + " .in", { y: 700, duration: 0.25, ease: "power2.in" }, t + d - 0.27);
+      });
+      tl.fromTo("#o-strobe", { opacity: 0 }, { opacity: 0.22, duration: 0.07, yoyo: true, repeat: 23, ease: "none" }, 362.65);
+      tl.fromTo("#o-alarm .in", { scale: 0.9, transformOrigin: "0% 50%" }, { scale: 1.06, duration: 0.15, yoyo: true, repeat: 21, ease: "sine.inOut" }, 362.65);
+      tl.fromTo("#o-dead .in", { y: 700 }, { y: 0, duration: 0.3, ease: "power3.out" }, 404.54);
+      tl.fromTo("#o-dead .bat", { opacity: 1 }, { opacity: 0.2, duration: 0.25, yoyo: true, repeat: 5 }, 404.9);
+      tl.fromTo("#o-black", { opacity: 0 }, { opacity: 1, duration: 0.6, ease: "power2.in" }, 412.3);
+      tl.to("#o-black", { opacity: 0, duration: 0.5, ease: "power2.out" }, 413.18);
+      pop("#o-age2", 427.7, 6.0);
+      tl.fromTo("#o-age3 .in", { scale: 1.6, opacity: 0, transformOrigin: "0% 50%" }, { scale: 1, opacity: 1, duration: 0.35, ease: "back.out(2.2)" }, 433.7);
+      tl.to("#o-age3 .in", { opacity: 0, duration: 0.2 }, 439.8);
+      tl.fromTo("#o-tree .nd", { scale: 0.5, opacity: 0, transformOrigin: "0% 50%" }, { scale: 1, opacity: 1, duration: 0.25, stagger: 0.35, ease: "back.out(2)" }, 443.4);
+      tl.fromTo("#o-tree .ln", { scaleY: 0 }, { scaleY: 1, duration: 0.25, stagger: 0.35, ease: "power2.out" }, 443.6);
+      tl.fromTo("#o-tree .xx", { scale: 0, opacity: 0, transformOrigin: "50% 50%" }, { scale: 1, opacity: 1, duration: 0.2, ease: "power4.out" }, 445.6);
+      tl.to("#o-tree .ln, #o-tree .n2, #o-tree .n3", { opacity: 0.12, duration: 0.6, stagger: 0.3 }, 446.2);
+      tl.to("#o-tree .n4", { opacity: 0, scale: 0.85, duration: 0.6, ease: "power2.in" }, 448.9);
+      tl.to("#o-tree .in", { opacity: 0, duration: 0.2 }, 451.05);
+      tl.fromTo("#o-dad .in", { opacity: 0 }, { opacity: 1, duration: 1.2, ease: "sine.inOut" }, 457.18);
+      tl.fromTo("#o-dad .dw", { opacity: 0.1 }, { opacity: 1, duration: 0.3, yoyo: true, repeat: 7, ease: "sine.inOut" }, 463.3);
+      tl.to("#o-dad .in", { opacity: 0, duration: 0.5 }, 465.75);
+      tl.fromTo("#o-phoneC .in", { y: 700 }, { y: 0, duration: 0.3, ease: "power3.out" }, 466.3);
+      tl.fromTo("#o-phoneC .s2", { opacity: 0 }, { opacity: 1, duration: 0.25 }, 470.09);
+      tl.fromTo("#o-phoneC .s3", { opacity: 0, scale: 0.4, transformOrigin: "20% 20%" }, { opacity: 1, scale: 1, duration: 0.35, ease: "power3.out" }, 472.95);
+      tl.to("#o-phoneC .in", { y: 700, duration: 0.25, ease: "power2.in" }, 474.6);
+      tl.fromTo("#o-news .in", { y: -260, opacity: 0 }, { y: 0, opacity: 1, duration: 0.35, ease: "back.out(1.6)" }, 474.86);
+      tl.to("#o-news .in", { y: -260, opacity: 0, duration: 0.25, ease: "power2.in" }, 484.2);
+      tl.fromTo("#o-end .big", { scale: 0.7, opacity: 0, transformOrigin: "0% 50%" }, { scale: 1, opacity: 1, duration: 0.35, ease: "back.out(1.8)" }, 488.7);
+      tl.fromTo("#o-end .opts .pill", { scale: 0, opacity: 0, transformOrigin: "50% 50%" }, { scale: 1, opacity: 1, duration: 0.25, stagger: 0.25, ease: "back.out(2.5)" }, 490.6);
+      tl.fromTo("#o-end .cm", { x: -60, opacity: 0 }, { x: 0, opacity: 1, duration: 0.3, ease: "power3.out" }, 493.92);
+      tl.fromTo("#o-end .sub", { scale: 0, opacity: 0, transformOrigin: "50% 50%" }, { scale: 1, opacity: 1, duration: 0.35, ease: "back.out(2.5)" }, 496.54);
+      tl.to("#o-end .sub", { scale: 1.08, duration: 0.3, yoyo: true, repeat: 5, ease: "sine.inOut" }, 497.1);
+      window.__timelines["main"] = tl;
+    </script>
+  </body>
+</html>

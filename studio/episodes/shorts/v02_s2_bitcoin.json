@@ -1,0 +1,15 @@
+{
+ "video": "C:/English Channel/video02/renders/Video02_What_If_You_Went_Back_10_Years.mp4",
+ "audio": "C:/English Channel/video02/audio/mix_full.wav",
+ "words": "C:/English Channel/video02/assets/words.json",
+ "start": 134.22,
+ "end": 169.35,
+ "hook": "It's 2016, you're nine, and you beg your dad to buy Bitcoin at $700.",
+ "keywords": [
+  "Bitcoin",
+  "hundred",
+  "dollars"
+ ],
+ "out": "episodes/shorts/v02_s2_bitcoin.mp4",
+ "endcard": "FULL STORY ON THE CHANNEL"
+}

@@ -1,0 +1,16 @@
+{
+ "video": "C:/English Channel/video02/renders/Video02_What_If_You_Went_Back_10_Years.mp4",
+ "audio": "C:/English Channel/video02/audio/mix_full.wav",
+ "words": "C:/English Channel/video02/assets/words.json",
+ "start": 268.4,
+ "end": 316.0,
+ "hook": "You tell your dad the final score of Game 7 before it even starts.",
+ "keywords": [
+  "eight",
+  "seven",
+  "Cubs",
+  "rain"
+ ],
+ "out": "episodes/shorts/v02_s1_game7.mp4",
+ "endcard": "FULL STORY ON THE CHANNEL"
+}

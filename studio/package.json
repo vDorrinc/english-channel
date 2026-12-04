@@ -1,0 +1,33 @@
+{
+  "name": "maxed-out-studio",
+  "version": "1.0.0",
+  "description": "",
+  "scripts": {
+    "studio": "remotion studio src/index.ts",
+    "still": "remotion still src/index.ts",
+    "render:test": "remotion render src/index.ts TestScene episodes/test-scene/renders/review_raw.mp4",
+    "typecheck": "tsc -p .",
+    "sfx": "python tools/sfx_synth.py",
+    "master:test": "python tools/master.py episodes/test-scene/renders/review_raw.mp4 episodes/test-scene/renders/review.mp4",
+    "qa:test": "python tools/qa.py episodes/test-scene/renders/review.mp4 --expect-duration 15 --report episodes/test-scene/qa-report.md --sheet episodes/test-scene/renders/contact-sheet.png"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "commonjs",
+  "dependencies": {
+    "@react-three/fiber": "8.18.0",
+    "@remotion/cli": "4.0.548",
+    "@remotion/three": "4.0.548",
+    "react": "18.3.1",
+    "react-dom": "18.3.1",
+    "remotion": "4.0.548",
+    "three": "0.160.0"
+  },
+  "devDependencies": {
+    "@types/react": "18.3.32",
+    "@types/three": "0.160.0",
+    "typescript": "5.9.3"
+  },
+  "private": true
+}

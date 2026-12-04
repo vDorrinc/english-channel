@@ -1,0 +1,483 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=1920, height=1080" />
+    <script src="https://cdn.jsdelivr.net/npm/gsap@3.15.0/dist/gsap.min.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/three@0.160.0/build/three.min.js"></script>
+    <script src="assets/chars.js"></script>
+    <script src="assets/cast.js"></script>
+    <script src="assets/world_home.js"></script>
+    <style>
+      * { margin: 0; padding: 0; box-sizing: border-box; }
+      html, body { width: 1920px; height: 1080px; overflow: hidden; background: #0b1224; }
+      #root { position: relative; width: 1920px; height: 1080px; font-family: "Nunito", sans-serif; }
+      #stage { position: absolute; left: 0; top: 0; width: 1920px; height: 1080px; }
+      .ov { position: absolute; inset: 0; pointer-events: none; }
+      .pill { position: absolute; display: inline-flex; align-items: center; gap: 14px; padding: 14px 30px; border-radius: 999px;
+        background: rgba(31, 47, 94, 0.92); border: 4px solid #E8B04A; color: #F6F1E7; font: 800 40px "Nunito", sans-serif; white-space: nowrap; }
+      .pill b { color: #E8B04A; font-weight: 900; }
+      .big { position: absolute; font-family: "Archivo Black", sans-serif; color: #E8B04A; text-shadow: 8px 8px 0 #1B1A1F; white-space: nowrap; }
+      .card { position: absolute; padding: 48px 56px; border-radius: 28px; background: #1F2F5E; border: 6px solid #E8B04A; box-shadow: 14px 14px 0 #1B1A1F;
+        background-image: linear-gradient(rgba(255,255,255,.05) 2px, transparent 2px), linear-gradient(90deg, rgba(255,255,255,.05) 2px, transparent 2px);
+        background-size: 60px 60px; color: #F6F1E7; }
+      .card h2 { font: 400 62px "Archivo Black", sans-serif; color: #E8B04A; line-height: 1.05; }
+      .card p { font: 800 40px "Nunito", sans-serif; }
+      .hud { left: 60px; top: 50px; font-size: 34px; padding: 10px 24px; }
+      .ck { display: inline-block; width: 46px; height: 46px; border: 5px solid #F6F1E7; border-radius: 10px; margin-right: 18px; vertical-align: middle; position: relative; }
+      .ck i { position: absolute; left: 6px; top: -10px; font: 400 52px "Archivo Black"; color: #6BE38A; font-style: normal; }
+    </style>
+  </head>
+  <body>
+    <div id="root" data-composition-id="main" data-start="0" data-duration="477.3" data-width="1920" data-height="1080">
+      <canvas id="stage" width="1920" height="1080"></canvas>
+      <audio id="vo" src="assets/vo_full.wav" data-start="0" data-duration="477.17"></audio>
+      <!-- ===== OVERLAYS ===== -->
+      <div id="o-black0" class="ov clip" data-start="0" data-duration="0.6" data-track-index="9" style="z-index:40; background:#000"></div>
+      <div id="o-date" class="clip" data-start="0.2" data-duration="2.3" data-track-index="2" style="z-index:20">
+        <div id="o-date-in" class="in" style="position:absolute; left:0; right:0; top:380px; text-align:center; opacity:0">
+          <div class="big" style="position:relative; display:inline-block; font-size:120px; padding:20px 50px; border:10px solid #E8B04A; border-radius:24px; background:rgba(31,47,94,.85); transform:rotate(-4deg)">NOV 2, 2016</div>
+        </div>
+      </div>
+      <!-- countdown HUD -->
+      <div id="h1" class="clip" data-start="2.52" data-duration="4.47" data-track-index="5" style="z-index:22"><div class="in pill hud">MIDNIGHT IN <b>16:00:00</b></div></div>
+      <div id="h2" class="clip" data-start="44.57" data-duration="51.91" data-track-index="5" style="z-index:22"><div class="in pill hud">MIDNIGHT IN <b>15:52:10</b></div></div>
+      <div id="h3" class="clip" data-start="96.48" data-duration="37.74" data-track-index="5" style="z-index:22"><div class="in pill hud">MIDNIGHT IN <b>14:55:40</b></div></div>
+      <div id="h4" class="clip" data-start="134.22" data-duration="67.27" data-track-index="5" style="z-index:22"><div class="in pill hud">MIDNIGHT IN <b>08:27:15</b></div></div>
+      <div id="h5" class="clip" data-start="201.49" data-duration="66.91" data-track-index="5" style="z-index:22"><div class="in pill hud">MIDNIGHT IN <b>05:41:30</b></div></div>
+      <div id="h6" class="clip" data-start="268.4" data-duration="28.68" data-track-index="5" style="z-index:22"><div class="in pill hud">MIDNIGHT IN <b>03:02:05</b></div></div>
+      <div id="h7" class="clip" data-start="297.08" data-duration="19.05" data-track-index="5" style="z-index:22"><div class="in pill hud">MIDNIGHT IN <b>02:14:50</b></div></div>
+      <div id="h8" class="clip" data-start="316.13" data-duration="80.43" data-track-index="5" style="z-index:22"><div class="in pill hud" style="border-color:#ff9a5a">MIDNIGHT IN <b style="color:#ff9a5a">00:18:40</b></div></div>
+      <div id="h9" class="clip" data-start="396.56" data-duration="2.67" data-track-index="5" style="z-index:22"><div class="in pill hud" style="border-color:#ff5a4a">MIDNIGHT IN <b style="color:#ff5a4a">00:00:59</b></div></div>
+      <!-- hook + intro -->
+      <div id="o-flash" class="clip" data-start="7.52" data-duration="5.38" data-track-index="2" style="z-index:20">
+        <div class="in ov" style="opacity:0; background:radial-gradient(ellipse at 50% 50%, rgba(40,60,120,0) 40%, rgba(11,18,36,.75) 100%)"><div class="pill" style="left:120px; top:110px">LAST NIGHT · <b>2026</b></div></div>
+      </div>
+      <div id="o-title" class="clip" data-start="31.31" data-duration="2.11" data-track-index="2" style="z-index:20">
+        <div class="in" style="position:absolute; left:120px; top:640px">
+          <div class="big" style="position:relative; font-size:104px; line-height:1.0">WHAT IF YOU WENT<br><span style="color:#F6F1E7">BACK 10 YEARS?</span></div>
+        </div>
+      </div>
+      <div id="o-name" class="clip" data-start="33.42" data-duration="6.88" data-track-index="2" style="z-index:20"><div class="in pill" style="left:120px; top:820px">MAX · 19 <b>(INSIDE A 9-YEAR-OLD)</b></div></div>
+      <div id="o-height" class="clip" data-start="36.67" data-duration="3.6" data-track-index="3" style="z-index:20"><div class="in pill" style="left:120px; top:110px">HEIGHT: <b>4 FT</b></div></div>
+      <div id="o-ten" class="clip" data-start="58.72" data-duration="4.37" data-track-index="2" style="z-index:20"><div class="in pill" style="left:120px; top:820px">LAST SAW DAD: <b>10 YEARS AGO</b></div></div>
+      <div id="o-speech" class="clip" data-start="63.09" data-duration="2.81" data-track-index="2" style="z-index:20"><div class="in pill" style="left:120px; top:820px">SPEECH PRACTICED: <b>100×</b></div></div>
+      <div id="o-phones" class="clip" data-start="84.57" data-duration="1.86" data-track-index="2" style="z-index:20"><div class="in pill" style="left:120px; top:820px">2016 PHONES: <b>SMALLER</b></div></div>
+      <div id="o-radio" class="clip" data-start="86.43" data-duration="3.99" data-track-index="2" style="z-index:20"><div class="in pill" style="left:120px; top:820px">RADIO: <b>2016 HITS</b></div></div>
+      <div id="o-micro" class="clip" data-start="90.42" data-duration="6.06" data-track-index="2" style="z-index:20"><div class="in pill" style="left:120px; top:820px">FANCIEST COMPUTER IN THE KITCHEN: <b>MICROWAVE</b></div></div>
+      <div id="o-grade" class="clip" data-start="96.7" data-duration="3.36" data-track-index="2" style="z-index:20"><div class="in pill" style="left:120px; top:820px"><b>4TH GRADE</b> · AGAIN</div></div>
+      <div id="o-quiz" class="clip" data-start="106.9" data-duration="4.2" data-track-index="2" style="z-index:20"><div class="in pill" style="left:120px; top:820px">QUIZ DONE IN <b>0:40</b></div></div>
+      <div id="o-score" class="clip" data-start="111.1" data-duration="2.96" data-track-index="2" style="z-index:20"><div class="in pill" style="left:120px; top:820px">SCORE: <b>100 / 100</b></div></div>
+      <!-- bitcoin -->
+      <div id="o-btc" class="clip" data-start="141.91" data-duration="10.75" data-track-index="2" style="z-index:20">
+        <div class="in card" style="left:1080px; top:150px; width:700px">
+          <h2>BITCOIN · NOV 2016</h2>
+          <p style="margin-top:18px">1 BTC ≈ <b style="color:#E8B04A">$700</b></p>
+          <p class="ans" style="margin-top:12px">DAD'S ANSWER: <b style="color:#ff6b5a">NOPE</b></p>
+        </div>
+      </div>
+      <div id="o-seattle" class="clip" data-start="175.23" data-duration="7.11" data-track-index="2" style="z-index:20"><div class="in pill" style="left:120px; top:820px">JORDAN · <b>MOVES TO SEATTLE</b> IN 10 YEARS</div></div>
+      <!-- garage -->
+      <div id="o-bag" class="clip" data-start="207.8" data-duration="2.76" data-track-index="2" style="z-index:20">
+        <div class="in" style="position:absolute; left:120px; top:780px; display:flex; gap:20px">
+          <div class="pill bi" style="position:relative">CLOTHES</div><div class="pill bi" style="position:relative">CASH</div><div class="pill bi" style="position:relative">FLASHLIGHT</div>
+        </div>
+      </div>
+      <div id="o-tag" class="clip" data-start="211.2" data-duration="3.97" data-track-index="2" style="z-index:20"><div class="in pill" style="left:120px; top:820px">PRICE TAG: <b>STILL ON</b></div></div>
+      <div id="o-cave" class="clip" data-start="216.48" data-duration="3.37" data-track-index="3" style="z-index:15">
+        <div class="in ov" style="opacity:0; background:#6b5440">
+          <svg style="position:absolute; left:650px; top:130px; width:620px; height:820px" viewBox="0 0 620 820">
+            <circle cx="310" cy="190" r="92" fill="#8f949c"/><path d="M190 300 L430 300 L456 640 L164 640 Z" fill="#8f949c"/>
+            <rect x="350" y="380" width="54" height="40" fill="#E8B04A"/>
+            <path d="M210 640 L210 760 M410 640 L410 760" stroke="#8f949c" stroke-width="58" stroke-linecap="round"/>
+            <g class="wv" fill="none" stroke="#E8B04A" stroke-width="12" stroke-linecap="round"><path d="M170 130 Q140 190 170 250"/><path d="M130 100 Q90 190 130 280"/><path d="M450 130 Q480 190 450 250"/><path d="M490 100 Q530 190 490 280"/></g>
+          </svg>
+          <div class="pill" style="left:120px; top:110px">CAVE PAINTING · <b>20,000 YEARS AGO</b></div>
+        </div>
+      </div>
+      <div id="o-hall" class="clip" data-start="219.85" data-duration="3.07" data-track-index="3" style="z-index:15">
+        <div class="in ov" style="opacity:0; background:linear-gradient(#c9ccd1, #8e9196)">
+          <svg style="position:absolute; inset:0; width:1920px; height:1080px" viewBox="0 0 1920 1080">
+            <path d="M0 0 L760 360 L760 720 L0 1080 Z" fill="#b0b4ba"/><path d="M1920 0 L1160 360 L1160 720 L1920 1080 Z" fill="#a4a8ae"/>
+            <rect x="760" y="360" width="400" height="360" fill="#dfe2e6"/>
+            <circle cx="960" cy="470" r="34" fill="#6f747d"/><path d="M915 515 L1005 515 L1015 650 L905 650 Z" fill="#6f747d"/>
+            <path d="M930 650 L930 715 M990 650 L990 715" stroke="#6f747d" stroke-width="24"/>
+          </svg>
+          <div class="pill" style="left:120px; top:110px">THE MAN AT THE END OF <b>THE HALLWAY</b></div>
+        </div>
+      </div>
+      <div id="o-spare" class="clip" data-start="241.85" data-duration="3.2" data-track-index="2" style="z-index:20"><div class="in pill" style="left:120px; top:820px">SPARE KEY: <b>OF COURSE</b></div></div>
+      <div id="o-dream" class="clip" data-start="257.97" data-duration="3.0" data-track-index="3" style="z-index:15">
+        <div class="in" style="position:absolute; left:1240px; top:120px; width:560px; height:400px; border-radius:30px; overflow:hidden; border:6px solid #E8B04A; box-shadow:12px 12px 0 #1B1A1F; background:#6b5440">
+          <svg style="position:absolute; left:150px; top:20px; width:260px; height:360px" viewBox="0 0 620 820">
+            <circle cx="310" cy="190" r="92" fill="#8f949c"/><path d="M190 300 L430 300 L456 640 L164 640 Z" fill="#8f949c"/><rect x="350" y="380" width="54" height="40" fill="#E8B04A"/>
+          </svg>
+          <div style="position:absolute; left:0; right:0; bottom:16px; text-align:center; font:900 34px Nunito; color:#F6F1E7">DAD'S DREAM, EVERY NIGHT</div>
+        </div>
+      </div>
+      <!-- game seven -->
+      <div id="o-ws" class="clip" data-start="271.38" data-duration="7.66" data-track-index="2" style="z-index:20">
+        <div class="in card" style="left:1060px; top:150px; width:740px">
+          <h2>WORLD SERIES<br>GAME 7</h2>
+          <p style="margin-top:18px">CHICAGO vs CLEVELAND</p>
+          <p class="yr" style="margin-top:12px">CUBS: <b style="color:#E8B04A">108 YEARS</b> WITHOUT A TITLE</p>
+        </div>
+      </div>
+      <div id="o-pred" class="clip" data-start="286.0" data-duration="26.07" data-track-index="3" style="z-index:21">
+        <div class="in card" style="left:1180px; top:120px; width:620px; padding:36px 44px">
+          <h2 style="font-size:46px">MAX'S PREDICTION</h2>
+          <p class="pl" style="margin-top:22px"><span class="ck"><i class="t1">✓</i></span>EXTRA INNINGS</p>
+          <p class="pl" style="margin-top:14px"><span class="ck"><i class="t2">✓</i></span>RAIN DELAY</p>
+          <p class="pl" style="margin-top:14px"><span class="ck"><i class="t3">✓</i></span>CUBS WIN, 8–7</p>
+        </div>
+      </div>
+      <div id="o-fact" class="clip" data-start="308.54" data-duration="3.53" data-track-index="2" style="z-index:20"><div class="in pill" style="left:120px; top:880px; font-size:32px">REAL GAME 7 · NOV 2, 2016: <b>CUBS 8, CLEVELAND 7 · 10 INNINGS</b></div></div>
+      <!-- the truth -->
+      <div id="o-truth" class="clip" data-start="333.6" data-duration="17.6" data-track-index="3" style="z-index:20">
+        <div class="in card" style="left:1180px; top:120px; width:620px; padding:36px 44px">
+          <h2 style="font-size:44px">WHAT YOU TELL HIM</h2>
+          <p class="tr" style="margin-top:18px">I'M <b style="color:#E8B04A">19</b></p>
+          <p class="tr" style="margin-top:8px">I'M FROM <b style="color:#E8B04A">2026</b></p>
+          <p class="tr" style="margin-top:8px">YOU LEAVE <b style="color:#E8B04A">TONIGHT</b></p>
+          <p class="tr" style="margin-top:8px">MOM <b style="color:#E8B04A">CRIES</b></p>
+          <p class="tr" style="margin-top:8px">THE <b style="color:#E8B04A">ICE AGE</b></p>
+          <p class="tr" style="margin-top:8px">YOUR <b style="color:#E8B04A">VOICE</b></p>
+        </div>
+      </div>
+      <div id="o-white" class="ov clip" data-start="399.23" data-duration="6.0" data-track-index="9" style="z-index:40; background:#ffffff; opacity:0"></div>
+      <div id="o-2026" class="clip" data-start="405.1" data-duration="3.0" data-track-index="2" style="z-index:20">
+        <div class="in" style="position:absolute; left:120px; top:760px; opacity:0">
+          <div class="big" style="position:relative; display:inline-block; font-size:130px; padding:14px 50px; border:10px solid #E8B04A; border-radius:24px; background:rgba(31,47,94,.85); transform:rotate(3deg)">2026</div>
+        </div>
+      </div>
+      <div id="o-nothing" class="clip" data-start="422.07" data-duration="1.28" data-track-index="2" style="z-index:20"><div class="in pill" style="left:120px; top:820px">DAD: <b style="color:#ff6b5a">STILL GONE</b></div></div>
+      <!-- the note -->
+      <div id="o-note" class="clip" data-start="432.2" data-duration="13.9" data-track-index="3" style="z-index:20">
+        <div class="in" style="position:absolute; left:140px; top:140px; width:760px; height:800px; background:#FBF6E9; border-radius:12px; box-shadow:14px 14px 0 #1B1A1F; transform:rotate(-2deg);
+          background-image:repeating-linear-gradient(#FBF6E9 0 74px, #BFD2E6 74px 77px); padding:70px 60px">
+          <p class="nl" style="font:italic 400 52px Georgia; color:#2A2A3A; line-height:77px">I have to go.</p>
+          <p class="nl" style="font:italic 400 52px Georgia; color:#2A2A3A; line-height:77px">One day you'll understand.</p>
+          <p class="nl" style="font:italic 400 52px Georgia; color:#2A2A3A; line-height:77px">Take care of your mom.</p>
+          <p class="nl last" style="font:italic 700 54px Georgia; color:#1F2F5E; line-height:77px; margin-top:77px">Thank you for telling me, Max.</p>
+        </div>
+      </div>
+      <div id="o-map" class="clip" data-start="449.33" data-duration="6.94" data-track-index="3" style="z-index:20">
+        <div class="in" style="position:absolute; left:120px; top:760px; display:flex; gap:16px; align-items:center">
+          <div class="pill mi" style="position:relative">CAVE</div><div class="pill mi" style="position:relative">CAT</div><div class="pill mi" style="position:relative">VOICE</div><div class="pill mi" style="position:relative">GIRL</div>
+          <div class="big mi" style="position:relative; font-size:64px; margin-left:16px">= THE MAP</div>
+        </div>
+      </div>
+      <div id="o-phone" class="clip" data-start="460.34" data-duration="4.43" data-track-index="6" style="z-index:21">
+        <div class="in" style="position:absolute; left:1180px; top:120px; width:440px; height:840px; border-radius:64px; background:#1B1A1F">
+          <div style="position:absolute; left:26px; top:30px; right:26px; bottom:30px; border-radius:44px; background:#1F2F5E; color:#F6F1E7; padding:70px 30px">
+            <div style="text-align:center; font:800 30px Nunito; opacity:.8">Unknown number</div>
+            <div class="msg" style="margin-top:40px; background:#F6F1E7; color:#1B1A1F; border-radius:28px 28px 28px 6px; padding:26px 28px; font:800 38px Nunito; line-height:1.2">Nice call on the Cubs.<br>— D</div>
+          </div>
+        </div>
+      </div>
+      <!-- end screen -->
+      <div id="o-end" class="clip" data-start="464.77" data-duration="12.53" data-track-index="7" style="z-index:20">
+        <div class="in" style="position:absolute; left:110px; top:150px; width:1000px">
+          <div class="big" style="position:relative; font-size:88px; line-height:1.02">WHAT'S THE FIRST<br><span style="color:#F6F1E7">THING YOU'D CHANGE?</span></div>
+          <div class="cm pill" style="position:relative; margin-top:44px; font-size:44px">TELL ME IN THE <b>COMMENTS</b></div>
+          <div class="sub" style="display:inline-block; margin-top:40px; padding:22px 54px; border-radius:18px; background:#ff3b3b; color:#fff; font:900 56px Nunito; box-shadow:10px 10px 0 #1B1A1F">SUBSCRIBE</div>
+        </div>
+      </div>
+
+    </div>
+
+    <script>
+      // ================= RENDERER / SCENE =================
+      const renderer = new THREE.WebGLRenderer({ canvas: document.getElementById("stage"), antialias: true, preserveDrawingBuffer: true });
+      renderer.setPixelRatio(1); renderer.setSize(1920, 1080, false);
+      renderer.outputColorSpace = THREE.SRGBColorSpace;
+      renderer.shadowMap.enabled = true; renderer.shadowMap.type = THREE.PCFSoftShadowMap;
+      const scene = new THREE.Scene();
+      scene.fog = new THREE.FogExp2(0xd5e8f2, 0.0);
+      const camera = new THREE.PerspectiveCamera(38, 1920 / 1080, 0.03, 400);
+      const CAST = buildCast(THREE, scene);
+      const W = buildHome(THREE, scene, CAST.max);
+      const { max: MAX, kid: KID, kidPj: KIDPJ, dad: DAD, dadGray: DADG, mom: MOM, mom26: MOM26, jordan: JOR, lopez: LOP, kids: KIDS } = CAST;
+
+      // lights
+      const hemi = new THREE.HemisphereLight(0xffffff, 0x8a7a66, 1.0); scene.add(hemi);
+      const sun = new THREE.DirectionalLight(0xfff2dd, 2.0); sun.castShadow = true;
+      sun.shadow.mapSize.set(2048, 2048); sun.shadow.bias = -0.0004; sun.shadow.normalBias = 0.02;
+      const sc = sun.shadow.camera; sc.left = -9; sc.right = 9; sc.top = 9; sc.bottom = -9; sc.near = 1; sc.far = 80;
+      scene.add(sun); scene.add(sun.target);
+      const rim = new THREE.DirectionalLight(0x9fc4ff, 0.6); scene.add(rim); scene.add(rim.target);
+      const L = {
+        morning: { bg: 0xBFE0F0, hemi: [0xfff4e6, 0x8a7a66, 1.15], sun: [0xfff2dd, 1.5, [3, 6, 5]], rim: 0.5, lamp: 0.5, sky: 0xBFE0F0 },
+        bedmorn: { bg: 0xBFE0F0, hemi: [0xfff4e6, 0x8a7a66, 1.1], sun: [0xffe9c8, 1.4, [4, 5, 6]], rim: 0.5, bed: 0.4, sky: 0xCFE8F7 },
+        bednight: { bg: 0x0b1224, hemi: [0x6a7ab8, 0x10101a, 0.45], sun: [0x9fb6ff, 0.35, [2, 5, 4]], rim: 0.4, bed: 0.0, sky: 0x101a38 },
+        day: { bg: 0xBFE0F0, hemi: [0xffffff, 0x7a8a6a, 1.05], sun: [0xfff2dd, 2.3, [4, 6, 5]], rim: 0.7, sky: 0xBFE0F0 },
+        afternoon: { bg: 0xF0D6A8, hemi: [0xfff0d8, 0x7a7a5a, 1.0], sun: [0xffd8a0, 2.2, [-5, 4, 4]], rim: 0.8, sky: 0xF0D6A8 },
+        cls: { bg: 0xBFE0F0, hemi: [0xffffff, 0x9a8a76, 1.15], sun: [0xfff2dd, 1.0, [5, 6, 3]], rim: 0.4, cls: 1.0, sky: 0xBFE0F0 },
+        evening: { bg: 0x2a2a4a, hemi: [0xffd9b0, 0x302838, 0.75], sun: [0xffb070, 0.6, [-4, 3, 3]], rim: 0.5, lamp: 1.4, sky: 0x2a3050 },
+        nighttv: { bg: 0x0b1224, hemi: [0x6a7ab8, 0x10101a, 0.42], sun: [0x9fb6ff, 0.15, [2, 5, 4]], rim: 0.6, lamp: 0.35, tv: 1.8, sky: 0x101a38 },
+        garage: { bg: 0x0b1224, hemi: [0x8a8ab0, 0x181820, 0.5], sun: [0xffd59a, 0.5, [1, 6, 3]], rim: 0.5, bulb: 2.4, sky: 0x101a38 },
+        garageout: { bg: 0x0b1224, hemi: [0x6a7ab8, 0x101018, 0.5], sun: [0x9fb6ff, 0.6, [2, 5, -4]], rim: 0.8, bulb: 2.4, head: 3.5, sky: 0x101a38 },
+        studio: { bg: 0x1f2f5e, hemi: [0xc9d8ff, 0x1a2040, 1.0], sun: [0xffe2bd, 2.0, [2, 3, 4]], rim: 1.4, sky: 0x1f2f5e },
+      };
+      const bgCol = new THREE.Color();
+      function applyLight(name, focus) {
+        const p = L[name];
+        bgCol.setHex(p.bg); scene.background = bgCol;
+        hemi.color.setHex(p.hemi[0]); hemi.groundColor.setHex(p.hemi[1]); hemi.intensity = p.hemi[2];
+        sun.color.setHex(p.sun[0]); sun.intensity = p.sun[1];
+        const d = new THREE.Vector3(...p.sun[2]).normalize();
+        sun.target.position.copy(focus); sun.position.copy(focus).addScaledVector(d, 30);
+        rim.intensity = p.rim; rim.target.position.copy(focus); rim.position.copy(focus).add(new THREE.Vector3(-d.x * 20, 8, -d.z * 20));
+        W.houseLamp.intensity = p.lamp || 0; W.bedLight.intensity = p.bed || 0; W.classLight.intensity = p.cls || 0;
+        W.tvLight.intensity = p.tv || 0; W.bulb.intensity = p.bulb || 0; W.headlights.intensity = p.head || 0;
+        [...W.houseWindows, W.bedWindow].forEach(w => w.userData.glass.material.color.setHex(p.sky));
+      }
+
+      // ================= HELPERS =================
+      const clamp = (v, a = 0, b = 1) => Math.max(a, Math.min(b, v));
+      const sm = (k) => { k = clamp(k); return k * k * (3 - 2 * k); };
+      const lerp = (a, b, k) => a + (b - a) * k;
+      const V = (x, y, z) => new THREE.Vector3(x, y, z);
+      const wp = (o) => o.getWorldPosition(new THREE.Vector3());
+      const HIDEY = -60;
+      const ALL = CAST.all;
+      function resetP(P) {
+        P.root.position.set(0, HIDEY, 0); P.root.rotation.set(0, 0, 0); P.max.rotation.set(0, 0, 0); P.max.position.set(0, 0, 0);
+        [P.legL, P.legR].forEach(l => { l.hip.rotation.set(0, 0, 0); l.knee.rotation.set(0, 0, 0); });
+        [[P.armL, -1], [P.armR, 1]].forEach(([a, s]) => { a.sh.rotation.set(0, 0, 0.13 * s); a.el.rotation.set(-0.12, 0, 0); a.wr.rotation.set(0, 0, 0); });
+        P.head.rotation.set(0, 0, 0); P.eyes.scale.set(1, 1, 1); P.mouth.visible = true; P.mouth.scale.set(1, 1, 1); P.mouth.rotation.set(0.2, 0, Math.PI);
+        P.mouthO.visible = false; P.mouthO.scale.set(1, 1.35, 0.5);
+      }
+      const S_ = (P) => P.max.scale.x;
+      // seat height -> root y for a sitting character
+      const seatY = (P, seat) => seat + 0.06 * S_(P) - 0.95 * S_(P);
+      function pose(P, name, lt) {
+        const A = P.armL, B = P.armR, s = Math.sin, k = S_(P);
+        switch (name) {
+          case "walk": case "run": {
+            const sp = name === "run" ? 11 : 7, am = name === "run" ? 0.8 : 0.5;
+            P.legL.hip.rotation.x = s(lt * sp) * am; P.legR.hip.rotation.x = -s(lt * sp) * am;
+            P.legL.knee.rotation.x = Math.max(0, -s(lt * sp)) * am * 1.2; P.legR.knee.rotation.x = Math.max(0, s(lt * sp)) * am * 1.2;
+            A.sh.rotation.x = -s(lt * sp) * am * 0.8; B.sh.rotation.x = s(lt * sp) * am * 0.8;
+            P.max.position.y = Math.abs(s(lt * sp)) * 0.03 * k; break; }
+          case "sit": case "sitlap": case "siteat": case "sitwrite": case "sithands": case "sitcouch":
+            P.legL.hip.rotation.x = P.legR.hip.rotation.x = -1.5; P.legL.knee.rotation.x = P.legR.knee.rotation.x = 1.5;
+            A.sh.rotation.x = B.sh.rotation.x = -0.45; A.el.rotation.x = B.el.rotation.x = -0.55;
+            if (name === "siteat") { B.sh.rotation.set(-1.25, 0, -0.25); B.el.rotation.x = -1.7; }
+            if (name === "sitwrite") { B.sh.rotation.x = -0.75 + s(lt * 18) * 0.05; B.el.rotation.x = -0.9; B.wr.rotation.z = s(lt * 22) * 0.2; }
+            if (name === "sithands") { A.sh.rotation.set(-1.15, 0, 0.1); B.sh.rotation.set(-1.15, 0, -0.1); A.el.rotation.x = B.el.rotation.x = -1.15; }
+            if (name === "sitcouch") { P.max.rotation.x = -0.12; }
+            break;
+          case "sitbed":
+            P.legL.hip.rotation.x = P.legR.hip.rotation.x = -1.5; A.sh.rotation.x = B.sh.rotation.x = -0.3; break;
+          case "lie": P.max.rotation.x = -Math.PI / 2; A.sh.rotation.z = -0.25; B.sh.rotation.z = 0.25; break;
+          case "lieStone": P.max.rotation.x = -Math.PI / 2; B.sh.rotation.set(-0.6, 0, -0.5); B.el.rotation.x = -1.6; break;
+          case "hands": A.sh.rotation.set(-1.3, 0, 0.2); B.sh.rotation.set(-1.3, 0, -0.2); A.el.rotation.x = B.el.rotation.x = -1.0; A.wr.rotation.y = B.wr.rotation.y = s(lt * 2) * 0.3; break;
+          case "point": B.sh.rotation.set(-1.45, 0, 0); B.el.rotation.x = -0.05; break;
+          case "hold": B.sh.rotation.set(-0.9, 0, -0.1); B.el.rotation.x = -0.7; break;
+          case "holdUp": B.sh.rotation.set(-1.2, 0, -0.15); B.el.rotation.x = -1.2; break;
+          case "phone": B.sh.rotation.set(-0.9, 0, -0.35); B.el.rotation.x = -1.6; break;
+          case "facepalm": B.sh.rotation.set(-1.9, 0, -0.45); B.el.rotation.x = -1.75; P.head.rotation.x = 0.25; break;
+          case "hammer": B.sh.rotation.set(-2.0 + Math.max(0, s(lt * 6)) * 0.9, 0, -0.1); B.el.rotation.x = -0.6; A.sh.rotation.set(-1.0, 0, 0.2); A.el.rotation.x = -0.4; break;
+          case "wash": A.sh.rotation.set(-0.85, 0, 0.25); B.sh.rotation.set(-0.85, 0, -0.25); A.el.rotation.x = B.el.rotation.x = -0.7 + s(lt * 6) * 0.15; break;
+          case "laugh": A.sh.rotation.set(-0.5, 0, 0.35); B.sh.rotation.set(-0.5, 0, -0.35); A.el.rotation.x = B.el.rotation.x = -1.3; P.max.rotation.x = 0.08 + s(lt * 12) * 0.04; break;
+          case "kneel":
+            P.legL.hip.rotation.x = -1.4; P.legL.knee.rotation.x = 1.45; P.legR.hip.rotation.x = 0.1; P.legR.knee.rotation.x = 1.55;
+            P.max.position.y = -0.42 * k; A.sh.rotation.x = B.sh.rotation.x = -0.3; break;
+          case "kneelHand":
+            P.legL.hip.rotation.x = -1.4; P.legL.knee.rotation.x = 1.45; P.legR.hip.rotation.x = 0.1; P.legR.knee.rotation.x = 1.55;
+            P.max.position.y = -0.42 * k; B.sh.rotation.set(-1.15, 0, -0.35); B.el.rotation.x = -0.6; A.sh.rotation.x = -0.3; break;
+          case "hug":
+            A.sh.rotation.set(-1.25, -0.4, 0.75); B.sh.rotation.set(-1.25, 0.4, -0.75); A.el.rotation.x = B.el.rotation.x = -0.9; break;
+          case "kneelHug":
+            P.legL.hip.rotation.x = -1.4; P.legL.knee.rotation.x = 1.45; P.legR.hip.rotation.x = 0.1; P.legR.knee.rotation.x = 1.55; P.max.position.y = -0.42 * k;
+            A.sh.rotation.set(-1.3, -0.4, 0.8); B.sh.rotation.set(-1.3, 0.4, -0.8); A.el.rotation.x = B.el.rotation.x = -1.0; break;
+          case "ruffle": B.sh.rotation.set(-1.6 + s(lt * 9) * 0.12, 0, -0.2); B.el.rotation.x = -0.5; break;
+          case "sleeve": A.sh.rotation.set(-1.3, 0, 0.5); A.el.rotation.x = -0.9; B.sh.rotation.set(-0.9, 0, -0.5); B.el.rotation.x = -0.9; P.head.rotation.set(0.35, 0.45, 0); break;
+          case "shoebox": A.sh.rotation.set(-1.25, 0, 0.25); B.sh.rotation.set(-1.25, 0, -0.25); A.el.rotation.x = B.el.rotation.x = -0.6; break;
+          case "read": A.sh.rotation.set(-1.0, 0, 0.3); B.sh.rotation.set(-1.0, 0, -0.3); A.el.rotation.x = B.el.rotation.x = -1.2; P.head.rotation.x = 0.3; break;
+          case "ride":
+            P.legL.hip.rotation.x = -1.1 + s(lt * 8) * 0.4; P.legR.hip.rotation.x = -1.1 - s(lt * 8) * 0.4; P.legL.knee.rotation.x = 1.0 - s(lt * 8) * 0.3; P.legR.knee.rotation.x = 1.0 + s(lt * 8) * 0.3;
+            A.sh.rotation.set(-1.0, 0, 0.15); B.sh.rotation.set(-1.0, 0, -0.15); A.el.rotation.x = B.el.rotation.x = -0.3; P.max.rotation.x = 0.15; break;
+          case "rideStop":
+            P.legL.hip.rotation.x = -1.1; P.legR.hip.rotation.x = -0.2; P.legL.knee.rotation.x = 1.0; P.legR.knee.rotation.x = 0.1;
+            A.sh.rotation.set(-1.0, 0, 0.15); B.sh.rotation.set(-1.0, 0, -0.15); A.el.rotation.x = B.el.rotation.x = -0.3; break;
+          case "fall": P.legL.hip.rotation.x = P.legR.hip.rotation.x = -1.5; P.legL.knee.rotation.x = P.legR.knee.rotation.x = 1.4;
+            A.sh.rotation.set(-2.4, 0, 0.5); B.sh.rotation.set(-2.4, 0, -0.5); P.max.rotation.z = -sm(lt / 0.8) * 1.3; break;
+          case "armsUp": A.sh.rotation.set(-2.6, 0, 0.3); B.sh.rotation.set(-2.6, 0, -0.3); break;
+          case "nod": P.head.rotation.x = Math.max(0, s(lt * 5)) * 0.25; break;
+          case "shrug": A.sh.rotation.set(-0.3, 0, 0.5); B.sh.rotation.set(-0.3, 0, -0.5); A.el.rotation.x = B.el.rotation.x = -1.4; break;
+          case "carry": A.sh.rotation.set(-0.2, 0, 0.35); A.el.rotation.x = -0.4; break;
+          case "wave": B.sh.rotation.set(-2.7, 0, -0.4); B.el.rotation.set(-0.3, 0, s(lt * 9) * 0.4); break;
+          case "pocket": B.sh.rotation.set(-0.35 - sm(lt / 1.2) * 0.9, 0, -0.1); B.el.rotation.x = -0.2 - sm(lt / 1.2) * 1.2; break;
+          case "drop": B.sh.rotation.set(-1.1, 0, -0.2); B.el.rotation.x = -0.4; break;
+          default: break;
+        }
+      }
+      function face(P, e, lt) {
+        const blink = (lt % 3.3) > 3.15;
+        switch (e) {
+          case "sleep": P.eyes.scale.y = 0.08; break;
+          case "wake": P.eyes.scale.y = lt < 0.4 ? 0.08 : (lt < 0.55 ? 0.6 : (lt < 0.7 ? 0.1 : 1)); break;
+          case "shock": P.eyes.scale.set(1.18, 1.25, 1); P.mouth.visible = false; P.mouthO.visible = true; break;
+          case "gasp": P.eyes.scale.set(1.1, 1.15, 1); P.mouth.visible = false; P.mouthO.visible = true; P.mouthO.scale.set(0.8, 1.0, 0.5); break;
+          case "smile": P.mouth.scale.set(1.3, 1.3, 1); if (blink) P.eyes.scale.y = 0.1; break;
+          case "grin": P.mouth.scale.set(1.6, 1.7, 1); P.eyes.scale.y = 0.75; break;
+          case "laugh": P.mouth.visible = false; P.mouthO.visible = true; P.mouthO.scale.set(1.5, 1.1 + Math.sin(lt * 14) * 0.3, 0.5); P.eyes.scale.y = 0.25; break;
+          case "talk": P.mouth.visible = false; P.mouthO.visible = true; P.mouthO.scale.set(0.9, 0.5 + Math.abs(Math.sin(lt * 11)) * 0.8, 0.5); if (blink) P.eyes.scale.y = 0.1; break;
+          case "sad": P.mouth.rotation.set(0.2, 0, 0); P.mouth.position.y = -0.11; P.eyes.scale.set(1, 0.85, 1); break;
+          case "worried": P.mouth.rotation.set(0.2, 0, 0); P.mouth.scale.set(0.8, 0.6, 1); P.eyes.scale.set(1.08, 1.12, 1); break;
+          case "flat": P.mouth.scale.set(1.2, 0.25, 1); break;
+          case "soft": P.mouth.scale.set(1.1, 0.8, 1); P.eyes.scale.y = 0.85; break;
+          case "squint": P.eyes.scale.y = 0.5; P.mouth.scale.set(1.0, 0.4, 1); break;
+          case "closed": P.eyes.scale.y = 0.08; P.mouth.scale.set(1.1, 0.9, 1); break;
+          default: if (blink) P.eyes.scale.y = 0.1;
+        }
+        if (e !== "sad") P.mouth.position.y = -0.098;
+      }
+      // a character entry: [P, x, z, ry, pose, expr, {y, seat, fx, at(lt)->[x,z], ry(lt)}]
+      function stage(list, lt) {
+        (list || []).forEach(e => {
+          const [P, x, z, ry, ps, ex, o = {}] = e;
+          let px = x, pz = z, py = o.y ?? 0, r = ry;
+          if (o.at) { const a = o.at(lt); px = a[0]; pz = a[1]; if (a[2] !== undefined) py = a[2]; }
+          if (o.ry) r = o.ry(lt);
+          if (o.seat !== undefined) py = seatY(P, o.seat);
+          P.root.position.set(px, py, pz); P.root.rotation.y = r;
+          pose(P, ps || "stand", lt); face(P, ex || "", lt);
+          if (o.hy !== undefined) P.head.rotation.y = typeof o.hy === "function" ? o.hy(lt) : o.hy;
+          if (o.hx !== undefined) P.head.rotation.x = typeof o.hx === "function" ? o.hx(lt) : o.hx;
+          if (o.fx) o.fx(P, lt);
+        });
+      }
+      const headOf = (P) => wp(P.head);
+      // close-up camera in front of a character's face: dist in front, side offset, dy; looks at the face
+      function camFront(P, dist, side, dy, lookDy) {
+        return (lt) => {
+          const h = wp(P.head); const yaw = P.root.rotation.y + P.head.rotation.y * 0.6;
+          const fwd = V(Math.sin(yaw), 0, Math.cos(yaw)), rt = V(Math.cos(yaw), 0, -Math.sin(yaw));
+          const k = S_(P) * P.head.scale.x;
+          return [h.clone().addScaledVector(fwd, dist * k).addScaledVector(rt, side * k).add(V(0, dy * k, 0)), h.clone().add(V(0, (lookDy ?? -0.03) * k, 0))];
+        };
+      }
+      const handOf = (P) => wp(P.armR.wr).add(V(0, -0.06 * S_(P), 0));
+      function propToHand(prop, P, off) { prop.position.copy(handOf(P)); if (off) prop.position.add(V(...off)); }
+
+      // ================= SHOTS =================
+      const shots = [];
+      function shot(t0, t1, o) { o.t0 = t0; o.t1 = t1; shots.push(o); }
+      const ease = (k, e) => e === "linear" ? k : e === "in" ? k * k : e === "out" ? 1 - (1 - k) * (1 - k) : sm(k);
+    </script>
+    <script src="assets/shots.js"></script>
+    <script>
+      // ================= RENDER =================
+      const PROPS0 = () => {
+        W.stone.position.set(0, HIDEY, 0); W.stoneMat.emissive.setHex(0x000000); W.stoneGlow.intensity = 0;
+        W.note.position.set(0, HIDEY, 0); W.hammer.position.set(0, HIDEY, 0); W.hammer.rotation.set(0, 0, 0);
+        W.popcorn.position.set(3.75, 0.62, 1.05); W.carKeys.position.set(-1.9, 0.8, -0.7); W.carKeys.rotation.set(0, 0, 0);
+        W.bike.position.set(0, HIDEY, 0); W.bike.rotation.set(0, 0, 0); W.board.visible = true;
+        W.fenceMissing.forEach(p => p.visible = false);
+        W.garageDoor.position.y = 1.15; W.closetDoor.rotation.y = 0; W.shoeLid.position.set(0, 0.1, 0); W.shoeLid.rotation.set(0, 0, 0);
+        W.shoebox.position.set(4.7, 1.9, -4.25); W.shoebox.rotation.set(0, 0, 0);
+        W.poster16.visible = true; W.poster26.visible = false; W.blanket.visible = true; setCal("NOV", 2, 2016);
+        W.duffel.position.set(-1.2, 0.22, -2.65); W.hangJacket.visible = true; W.dadPhone.visible = true; W.mug.visible = true;
+        W.quiz.visible = true;
+      };
+      let lastTV = "";
+      function setTV(mode, a, b) { const key = mode + JSON.stringify(a) + (b || ""); if (key !== lastTV) { W.drawTV(mode, a, b); lastTV = key; } }
+      let lastClock = "", lastQuiz = "", lastCal = "", lastMW = "";
+      function setCal(m, d, y) { const k = m + d + y; if (k !== lastCal) { W.drawCal(m, d, y); lastCal = k; } }
+      function setQuiz(sc) { if (sc !== lastQuiz) { W.drawQuiz(sc); lastQuiz = sc; } }
+      function setMW(txt) { if (txt !== lastMW) { lastMW = txt; const { g, c } = W.mwTex.userData; g.fillStyle = "#0D1A12"; g.fillRect(0, 0, c.width, c.height); g.fillStyle = "#7CFFB2"; g.font = "900 150px Arial Black"; g.textAlign = "center"; g.textBaseline = "middle"; g.fillText(txt, c.width / 2, c.height / 2); W.mwTex.needsUpdate = true; } }
+      function setClock(h, m) { const k = h + ":" + m; if (k !== lastClock) { W.drawClock(h, m); lastClock = k; } }
+      function render(T) {
+        let s = shots[shots.length - 1];
+        for (const sh of shots) { if (T >= sh.t0 && T < sh.t1) { s = sh; break; } }
+        const lt = T - s.t0, dur = s.t1 - s.t0, k = ease(clamp(lt / dur), s.ease);
+        ALL.forEach(resetP); PROPS0();
+        setTV(T < 268.3 ? "cartoon" : T < 405 ? "game" : "off", T < 268.3 ? [0] : [6, 6, "9TH"]); setClock(11, 41); setQuiz(""); setMW("12:00");
+        stage(s.who, lt);
+        if (s.fx) s.fx(lt, k);
+        applyLight(s.L || "morning", s.f || V(0, 0, 0));
+        scene.updateMatrixWorld(true);
+        if (s.after) s.after(lt, k);
+        let pos, look;
+        if (s.cf) { const r = s.cf(lt, k); pos = r[0]; look = r[1]; }
+        else {
+          const a = s.c, b = s.c2 || s.c;
+          pos = V(lerp(a[0], b[0], k), lerp(a[1], b[1], k), lerp(a[2], b[2], k));
+          look = V(lerp(a[3], b[3], k), lerp(a[4], b[4], k), lerp(a[5], b[5], k));
+        }
+        const amp = 0.004 + (s.shake && lt < 0.6 ? s.shake * (1 - lt / 0.6) : 0);
+        pos.x += Math.sin(T * 1.7) * amp; pos.y += Math.sin(T * 2.3 + 1) * amp;
+        if (s.shake && lt < 0.6) { pos.x += Math.sin(T * 61) * s.shake * (1 - lt / 0.6); pos.y += Math.sin(T * 47) * s.shake * (1 - lt / 0.6); }
+        camera.fov = s.fov || 38; camera.updateProjectionMatrix();
+        camera.position.copy(pos); camera.lookAt(look);
+        renderer.render(scene, camera);
+      }
+      window.addEventListener("hf-seek", (e) => render(e.detail.time));
+      render(0);
+
+      // ================= OVERLAY TIMELINE =================
+      window.__timelines = window.__timelines || {};
+      const tl = gsap.timeline({ paused: true });
+      function pop(sel, t, d) {
+        tl.fromTo(sel + " .in", { scale: 0.6, opacity: 0, transformOrigin: "0% 50%" }, { scale: 1, opacity: 1, duration: 0.28, ease: "back.out(2)" }, t);
+        tl.to(sel + " .in", { opacity: 0, duration: 0.2 }, t + d - 0.22);
+      }
+      tl.fromTo("#o-black0", { opacity: 1 }, { opacity: 0, duration: 0.45, ease: "power2.out" }, 0.1);
+      tl.fromTo("#o-date-in", { scale: 1.8, opacity: 0, transformOrigin: "50% 50%" }, { scale: 1, opacity: 1, duration: 0.3, ease: "back.out(2)" }, 0.2);
+      tl.to("#o-date-in", { opacity: 0, duration: 0.2 }, 2.28);
+      ["#h1", "#h2", "#h3", "#h4", "#h5", "#h6", "#h7", "#h8", "#h9"].forEach((s, i) => {
+        const t = [2.52, 44.57, 96.48, 134.22, 201.49, 268.4, 297.08, 316.13, 396.56][i];
+        tl.fromTo(s + " .in", { scale: 1.4, transformOrigin: "0% 50%" }, { scale: 1, duration: 0.35, ease: "back.out(2)" }, t);
+      });
+      tl.fromTo("#h9 .in", { opacity: 1 }, { opacity: 0.35, duration: 0.18, yoyo: true, repeat: 13, ease: "none" }, 396.8);
+      tl.fromTo("#o-flash .in", { opacity: 0 }, { opacity: 1, duration: 0.3 }, 7.52); tl.to("#o-flash .in", { opacity: 0, duration: 0.25 }, 12.6);
+      tl.fromTo("#o-title .in", { y: 60, opacity: 0 }, { y: 0, opacity: 1, duration: 0.3, ease: "power3.out" }, 31.31); tl.to("#o-title .in", { opacity: 0, duration: 0.2 }, 33.2);
+      pop("#o-name", 33.42, 6.88); pop("#o-height", 36.67, 3.6); pop("#o-ten", 58.72, 4.37); pop("#o-speech", 63.09, 2.81);
+      pop("#o-phones", 84.57, 1.86); pop("#o-radio", 86.43, 3.99); pop("#o-micro", 90.42, 6.06); pop("#o-grade", 96.7, 3.36);
+      pop("#o-quiz", 106.9, 4.2); pop("#o-score", 111.1, 2.96); pop("#o-seattle", 175.23, 7.11); pop("#o-tag", 211.2, 3.97);
+      pop("#o-spare", 241.85, 3.2); pop("#o-nothing", 422.07, 1.28);
+      tl.fromTo("#o-btc .in", { x: 80, opacity: 0 }, { x: 0, opacity: 1, duration: 0.3, ease: "power3.out" }, 141.91);
+      tl.fromTo("#o-btc .ans", { opacity: 0, x: -30 }, { opacity: 1, x: 0, duration: 0.25 }, 146.6);
+      tl.to("#o-btc .in", { opacity: 0, duration: 0.2 }, 152.42);
+      tl.fromTo("#o-bag .bi", { scale: 0.5, opacity: 0, transformOrigin: "50% 50%" }, { scale: 1, opacity: 1, duration: 0.25, stagger: 0.5, ease: "back.out(2)" }, 208.9);
+      tl.to("#o-bag .in", { opacity: 0, duration: 0.2 }, 210.36);
+      [["#o-cave", 216.48, 3.37], ["#o-hall", 219.85, 3.07]].forEach(([s, t, d]) => { tl.fromTo(s + " .in", { opacity: 0 }, { opacity: 1, duration: 0.15 }, t); tl.to(s + " .in", { opacity: 0, duration: 0.15 }, t + d - 0.16); });
+      tl.fromTo("#o-cave .wv", { opacity: 0.2 }, { opacity: 1, duration: 0.35, yoyo: true, repeat: 7, ease: "sine.inOut" }, 216.6);
+      tl.fromTo("#o-dream .in", { scale: 0.7, opacity: 0, transformOrigin: "100% 0%" }, { scale: 1, opacity: 1, duration: 0.3, ease: "back.out(2)" }, 257.97); tl.to("#o-dream .in", { opacity: 0, duration: 0.2 }, 260.75);
+      tl.fromTo("#o-ws .in", { x: 80, opacity: 0 }, { x: 0, opacity: 1, duration: 0.3, ease: "power3.out" }, 271.38);
+      tl.fromTo("#o-ws .yr", { opacity: 0 }, { opacity: 1, duration: 0.25 }, 275.64); tl.to("#o-ws .in", { opacity: 0, duration: 0.2 }, 278.82);
+      tl.fromTo("#o-pred .in", { x: 80, opacity: 0 }, { x: 0, opacity: 1, duration: 0.3, ease: "power3.out" }, 286.0);
+      tl.fromTo("#o-pred .pl", { opacity: 0, x: -30 }, { opacity: 1, x: 0, duration: 0.25, stagger: 1.5, ease: "power2.out" }, 286.3);
+      [[".t1", 297.6], [".t2", 300.8], [".t3", 306.9]].forEach(([c, t]) => tl.fromTo("#o-pred " + c, { scale: 0, opacity: 0, transformOrigin: "50% 60%" }, { scale: 1, opacity: 1, duration: 0.3, ease: "back.out(3)" }, t));
+      tl.to("#o-pred .in", { opacity: 0, duration: 0.2 }, 311.85);
+      pop("#o-fact", 308.54, 3.53);
+      tl.fromTo("#o-truth .in", { x: 80, opacity: 0 }, { x: 0, opacity: 1, duration: 0.3, ease: "power3.out" }, 333.6);
+      [334.62, 336.01, 338.38, 340.96, 344.33, 348.77].forEach((t, i) => tl.fromTo(`#o-truth .tr:nth-of-type(${i + 1})`, { opacity: 0, x: -30 }, { opacity: 1, x: 0, duration: 0.25 }, t));
+      tl.to("#o-truth .in", { opacity: 0, duration: 0.2 }, 350.95);
+      tl.fromTo("#o-white", { opacity: 0 }, { opacity: 1, duration: 2.6, ease: "power2.in" }, 401.2);
+      tl.to("#o-white", { opacity: 0, duration: 0.6, ease: "power2.out" }, 404.7);
+      tl.fromTo("#o-2026 .in", { scale: 1.8, opacity: 0, transformOrigin: "50% 50%" }, { scale: 1, opacity: 1, duration: 0.3, ease: "back.out(2)" }, 405.3); tl.to("#o-2026 .in", { opacity: 0, duration: 0.2 }, 407.9);
+      tl.fromTo("#o-note .in", { y: 900 }, { y: 0, duration: 0.45, ease: "power3.out" }, 432.2);
+      tl.fromTo("#o-note .nl", { opacity: 0 }, { opacity: 1, duration: 0.3, stagger: 1.4 }, 432.5);
+      tl.set("#o-note .last", { opacity: 0 }, 432.4);
+      tl.fromTo("#o-note .last", { opacity: 0, scale: 0.9, transformOrigin: "0% 50%" }, { opacity: 1, scale: 1, duration: 0.6, ease: "power2.out" }, 440.35);
+      tl.fromTo("#o-note .last", { textShadow: "0 0 0px #E8B04A" }, { textShadow: "0 0 26px #E8B04A", duration: 0.6, yoyo: true, repeat: 5 }, 441.0);
+      tl.to("#o-note .in", { y: 900, duration: 0.35, ease: "power2.in" }, 445.7);
+      tl.fromTo("#o-map .mi", { scale: 0.5, opacity: 0, transformOrigin: "50% 50%" }, { scale: 1, opacity: 1, duration: 0.25, stagger: 0.9, ease: "back.out(2)" }, 449.5);
+      tl.to("#o-map .in", { opacity: 0, duration: 0.2 }, 456.05);
+      tl.fromTo("#o-phone .in", { y: 700 }, { y: 0, duration: 0.3, ease: "power3.out" }, 460.34);
+      tl.fromTo("#o-phone .msg", { scale: 0.4, opacity: 0, transformOrigin: "0% 100%" }, { scale: 1, opacity: 1, duration: 0.3, ease: "back.out(2.5)" }, 462.4);
+      tl.to("#o-phone .in", { y: 700, duration: 0.25, ease: "power2.in" }, 464.5);
+      tl.fromTo("#o-end .big", { y: 50, opacity: 0 }, { y: 0, opacity: 1, duration: 0.35, ease: "power3.out" }, 465.0);
+      tl.fromTo("#o-end .cm", { scale: 0.5, opacity: 0, transformOrigin: "0% 50%" }, { scale: 1, opacity: 1, duration: 0.3, ease: "back.out(2)" }, 470.5);
+      tl.fromTo("#o-end .sub", { scale: 0.5, opacity: 0, transformOrigin: "0% 50%" }, { scale: 1, opacity: 1, duration: 0.3, ease: "back.out(2.5)" }, 472.2);
+      tl.to("#o-end .sub", { scale: 1.08, duration: 0.3, yoyo: true, repeat: 7, ease: "sine.inOut" }, 473.0);
+
+      tl.set({}, {}, 477.3);
+      window.__timelines["main"] = tl;
+    </script>
+  </body>
+</html>

@@ -1,0 +1,81 @@
+[Script Info]
+ScriptType: v4.00+
+PlayResX: 1080
+PlayResY: 1920
+WrapStyle: 0
+ScaledBorderAndShadow: yes
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: Cap,Segoe UI Black,92,&H00E7F1F6,&H00E7F1F6,&H005E2F1F,&H001F1A1B,0,0,0,0,100,100,1,0,1,9,5,5,60,60,0,1
+Style: Hook,Segoe UI Black,80,&H00E7F1F6,&H00E7F1F6,&H005E2F1F,&H001F1A1B,0,0,0,0,100,100,0,0,1,8,5,8,70,70,260,1
+Style: End,Segoe UI Black,58,&H00E7F1F6,&H00E7F1F6,&H004AB0E8,&H005E2F1F,0,0,0,0,100,100,1,0,3,18,0,2,80,80,260,1
+
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Dialogue: 2,0:00:00.05,0:00:02.60,Hook,,0,0,0,,{\fad(80,200)\fscx88\fscy88\t(0,140,\fscx100\fscy100)}{\c&H4AB0E8&}What if you could solve your\N{\c&HE7F1F6&}professor's 30-year problem in 9 seconds?
+Dialogue: 1,0:00:00.62,0:00:00.82,Cap,,0,0,0,,{\pos(540,1310)}{\fscx90\fscy90\t(0,100,\fscx100\fscy100)}{\c&H4AB0E8&}you {\c&HE7F1F6&}go {\c&HE7F1F6&}to
+Dialogue: 1,0:00:00.82,0:00:00.94,Cap,,0,0,0,,{\pos(540,1310)}{\c&HE7F1F6&}you {\c&H4AB0E8&}go {\c&HE7F1F6&}to
+Dialogue: 1,0:00:00.94,0:00:01.04,Cap,,0,0,0,,{\pos(540,1310)}{\c&HE7F1F6&}you {\c&HE7F1F6&}go {\c&H4AB0E8&}to
+Dialogue: 1,0:00:01.02,0:00:02.28,Cap,,0,0,0,,{\pos(540,1310)}{\fscx90\fscy90\t(0,100,\fscx100\fscy100)}{\c&H4AB0E8&}class.
+Dialogue: 1,0:00:02.26,0:00:02.30,Cap,,0,0,0,,{\pos(540,1310)}{\fscx90\fscy90\t(0,100,\fscx100\fscy100)}{\c&H4AB0E8&}Professor {\c&HE7F1F6&}Hart {\c&HE7F1F6&}has
+Dialogue: 1,0:00:02.30,0:00:02.56,Cap,,0,0,0,,{\pos(540,1310)}{\c&HE7F1F6&}Professor {\c&H4AB0E8&}Hart {\c&HE7F1F6&}has
+Dialogue: 1,0:00:02.56,0:00:02.76,Cap,,0,0,0,,{\pos(540,1310)}{\c&HE7F1F6&}Professor {\c&HE7F1F6&}Hart {\c&H4AB0E8&}has
+Dialogue: 1,0:00:02.74,0:00:02.94,Cap,,0,0,0,,{\pos(540,1310)}{\fscx90\fscy90\t(0,100,\fscx100\fscy100)}{\c&H4AB0E8&}a {\c&HE7F1F6&}problem {\c&HE7F1F6&}in
+Dialogue: 1,0:00:02.94,0:00:03.22,Cap,,0,0,0,,{\pos(540,1310)}{\c&HE7F1F6&}a {\c&H4AB0E8&}problem {\c&HE7F1F6&}in
+Dialogue: 1,0:00:03.22,0:00:03.40,Cap,,0,0,0,,{\pos(540,1310)}{\c&HE7F1F6&}a {\c&HE7F1F6&}problem {\c&H4AB0E8&}in
+Dialogue: 1,0:00:03.38,0:00:03.52,Cap,,0,0,0,,{\pos(540,1310)}{\fscx90\fscy90\t(0,100,\fscx100\fscy100)}{\c&H4AB0E8&}the {\c&HE7F1F6&}corner {\c&HE7F1F6&}of
+Dialogue: 1,0:00:03.52,0:00:03.76,Cap,,0,0,0,,{\pos(540,1310)}{\c&HE7F1F6&}the {\c&H4AB0E8&}corner {\c&HE7F1F6&}of
+Dialogue: 1,0:00:03.76,0:00:03.90,Cap,,0,0,0,,{\pos(540,1310)}{\c&HE7F1F6&}the {\c&HE7F1F6&}corner {\c&H4AB0E8&}of
+Dialogue: 1,0:00:03.88,0:00:04.04,Cap,,0,0,0,,{\pos(540,1310)}{\fscx90\fscy90\t(0,100,\fscx100\fscy100)}{\c&H4AB0E8&}the {\c&HE7F1F6&}whiteboard.
+Dialogue: 1,0:00:04.04,0:00:04.88,Cap,,0,0,0,,{\pos(540,1310)}{\c&HE7F1F6&}the {\c&H4AB0E8&}whiteboard.
+Dialogue: 1,0:00:04.86,0:00:05.10,Cap,,0,0,0,,{\pos(540,1310)}{\fscx90\fscy90\t(0,100,\fscx100\fscy100)}{\c&H4AB0E8&}It's {\c&HE7F1F6&}been {\c&HE7F1F6&}there
+Dialogue: 1,0:00:05.10,0:00:05.24,Cap,,0,0,0,,{\pos(540,1310)}{\c&HE7F1F6&}It's {\c&H4AB0E8&}been {\c&HE7F1F6&}there
+Dialogue: 1,0:00:05.24,0:00:05.36,Cap,,0,0,0,,{\pos(540,1310)}{\c&HE7F1F6&}It's {\c&HE7F1F6&}been {\c&H4AB0E8&}there
+Dialogue: 1,0:00:05.34,0:00:05.60,Cap,,0,0,0,,{\pos(540,1310)}{\fscx90\fscy90\t(0,100,\fscx100\fscy100)}{\c&H4AB0E8&}for {\c&H4AB0E8&}thirty {\c&HE7F1F6&}years.
+Dialogue: 1,0:00:05.60,0:00:05.94,Cap,,0,0,0,,{\pos(540,1310)}{\c&HE7F1F6&}for {\c&H4AB0E8&}thirty {\c&HE7F1F6&}years.
+Dialogue: 1,0:00:05.94,0:00:06.92,Cap,,0,0,0,,{\pos(540,1310)}{\c&HE7F1F6&}for {\c&H4AB0E8&}thirty {\c&H4AB0E8&}years.
+Dialogue: 1,0:00:06.90,0:00:07.18,Cap,,0,0,0,,{\pos(540,1310)}{\fscx90\fscy90\t(0,100,\fscx100\fscy100)}{\c&H4AB0E8&}Nobody {\c&HE7F1F6&}touches {\c&HE7F1F6&}it.
+Dialogue: 1,0:00:07.18,0:00:07.52,Cap,,0,0,0,,{\pos(540,1310)}{\c&HE7F1F6&}Nobody {\c&H4AB0E8&}touches {\c&HE7F1F6&}it.
+Dialogue: 1,0:00:07.52,0:00:08.12,Cap,,0,0,0,,{\pos(540,1310)}{\c&HE7F1F6&}Nobody {\c&HE7F1F6&}touches {\c&H4AB0E8&}it.
+Dialogue: 1,0:00:08.10,0:00:08.34,Cap,,0,0,0,,{\pos(540,1310)}{\fscx90\fscy90\t(0,100,\fscx100\fscy100)}{\c&H4AB0E8&}It's {\c&HE7F1F6&}basically {\c&HE7F1F6&}furniture.
+Dialogue: 1,0:00:08.34,0:00:08.74,Cap,,0,0,0,,{\pos(540,1310)}{\c&HE7F1F6&}It's {\c&H4AB0E8&}basically {\c&HE7F1F6&}furniture.
+Dialogue: 1,0:00:08.74,0:00:09.76,Cap,,0,0,0,,{\pos(540,1310)}{\c&HE7F1F6&}It's {\c&HE7F1F6&}basically {\c&H4AB0E8&}furniture.
+Dialogue: 1,0:00:09.74,0:00:10.00,Cap,,0,0,0,,{\pos(540,1310)}{\fscx90\fscy90\t(0,100,\fscx100\fscy100)}{\c&H4AB0E8&}You {\c&HE7F1F6&}solve {\c&HE7F1F6&}it
+Dialogue: 1,0:00:10.00,0:00:10.22,Cap,,0,0,0,,{\pos(540,1310)}{\c&HE7F1F6&}You {\c&H4AB0E8&}solve {\c&HE7F1F6&}it
+Dialogue: 1,0:00:10.22,0:00:10.38,Cap,,0,0,0,,{\pos(540,1310)}{\c&HE7F1F6&}You {\c&HE7F1F6&}solve {\c&H4AB0E8&}it
+Dialogue: 1,0:00:10.36,0:00:10.64,Cap,,0,0,0,,{\pos(540,1310)}{\fscx90\fscy90\t(0,100,\fscx100\fscy100)}{\c&H4AB0E8&}in {\c&H4AB0E8&}nine {\c&HE7F1F6&}seconds.
+Dialogue: 1,0:00:10.64,0:00:10.94,Cap,,0,0,0,,{\pos(540,1310)}{\c&HE7F1F6&}in {\c&H4AB0E8&}nine {\c&HE7F1F6&}seconds.
+Dialogue: 1,0:00:10.94,0:00:11.76,Cap,,0,0,0,,{\pos(540,1310)}{\c&HE7F1F6&}in {\c&H4AB0E8&}nine {\c&H4AB0E8&}seconds.
+Dialogue: 1,0:00:11.74,0:00:12.16,Cap,,0,0,0,,{\pos(540,1310)}{\fscx90\fscy90\t(0,100,\fscx100\fscy100)}{\c&H4AB0E8&}Professor {\c&HE7F1F6&}Hart {\c&HE7F1F6&}drops
+Dialogue: 1,0:00:12.16,0:00:12.54,Cap,,0,0,0,,{\pos(540,1310)}{\c&HE7F1F6&}Professor {\c&H4AB0E8&}Hart {\c&HE7F1F6&}drops
+Dialogue: 1,0:00:12.54,0:00:12.84,Cap,,0,0,0,,{\pos(540,1310)}{\c&HE7F1F6&}Professor {\c&HE7F1F6&}Hart {\c&H4AB0E8&}drops
+Dialogue: 1,0:00:12.82,0:00:13.04,Cap,,0,0,0,,{\pos(540,1310)}{\fscx90\fscy90\t(0,100,\fscx100\fscy100)}{\c&H4AB0E8&}his {\c&HE7F1F6&}marker.
+Dialogue: 1,0:00:13.04,0:00:13.90,Cap,,0,0,0,,{\pos(540,1310)}{\c&HE7F1F6&}his {\c&H4AB0E8&}marker.
+Dialogue: 1,0:00:13.88,0:00:14.10,Cap,,0,0,0,,{\pos(540,1310)}{\fscx90\fscy90\t(0,100,\fscx100\fscy100)}{\c&H4AB0E8&}Then {\c&HE7F1F6&}he {\c&HE7F1F6&}sits
+Dialogue: 1,0:00:14.10,0:00:14.42,Cap,,0,0,0,,{\pos(540,1310)}{\c&HE7F1F6&}Then {\c&H4AB0E8&}he {\c&HE7F1F6&}sits
+Dialogue: 1,0:00:14.42,0:00:14.56,Cap,,0,0,0,,{\pos(540,1310)}{\c&HE7F1F6&}Then {\c&HE7F1F6&}he {\c&H4AB0E8&}sits
+Dialogue: 1,0:00:14.54,0:00:14.84,Cap,,0,0,0,,{\pos(540,1310)}{\fscx90\fscy90\t(0,100,\fscx100\fscy100)}{\c&H4AB0E8&}down {\c&HE7F1F6&}on {\c&HE7F1F6&}the
+Dialogue: 1,0:00:14.84,0:00:14.96,Cap,,0,0,0,,{\pos(540,1310)}{\c&HE7F1F6&}down {\c&H4AB0E8&}on {\c&HE7F1F6&}the
+Dialogue: 1,0:00:14.96,0:00:15.04,Cap,,0,0,0,,{\pos(540,1310)}{\c&HE7F1F6&}down {\c&HE7F1F6&}on {\c&H4AB0E8&}the
+Dialogue: 1,0:00:15.02,0:00:15.94,Cap,,0,0,0,,{\pos(540,1310)}{\fscx90\fscy90\t(0,100,\fscx100\fscy100)}{\c&H4AB0E8&}floor.
+Dialogue: 1,0:00:15.92,0:00:16.06,Cap,,0,0,0,,{\pos(540,1310)}{\fscx90\fscy90\t(0,100,\fscx100\fscy100)}{\c&H4AB0E8&}Then {\c&HE7F1F6&}he {\c&HE7F1F6&}asks
+Dialogue: 1,0:00:16.06,0:00:16.20,Cap,,0,0,0,,{\pos(540,1310)}{\c&HE7F1F6&}Then {\c&H4AB0E8&}he {\c&HE7F1F6&}asks
+Dialogue: 1,0:00:16.20,0:00:16.34,Cap,,0,0,0,,{\pos(540,1310)}{\c&HE7F1F6&}Then {\c&HE7F1F6&}he {\c&H4AB0E8&}asks
+Dialogue: 1,0:00:16.32,0:00:16.58,Cap,,0,0,0,,{\pos(540,1310)}{\fscx90\fscy90\t(0,100,\fscx100\fscy100)}{\c&H4AB0E8&}if {\c&HE7F1F6&}you'd {\c&HE7F1F6&}like
+Dialogue: 1,0:00:16.58,0:00:16.76,Cap,,0,0,0,,{\pos(540,1310)}{\c&HE7F1F6&}if {\c&H4AB0E8&}you'd {\c&HE7F1F6&}like
+Dialogue: 1,0:00:16.76,0:00:16.86,Cap,,0,0,0,,{\pos(540,1310)}{\c&HE7F1F6&}if {\c&HE7F1F6&}you'd {\c&H4AB0E8&}like
+Dialogue: 1,0:00:16.84,0:00:17.04,Cap,,0,0,0,,{\pos(540,1310)}{\fscx90\fscy90\t(0,100,\fscx100\fscy100)}{\c&H4AB0E8&}his {\c&H4AB0E8&}job.
+Dialogue: 1,0:00:17.04,0:00:17.88,Cap,,0,0,0,,{\pos(540,1310)}{\c&HE7F1F6&}his {\c&H4AB0E8&}job.
+Dialogue: 1,0:00:17.86,0:00:18.06,Cap,,0,0,0,,{\pos(540,1310)}{\fscx90\fscy90\t(0,100,\fscx100\fscy100)}{\c&H4AB0E8&}You {\c&HE7F1F6&}say {\c&HE7F1F6&}no
+Dialogue: 1,0:00:18.06,0:00:18.24,Cap,,0,0,0,,{\pos(540,1310)}{\c&HE7F1F6&}You {\c&H4AB0E8&}say {\c&HE7F1F6&}no
+Dialogue: 1,0:00:18.24,0:00:18.38,Cap,,0,0,0,,{\pos(540,1310)}{\c&HE7F1F6&}You {\c&HE7F1F6&}say {\c&H4AB0E8&}no
+Dialogue: 1,0:00:18.36,0:00:19.14,Cap,,0,0,0,,{\pos(540,1310)}{\fscx90\fscy90\t(0,100,\fscx100\fscy100)}{\c&H4AB0E8&}thanks.
+Dialogue: 1,0:00:19.12,0:00:19.24,Cap,,0,0,0,,{\pos(540,1310)}{\fscx90\fscy90\t(0,100,\fscx100\fscy100)}{\c&H4AB0E8&}You {\c&HE7F1F6&}have {\c&HE7F1F6&}a
+Dialogue: 1,0:00:19.24,0:00:19.36,Cap,,0,0,0,,{\pos(540,1310)}{\c&HE7F1F6&}You {\c&H4AB0E8&}have {\c&HE7F1F6&}a
+Dialogue: 1,0:00:19.36,0:00:19.46,Cap,,0,0,0,,{\pos(540,1310)}{\c&HE7F1F6&}You {\c&HE7F1F6&}have {\c&H4AB0E8&}a
+Dialogue: 1,0:00:19.44,0:00:19.72,Cap,,0,0,0,,{\pos(540,1310)}{\fscx90\fscy90\t(0,100,\fscx100\fscy100)}{\c&H4AB0E8&}lot {\c&HE7F1F6&}to {\c&HE7F1F6&}do
+Dialogue: 1,0:00:19.72,0:00:19.92,Cap,,0,0,0,,{\pos(540,1310)}{\c&HE7F1F6&}lot {\c&H4AB0E8&}to {\c&HE7F1F6&}do
+Dialogue: 1,0:00:19.92,0:00:20.06,Cap,,0,0,0,,{\pos(540,1310)}{\c&HE7F1F6&}lot {\c&HE7F1F6&}to {\c&H4AB0E8&}do
+Dialogue: 1,0:00:20.04,0:00:20.70,Cap,,0,0,0,,{\pos(540,1310)}{\fscx90\fscy90\t(0,100,\fscx100\fscy100)}{\c&H4AB0E8&}today.
+Dialogue: 3,0:00:19.05,0:00:21.05,End,,0,0,0,,{\fad(150,0)}FULL STORY ON THE CHANNEL
