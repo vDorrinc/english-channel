@@ -19,13 +19,13 @@ Add `-Media` to also build `Downloads\EnglishChannel_media.zip`, then drag it in
 ## On the NEW PC
 1. Install: Git, Node.js LTS, FFmpeg, Python 3, Claude desktop app.
    ```powershell
-   winget install Git.Git OpenJS.NodeJS.LTS Gyan.FFmpeg Python.Python.3.12 GitHub.cli
+   winget install Git.Git OpenJS.NodeJS.LTS Gyan.FFmpeg Python.Python.3.12
    ```
-2. Sign in to GitHub: `gh auth login`
-3. Clone to the SAME path (Claude's memory is tied to it):
+2. Clone to the SAME path (Claude's memory is tied to it). A GitHub sign-in window opens the first time:
    ```powershell
-   gh repo clone english-channel "C:\English Channel"
+   git clone https://github.com/<your-username>/english-channel.git "C:\English Channel"
    ```
+3. (skip)
 4. Download `EnglishChannel_media.zip` from Google Drive into `Downloads`.
 5. Run:
    ```powershell
