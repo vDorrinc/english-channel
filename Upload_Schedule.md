@@ -107,10 +107,10 @@ Shob gulo Studio te **Scheduled**, 5:00 PM ET e (= 22:00 GMT, Bangladesh e porer
 |---|---|---|---|
 | Fri 4 Dec | LONG: What If You Went Back 10 Years to Stop Your Dad From Leaving? (title, description, 15 tags, thumbnail, EN subtitles) | 7eN5lywFT3k | — |
 | Sat 5 Dec | You Went Back 20,000 Years and Were the Least Useful Person Alive | V7dl4HhARH0 | ✅ Video 03 |
-| Mon 7 Dec | He Called the Final Score of Game 7 Before It Started | rCxeTD5RFZ4 | ⏳ Video 02 (public hole, 5 Dec) |
-| Wed 9 Dec | A 9-Year-Old Begged His Dad to Buy Bitcoin in 2016 | lXDKUfn97iY | ⏳ Video 02 |
+| Mon 7 Dec | He Called the Final Score of Game 7 Before It Started | rCxeTD5RFZ4 | ✅ Video 02 |
+| Wed 9 Dec | A 9-Year-Old Begged His Dad to Buy Bitcoin in 2016 | lXDKUfn97iY | ✅ Video 02 |
 | Sat 12 Dec | Why an 8-Year-Old Slapped the Food Out of His Hand 20,000 Years Ago | RAgtc--Z_nc | ✅ Video 03 |
-| Mon 14 Dec | Never Tell a 4th Grade Class What You Want to Be | 09s20FqqHs8 | ⏳ Video 02 |
+| Mon 14 Dec | Never Tell a 4th Grade Class What You Want to Be | 09s20FqqHs8 | ✅ Video 02 |
 | Wed 16 Dec | A Phone at 9% vs a Saber-Toothed Cat | SIZJGrnCa24 | ✅ Video 03 |
 | Sun 13 Dec | He Solved His Professor's 30-Year Problem in 9 Seconds | z8Tru13cX-I | ⏳ Video 04 (public hole, 11 Dec) |
 | Thu 17 Dec | The Worst Part of Having Infinite IQ | m74FiR-D_CQ | ⏳ Video 04 |
@@ -122,8 +122,10 @@ Shob gulo Studio te **Scheduled**, 5:00 PM ET e (= 22:00 GMT, Bangladesh e porer
 - Video 02 public hole Studio shudhu public video-i "Related video" hishebe dite dey. Tai 5 Dec e V02 er 3 ta Short e V02 link kora hobe.
 - ✅ Video 02 end screen: Subscribe + Video 03 (last 20 s).
 - ✅ Playlist "Max's Story (Watch in Order)" (Public, oldest first): Video 03 → Video 02.
-- ⏳ Pinned comment "What's the first thing you'd change? 👇": video public na hole comment kora jay na, tai 5 Dec e korte hobe.
+- ✅ Pinned comment "What's the first thing you'd change? 👇" Video 02 e post + pin kora hoyeche (5 Dec).
 - ✅ Shorts cover: 9 ta Short e notun cover (boro white + yellow text, Max er chobi, red circle). Files: `studio\episodes\shorts\covers\`.
 - ✅ Long thumbnail redesign (3 Dec): Video 04 → "GONE AT / MIDNIGHT" (`video04\renders\Video04_Thumbnail.jpg`, purono ta `_old.jpg`), Video 03 → "SABER-TOOTH / BEHIND YOU" (`video03\renders\Video03_Thumbnail_v2.jpg`). Video 02 er "HE LEAVES TONIGHT" rakha hoyeche.
+- ✅ 5 Dec: purono 2024 motivational Short (HOZx1YvbLZ8) Private kora hoyeche.
+- ✅ 5 Dec: Video 03 thumbnail A/B test chalu (Studio → A/B Testing → Thumbnail only). 1) "SABER-TOOTH BEHIND YOU" 2) "41% BATTERY" + mammoth (`Video03_Thumb_B_mammoth.jpg`) 3) "DON'T LOOK DOWN" + dire wolves (`Video03_Thumb_C_wolves.jpg`). Shuru te: 261 impression, CTR 1.9%, avg 1:45. ⏳ ~2 shoptah por result dekhe winner thumbnail er style porer video gulote use korbo.
 - ⏳ 15 Dec er por: V05 er pinned comment "You can see every lie for 24 hours. Who are you scared to ask? 👇" + end screen.
 - ⏳ 11 Dec er por: V04 er 3 ta Short e "Related video" = Video 04. Pinned comment o tokhon.
