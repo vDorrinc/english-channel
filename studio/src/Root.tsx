@@ -8,7 +8,7 @@ import { V05Loader, V05Sheet, V05Thumb, V05, V05_SHOT_COUNT } from "./episodes/v
 import { NoraSheet } from "./episodes/v06/Sheet";
 import { V06Loader, V06Sheet, V06Thumb, V06, V06_SHOT_COUNT } from "./episodes/v06/Episode";
 import { V09Sheet, V09_SHEET_FRAMES } from "./episodes/v09/Sheet";
-import { V09Loader, V09ShotSheet, V09Thumb, V09, V09_SHOT_COUNT } from "./episodes/v09/Episode";
+import { V09Loader, V09ShotSheet, V09Thumb, V09Thumb2, V09, V09_SHOT_COUNT } from "./episodes/v09/Episode";
 
 /** All channel compositions are 1920×1080 @ 30 fps unless an episode says otherwise. */
 export const RemotionRoot: React.FC = () => (
@@ -28,6 +28,7 @@ export const RemotionRoot: React.FC = () => (
     <Composition id="V09" component={V09Loader} durationInFrames={Math.round(V09.fps * V09.seconds)} fps={V09.fps} width={V09.width} height={V09.height} />
     <Composition id="V09Clean" component={V09Loader} defaultProps={{ clean: true }} durationInFrames={Math.round(V09.fps * V09.seconds)} fps={V09.fps} width={V09.width} height={V09.height} />
     <Composition id="V09Thumb" component={V09Thumb} durationInFrames={1} fps={30} width={1920} height={1080} />
+    <Composition id="V09Thumb2" component={V09Thumb2} durationInFrames={1} fps={30} width={1920} height={1080} defaultProps={{ cam: [[-0.45, 1.5, 0.7], [0.25, 1.32, -0.5], 30] }} />
     <Composition id="V09ShotSheet" component={V09ShotSheet} durationInFrames={V09_SHOT_COUNT} fps={30} width={1920} height={1080} />
     <Composition id="V09Sheet" component={V09Sheet} durationInFrames={V09_SHEET_FRAMES} fps={30} width={1920} height={1080} />
     <Composition id="ShortCover" component={ShortCover as any} durationInFrames={1} fps={30} width={1080} height={1920} defaultProps={{ top: "TOP", bottom: "BOTTOM" }} />

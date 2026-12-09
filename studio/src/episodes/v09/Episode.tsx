@@ -19,7 +19,7 @@ import { animate } from "../v04/anim";
 import type { Rig } from "../v04/people";
 import { Letterbox, Vignette, Flash } from "../v04/overlays";
 import { MemoryTint } from "../v06/overlays";
-import { SHOTS, CUTS, THUMB_GP, THUMB_BABY, type ActorSpec, type ShotDef } from "./shots";
+import { SHOTS, CUTS, THUMB_GP, THUMB_BABY, THUMB2, type ActorSpec, type ShotDef } from "./shots";
 import { AmberHud, InsideTag } from "./overlays";
 
 export const V09 = { fps: 30, seconds: CUTS[CUTS.length - 1], width: 1920, height: 1080 };
@@ -148,6 +148,23 @@ export const V09Thumb: React.FC = () => {
         SAME <span style={{ color: "#E8B04A" }}>PERSON?</span>
       </div>
       {lab(0, "AGE 79", "#F6F1E7")}{lab(960, "AGE 0", "#E8B04A")}
+    </AbsoluteFill>
+  );
+};
+
+/** YouTube thumbnail v2 (9 Dec): one night frame, Grandpa cradling Baby Max, ghost MAX behind, "HE'S ME". */
+export type V09Thumb2Props = { cam: [[number, number, number], [number, number, number], number]; gpFace?: string; ghost?: { x: number; z: number; yaw: number; y?: number }; eve?: boolean; babyY?: number; textX?: number; textY?: number; size?: number };
+export const V09Thumb2: React.FC<V09Thumb2Props> = (p) => {
+  loadBrandFonts();
+  const ink = "#1B1A1F";
+  const outline = { WebkitTextStroke: `18px ${ink}`, paintOrder: "stroke fill", textShadow: `12px 12px 0 ${ink}` } as React.CSSProperties;
+  const def = useMemo(() => THUMB2({ cam: p.cam, gpFace: p.gpFace, ghost: p.ghost, eve: p.eve, babyY: p.babyY }), [JSON.stringify(p)]);
+  return (
+    <AbsoluteFill style={{ background: "#05070d" }}>
+      <ShotView idx={-1} t={0.6} def={def} />
+      <div style={{ position: "absolute", left: p.textX ?? 70, top: p.textY ?? 50, font: `400 ${p.size ?? 230}px 'Archivo Black'`, lineHeight: 1, color: "#F6F1E7", ...outline }}>
+        HE'S <span style={{ color: "#E8B04A" }}>ME</span>
+      </div>
     </AbsoluteFill>
   );
 };

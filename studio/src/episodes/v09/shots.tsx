@@ -514,3 +514,16 @@ export const THUMB_BABY: ShotDef = {
   set: "hospital", light: L.hosp, focus: [0.2, 0.8, -1], shadow: 2, macro: true, cam: S([0.2, 1.5, -0.8], babyCam(), 24),
   actors: [BABY(CART, babyLie([[0, "shock"]]))],
 };
+
+/** thumbnail v2 (9 Dec, CTR fix): one frame, night nursery. Grandpa Max cradles Baby Max with a knowing smile;
+ *  the ghost MAX (19) stands right behind the baby, shocked. Text "HE'S ME" is added in V09Thumb2. */
+export const THUMB2 = (v: { cam: [V3, V3, number]; gpFace?: string; ghost?: At; eve?: boolean; babyY?: number; macro?: boolean }): ShotDef => ({
+  set: "nursery", light: v.eve ? L.nurseryEve : L.nurseryNight, focus: [0.2, 1.35, -0.5], shadow: 3, macro: v.macro ?? false,
+  cam: S(v.cam[0], v.cam[1], v.cam[2]),
+  actors: [
+    GP({ x: 0.2, z: -0.5, yaw: -0.45 }, { keys: [[0, "stand", { ...CRADLE, ...STOOP, h: [0.3, 0, 0] }]], face: [[0, v.gpFace ?? "smile"]] }),
+    BABY(held(0.2, -0.5, -0.45, v.babyY ?? 0.98), babyLie([[0, "shock"]])),
+    GHOST(v.ghost ?? { x: -0.55, z: -1.0, yaw: 0.5 }, { keys: [[0, "stand"]], face: [[0, "shock"]] }),
+  ],
+  update: (h) => { h.lamp && (h.lamp.intensity = 2.2); },
+});

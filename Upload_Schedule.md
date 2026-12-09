@@ -10,7 +10,7 @@
 | Fri 4 Dec | **LONG:** What If You Went Back 10 Years With All Your Memories? | `video02\renders\Video02_FINAL_captions_music_sfx.mp4` + thumbnail + srt | ready |
 | Sat 5 Dec | Short: least useful (Video 03) | `studio\episodes\shorts\v03_s1_least_useful.mp4` | ready |
 | Mon 7 Dec | Short: Game 7 (Video 02) | `studio\episodes\shorts\v02_s1_game7.mp4` | ready |
-| Tue 8 Dec | **LONG (extra, added 4 Dec):** Video 09: What If You Were Reborn as Your Own Grandchild With Every Memory? (vidIQ title score 99) | script ✅ 4 Dec (`Video09_Script_Reborn_As_Your_Grandchild.md`, 1,193 words ≈ 8.3 min) · VO file ✅ (`Video09_ElevenLabs_Voiceover.md`) · script + Grandpa approved ✅ · VO ✅ (8:03) · FINAL ✅ 4 Dec (`studio\episodes\video09\renders\Video09_FINAL.mp4`, QA pass -14 LUFS / -1.5 dBTP) · thumbnail ✅ (`Video09_Thumbnail.jpg`) · SRT ✅ (`Video09_EN.srt`) · SEO ✅ (`Video09_SEO_YouTube.md`) · **SCHEDULED ✅ 4 Dec** → Tue 8 Dec 5:00 PM ET (https://youtu.be/BJMweva3dLA), subtitles + end screen + playlist done · pinned comment ⏳ publish er pore |
+| Tue 8 Dec | **LONG (extra, added 4 Dec):** Video 09: What If You Were Reborn as Your Own Grandchild With Every Memory? (vidIQ title score 99) | script ✅ 4 Dec (`Video09_Script_Reborn_As_Your_Grandchild.md`, 1,193 words ≈ 8.3 min) · VO file ✅ (`Video09_ElevenLabs_Voiceover.md`) · script + Grandpa approved ✅ · VO ✅ (8:03) · FINAL ✅ 4 Dec (`studio\episodes\video09\renders\Video09_FINAL.mp4`, QA pass -14 LUFS / -1.5 dBTP) · thumbnail ✅ (`Video09_Thumbnail.jpg`) · SRT ✅ (`Video09_EN.srt`) · SEO ✅ (`Video09_SEO_YouTube.md`) · **SCHEDULED ✅ 4 Dec** → Tue 8 Dec 5:00 PM ET (https://youtu.be/BJMweva3dLA) · **9 Dec: title badlano hoyeche → "Reborn as Your Own Grandchild for 24 Hours"** (CTR 1.4%, ar Real Aside er 713K video er title er praay copy chilo) · notun thumbnail "HE'S ME" `Video09_Thumbnail_v2.jpg` ✅ upload 9 Dec (porer shonibar CTR check), subtitles + end screen + playlist done · pinned comment ⏳ publish er pore |
 | Wed 9 Dec | Short: Bitcoin (Video 02) | `studio\episodes\shorts\v02_s2_bitcoin.mp4` | ready |
 
 ## Week 2 (11–17 Dec 2026): notun rhythm shuru
@@ -31,7 +31,7 @@
 | Sat 19 Dec | Short: bank (Video 04) `studio\episodes\shorts\v04_s3_bank.mp4` | ✅ scheduled |
 | Sun 20 Dec | Short: Video 05 er Short #1 | Video 05 er por |
 | Mon 21 Dec | Short: Video 05 er Short #2 | Video 05 er por |
-| Tue 22 Dec | 🎄 **LONG (Christmas):** Video 07: What If You Could See What Everyone Secretly Wants for Christmas? (Dec 24 er Dad meeting, `Christmas_Video_Ideas.md`) | ✅ approved · script ~13 Dec, VO ~15 Dec |
+| Tue 22 Dec | 🎄 **LONG (Christmas):** Video 07: **You Can Read Everyone's Christmas Wish for 24 Hours** (Dec 24 er Dad meeting, `Christmas_Video_Ideas.md`) | script ✅ draft 9 Dec (`Video07_Script_Christmas_Wish.md`, 1,169 word ≈ 8:10, hook 76 STRONG) · VO file ✅ (`Video07_ElevenLabs_Voiceover.md`) · script + blue-stone lore **approved ✅ 9 Dec** · ⏳ VO ~15 Dec |
 | Wed 23 Dec | Short: Video 05 er Short #3 | Video 05 er por |
 | Thu 24 Dec | 🎄 Short: Video 07 (Christmas) er Short #1, Christmas Eve | Video 07 er por |
 
@@ -39,7 +39,7 @@
 | Din | Ki | Status |
 |---|---|---|
 | Fri 25 Dec | **LONG:** Video 08: halka topic (Christmas er din manush family r sathe) | script ~16 Dec, VO ~18 Dec |
-| Sat 26 · Sun 27 · Mon 28 | Shorts: Video 06 (toe · lecture · library) `studio\episodes\shorts\v06_s1_toe.mp4`, `v06_s2_lecture.mp4`, `v06_s3_library.mp4` | ✅ scheduled 4 Dec, 5:00 PM ET (toe https://youtube.com/shorts/o7FJYzDK-Ho · lecture https://youtube.com/shorts/SVAwhmJzNWE · library 28 Dec) · Related video = V06, 18 Dec er por |
+| Sat 26 · Sun 27 · Mon 28 | Shorts: Video 06 (toe · lecture · library) `studio\episodes\shorts\v06_s1_toe.mp4`, `v06_s2_lecture.mp4`, `v06_s3_library.mp4` | ✅ scheduled 4 Dec, 5:00 PM ET (toe https://youtube.com/shorts/o7FJYzDK-Ho · lecture https://youtube.com/shorts/SVAwhmJzNWE · library https://youtube.com/shorts/xKkIwLO7_1k) · cover ✅ 9 Dec · Related video = V06, 18 Dec er por |
 | Wed 30 · Thu 31 | Shorts: Video 07 theke | Video 07 er por |
 
 **Kaj er chap:** shoptahe 2 ta script + 2 ta VO + 2 ta render + 5 ta Short. Protita long video er VO publish er **~1 shoptah age** lagbe, jate render, QA ar thumbnail er somoy thake.
@@ -123,6 +123,7 @@ Shob gulo Studio te **Scheduled**, 5:00 PM ET e (= 22:00 GMT, Bangladesh e porer
 - ✅ Video 02 end screen: Subscribe + Video 03 (last 20 s).
 - ✅ Playlist "Max's Story (Watch in Order)" (Public, oldest first): Video 03 → Video 02.
 - ✅ Pinned comment "What's the first thing you'd change? 👇" Video 02 e post + pin kora hoyeche (5 Dec).
+- ✅ Shorts cover: V06 er 3 ta Short e o cover deya hoyeche (9 Dec): "SHE FELT MY TOE", "WHY IS SHE RED?", "SHE KNOWS IT'S YOU".
 - ✅ Shorts cover: 9 ta Short e notun cover (boro white + yellow text, Max er chobi, red circle). Files: `studio\episodes\shorts\covers\`.
 - ✅ Long thumbnail redesign (3 Dec): Video 04 → "GONE AT / MIDNIGHT" (`video04\renders\Video04_Thumbnail.jpg`, purono ta `_old.jpg`), Video 03 → "SABER-TOOTH / BEHIND YOU" (`video03\renders\Video03_Thumbnail_v2.jpg`). Video 02 er "HE LEAVES TONIGHT" rakha hoyeche.
 - ✅ 5 Dec: purono 2024 motivational Short (HOZx1YvbLZ8) Private kora hoyeche.

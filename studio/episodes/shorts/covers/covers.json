@@ -128,5 +128,44 @@
    "y": 1070,
    "r": 180
   }
+ },
+ "v06_s1_toe": {
+  "bg": "covers/v6_toe.png",
+  "cropX": 1420,
+  "cropY": 520,
+  "zoom": 1.35,
+  "bright": 1.15,
+  "top": "SHE FELT",
+  "bottom": "MY TOE",
+  "bottomSize": 200,
+  "textY": 1150,
+  "topSize": 140
+ },
+ "v06_s2_lecture": {
+  "bg": "covers/v6_lec.png",
+  "cropX": 700,
+  "cropY": 580,
+  "zoom": 1.5,
+  "top": "WHY IS",
+  "bottom": "SHE RED?",
+  "bottomSize": 175,
+  "textY": 1150,
+  "topSize": 140
+ },
+ "v06_s3_library": {
+  "bg": "covers/v6_lib.png",
+  "cropX": 1470,
+  "cropY": 550,
+  "zoom": 1.3,
+  "top": "SHE KNOWS",
+  "bottom": "IT'S YOU",
+  "topSize": 140,
+  "bottomSize": 190,
+  "circle": {
+   "x": 935,
+   "y": 1360,
+   "r": 185
+  },
+  "textY": 110
  }
 }
