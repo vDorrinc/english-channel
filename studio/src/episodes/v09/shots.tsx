@@ -521,7 +521,7 @@ export const THUMB2 = (v: { cam: [V3, V3, number]; gpFace?: string; ghost?: At; 
   set: "nursery", light: v.eve ? L.nurseryEve : L.nurseryNight, focus: [0.2, 1.35, -0.5], shadow: 3, macro: v.macro ?? false,
   cam: S(v.cam[0], v.cam[1], v.cam[2]),
   actors: [
-    GP({ x: 0.2, z: -0.5, yaw: -0.45 }, { keys: [[0, "stand", { ...CRADLE, ...STOOP, h: [0.3, 0, 0] }]], face: [[0, v.gpFace ?? "smile"]] }),
+    GP({ x: 0.2, z: -0.5, yaw: -0.45 }, { keys: [[0, "stand", { ...CRADLE, ...STOOP, h: [0.3, 0, 0] }]], face: [[0, (v.gpFace ?? "smile") as any]] }),
     BABY(held(0.2, -0.5, -0.45, v.babyY ?? 0.98), babyLie([[0, "shock"]])),
     GHOST(v.ghost ?? { x: -0.55, z: -1.0, yaw: 0.5 }, { keys: [[0, "stand"]], face: [[0, "shock"]] }),
   ],

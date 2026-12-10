@@ -9,6 +9,7 @@ import { NoraSheet } from "./episodes/v06/Sheet";
 import { V06Loader, V06Sheet, V06Thumb, V06, V06_SHOT_COUNT } from "./episodes/v06/Episode";
 import { V09Sheet, V09_SHEET_FRAMES } from "./episodes/v09/Sheet";
 import { V09Loader, V09ShotSheet, V09Thumb, V09Thumb2, V09, V09_SHOT_COUNT } from "./episodes/v09/Episode";
+import { V07Loader, V07ShotSheet, V07Thumb, V07, V07_SHOT_COUNT } from "./episodes/v07/Episode";
 
 /** All channel compositions are 1920×1080 @ 30 fps unless an episode says otherwise. */
 export const RemotionRoot: React.FC = () => (
@@ -30,6 +31,10 @@ export const RemotionRoot: React.FC = () => (
     <Composition id="V09Thumb" component={V09Thumb} durationInFrames={1} fps={30} width={1920} height={1080} />
     <Composition id="V09Thumb2" component={V09Thumb2} durationInFrames={1} fps={30} width={1920} height={1080} defaultProps={{ cam: [[-0.45, 1.5, 0.7], [0.25, 1.32, -0.5], 30] }} />
     <Composition id="V09ShotSheet" component={V09ShotSheet} durationInFrames={V09_SHOT_COUNT} fps={30} width={1920} height={1080} />
+    <Composition id="V07" component={V07Loader} durationInFrames={Math.round(V07.fps * V07.seconds)} fps={V07.fps} width={V07.width} height={V07.height} />
+    <Composition id="V07Clean" component={V07Loader} defaultProps={{ clean: true }} durationInFrames={Math.round(V07.fps * V07.seconds)} fps={V07.fps} width={V07.width} height={V07.height} />
+    <Composition id="V07Thumb" component={V07Thumb} durationInFrames={1} fps={30} width={1920} height={1080} />
+    <Composition id="V07ShotSheet" component={V07ShotSheet} durationInFrames={V07_SHOT_COUNT} fps={30} width={1920} height={1080} />
     <Composition id="V09Sheet" component={V09Sheet} durationInFrames={V09_SHEET_FRAMES} fps={30} width={1920} height={1080} />
     <Composition id="ShortCover" component={ShortCover as any} durationInFrames={1} fps={30} width={1080} height={1920} defaultProps={{ top: "TOP", bottom: "BOTTOM" }} />
     <Composition id="LongCover" component={LongCover as any} durationInFrames={1} fps={30} width={1920} height={1080} defaultProps={{ top: "TOP", bottom: "BOTTOM" }} />

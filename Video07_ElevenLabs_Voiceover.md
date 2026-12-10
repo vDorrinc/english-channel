@@ -20,7 +20,7 @@
 2. Ei video te **Mom, Dad, Nora, Tyler, Hart keu nije bole na**. Shob line narration (Max er second person e). Quote gulo narrator e pore.
 3. `<break time="…" />` tag shoho hubohu copy koro.
 4. Kono part bhalo na hole shudhu oi part ta "Regenerate" koro.
-5. Files rakhbe: `studio\episodesideo07udio\` folder e.
+5. Files rakhbe: `studio\episodes\video07\audio\` folder e.
 
 **Character:** ~6,319 (narration).
 
