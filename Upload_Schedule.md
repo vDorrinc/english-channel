@@ -128,5 +128,6 @@ Shob gulo Studio te **Scheduled**, 5:00 PM ET e (= 22:00 GMT, Bangladesh e porer
 - ✅ Long thumbnail redesign (3 Dec): Video 04 → "GONE AT / MIDNIGHT" (`video04\renders\Video04_Thumbnail.jpg`, purono ta `_old.jpg`), Video 03 → "SABER-TOOTH / BEHIND YOU" (`video03\renders\Video03_Thumbnail_v2.jpg`). Video 02 er "HE LEAVES TONIGHT" rakha hoyeche.
 - ✅ 5 Dec: purono 2024 motivational Short (HOZx1YvbLZ8) Private kora hoyeche.
 - ✅ 5 Dec: Video 03 thumbnail A/B test chalu (Studio → A/B Testing → Thumbnail only). 1) "SABER-TOOTH BEHIND YOU" 2) "41% BATTERY" + mammoth (`Video03_Thumb_B_mammoth.jpg`) 3) "DON'T LOOK DOWN" + dire wolves (`Video03_Thumb_C_wolves.jpg`). Shuru te: 261 impression, CTR 1.9%, avg 1:45. ⏳ ~2 shoptah por result dekhe winner thumbnail er style porer video gulote use korbo.
+- 📊 12 Dec weekly report: `Weekly_Report_2026-12-12.md`. Sobcheye boro fix: long thumbnail CTR 1.5–1.6% → V04 + V09 te thumbnail A/B test (premise dekhano), V05 thumbnail publish er age check.
 - ⏳ 15 Dec er por: V05 er pinned comment "You can see every lie for 24 hours. Who are you scared to ask? 👇" + end screen.
 - ⏳ 11 Dec er por: V04 er 3 ta Short e "Related video" = Video 04. Pinned comment o tokhon.

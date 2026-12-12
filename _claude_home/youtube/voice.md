@@ -1,21 +1,25 @@
-# voice.md: Maxed Out What If (@MaxedOutWhatIf)
+# voice.md: Amin's Hub (@AminsHub)
+
+Used by the yt-* skills (youtube-agent-skill pack). Live copy: `~/.claude/youtube/voice.md`; this repo copy is the source of truth.
 
 ## Who I am talking to
-One person: a 16-year-old in the US, UK or Canada, scrolling at night, who loves "what if" scenarios, time travel, survival and mystery stories, and will leave in 15 seconds if nothing happens.
+One Bangladeshi viewer, often a probashi (working abroad in Malaysia, the Gulf, UK) or their family back home. Watches on a phone and wants plain facts or a story that feels like their own life.
 
 ## How I actually talk
-Second-person story narration ("You wake up… You're Max. Nineteen."). Short sentences. Plain words a 13-year-old knows. One fact or joke, then a turn. Calm, warm young American male narrator (ElevenLabs voice "Aminmax", speed 0.90). Pauses for effect with `<break>` tags. A surprise roughly every minute, a big twist near the end, and a one-line stinger after the twist.
-
-Example lines: "It sniffs you. Decides you're not food. And walks away." / "Very dramatic. Very clear." / "You know how to charge a phone."
+Natural spoken Bangla (cholito), warm and direct, short sentences. Explainers: fact first, then why it matters to you. Cartoon stories (every Friday, playlist প্রবাসীর গল্প): narrator plus character voices, emotional but never melodramatic. Scripts follow youtube/script-writing-system.md (angle first, outline, fact-check, script, review).
 
 ## Words I never use
-"Unlock", "game-changer", "dive in", "let's get into it", "smash that like button", "in today's video", "without further ado". No swearing. No em dashes in narration. Numbers are written as words in voiceover scripts so ElevenLabs reads them right.
-
-## Words I do use
-"You're Max." / "Close enough." / "Then you hear it." / Ending CTA: "So, if you…, what would you…? Tell me in the comments. And subscribe, because…" (always ends on the next lore hook).
+Clickbait superlatives with nothing behind them (অবিশ্বাস্য, শকিং), fake urgency, English buzzwords where a plain Bangla word exists.
 
 ## What I will not claim
-Any science or history fact I have not checked (dates, scores and prices get verified first). No real brand logos, team jerseys or copyrighted characters on screen. No fake statistics.
+No numbers without a cited source. No personal legal, visa, medical or financial advice. Fiction is always labelled "কাল্পনিক গল্প". Never give a phone number; send people to the FB page https://www.facebook.com/meftahulofficial.
 
 ## My format
-8–10 minute animated 3D stories (Max, 19, glasses, navy bomber, light-blue hoodie, yellow "?" patch). No channel intro; the hook starts at 0:00. Brand colours navy #1F2F5E and amber #E8B04A. Ongoing lore: Dad (Danny Hale) in a gray jacket, the spiral stone that moves Max through time. Burned-in captions plus an .srt, YouTube Audio Library music (attribution not required) ducked under the voice.
+- Long-form 16:9: Mon + Thu explainers. Ask which of the 7 editing styles before every video.
+- Friday 2D cartoon story, 4–5 min, hook in the first 10 seconds.
+- AI voices (ElevenLabs), credited in the description. No on-camera host except the AI presenter style.
+- On-screen text and thumbnails in Li Ador Noirrit Bold.
+- Audio is voice-first: music 18–25 dB under the voice, very few SFX, −14 LUFS.
+
+## Note for the scoring tools
+hookscore.py and title.py match English words only. Bangla hooks and titles will score low on specificity, address and stakes even when they are good. Use their scores only for English text. For Bangla, read the panel as a checklist and judge by hand.
