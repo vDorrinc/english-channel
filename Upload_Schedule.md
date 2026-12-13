@@ -38,7 +38,7 @@
 ## Week 4 (25–31 Dec 2026)
 | Din | Ki | Status |
 |---|---|---|
-| Fri 25 Dec | **LONG:** Video 08: halka topic (Christmas er din manush family r sathe) | script ~16 Dec, VO ~18 Dec |
+| Fri 25 Dec | **LONG:** Video 08: **What If You Got Snowed In With Your Crush… and Your Mom?** (vidIQ 98, `Video08_Topic_Ideas.md`) | topic chosen 13 Dec (yt-viral + vidIQ) · ⏳ script ~16 Dec (~1,000 word) · VO ~18 Dec |
 | Sat 26 · Sun 27 · Mon 28 | Shorts: Video 06 (toe · lecture · library) `studio\episodes\shorts\v06_s1_toe.mp4`, `v06_s2_lecture.mp4`, `v06_s3_library.mp4` | ✅ scheduled 4 Dec, 5:00 PM ET (toe https://youtube.com/shorts/o7FJYzDK-Ho · lecture https://youtube.com/shorts/SVAwhmJzNWE · library https://youtube.com/shorts/xKkIwLO7_1k) · cover ✅ 9 Dec · Related video = V06, 18 Dec er por |
 | Wed 30 Dec | Short (V07): "A Kid Asked Santa for a Pony. His Real Wish Was Different." `v07_s2_pony.mp4` | ✅ scheduled 13 Dec (https://youtube.com/shorts/0dmIwqVGr3A), cover "NOT A PONY" |
 | Thu 31 Dec | Short (V07): "Her Wish Was 'Max Calls First.' He Was Standing 2 Feet Away." `v07_s3_calls.mp4` | ✅ scheduled 13 Dec (https://youtube.com/shorts/H4V_mzJpCLI), cover "HE'S RIGHT THERE" |
