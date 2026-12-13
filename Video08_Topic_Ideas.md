@@ -62,3 +62,30 @@
 - **Production:** all existing (living room + tree, kitchen, bedroom, street with snow; Max, Mom, Nora). Only new piece: snow level rising outside.
 - **Thumbnail idea:** Max between Nora and Mom on the sofa, snow up to the window. Text: **"MOM, NO"**.
 - **Script limit:** ~1,000 words (ElevenLabs credits until ~20 Dec).
+
+---
+
+## UPDATE 2 (13 Dec): crush topic dropped, final pick
+
+**Why:** the channel already has a crush video (V06, "What If Your Crush Could Feel Everything You Do?", Fri 18 Dec). Another crush video one week later would feel repetitive.
+
+**Checked instead (vidIQ):**
+| Keyword | Searches/mo | Competition | Growth | Note |
+|---|---|---|---|---|
+| everything your mom said came true | 16.5K | 38 | — | What1fy's video got 683K (7.2x its median), mostly from Suggested |
+| what if everything your mom said came true | 6.2K | 35 | **+98%** | rising |
+| what if everything you said came true | 19.7K | 49 | — | |
+| what if gravity doubled | 67K | 53 | +134% | audience 41% Pakistan, 9% India, so not our UK/US viewers → dropped |
+
+**Title scores (vidIQ):** **"What If Your Mom's Words Came True for 24 Hours?" 99** ✅ · "What If Everything Your Mom Said Came True on Christmas?" 96 · "Everything Your Mom Says Comes True for 24 Hours" 96.
+**Duplicate check (YouTube):** only 3 related videos: What1fy "What If Everything Your Mom Said Came True?" 682K · Blocky What Now 7.6K · Leo Limitless "…Mom's Words Came True Every Single Time?" 131. Not crowded, and no copy of our exact title.
+
+## ✅ FINAL pick for Video 08 (Fri 25 Dec)
+**Title:** What If Your Mom's Words Came True for 24 Hours? (48 chars, vidIQ 99)
+- **Lore fit (best of all options):** V07 ended with "This one's your mom's. Ask her why she stopped using it." On Christmas morning Mom holds the blue stone again, and for 24 hours everything she says comes true.
+- **Funny beats (universal mom sayings, UK + US):** "I could eat a horse" → a horse in the kitchen · "It's raining cats and dogs" → it is, literally · "Your room is a pigsty" → pigs · "Money doesn't grow on trees" → … · "If I've told you once, I've told you a thousand times" → a thousand Moms. Max has to stop her before she says the next one.
+- **Twist (to approve with the script):** Max realizes why she stopped. Ten years ago, in one argument, she told Dad: "Then go." And he went. "I made him go" (V05) was literally true. Ending: two minutes to midnight, she carefully chooses her last sentence.
+- **No crush plot.** Nora can appear in one small scene or not at all.
+- **Production:** existing sets (kitchen, living room + tree, bedroom, street) and characters. New: a horse, pigs, rain of cats and dogs (simple props), many Mom copies (same model).
+- **Thumbnail idea:** Mom with her hand over her mouth, a horse in the kitchen behind her. Text: **"DON'T SAY IT"**.
+- **Script limit:** ~1,000 words (ElevenLabs credits until ~20 Dec).
