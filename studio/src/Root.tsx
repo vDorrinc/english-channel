@@ -10,6 +10,7 @@ import { V06Loader, V06Sheet, V06Thumb, V06, V06_SHOT_COUNT } from "./episodes/v
 import { V09Sheet, V09_SHEET_FRAMES } from "./episodes/v09/Sheet";
 import { V09Loader, V09ShotSheet, V09Thumb, V09Thumb2, V09, V09_SHOT_COUNT } from "./episodes/v09/Episode";
 import { V07Loader, V07ShotSheet, V07Thumb, V07, V07_SHOT_COUNT } from "./episodes/v07/Episode";
+import { V08Loader, V08ShotSheet, V08Thumb, V08, V08_SHOT_COUNT } from "./episodes/v08/Episode";
 
 /** All channel compositions are 1920×1080 @ 30 fps unless an episode says otherwise. */
 export const RemotionRoot: React.FC = () => (
@@ -31,6 +32,10 @@ export const RemotionRoot: React.FC = () => (
     <Composition id="V09Thumb" component={V09Thumb} durationInFrames={1} fps={30} width={1920} height={1080} />
     <Composition id="V09Thumb2" component={V09Thumb2} durationInFrames={1} fps={30} width={1920} height={1080} defaultProps={{ cam: [[-0.45, 1.5, 0.7], [0.25, 1.32, -0.5], 30] }} />
     <Composition id="V09ShotSheet" component={V09ShotSheet} durationInFrames={V09_SHOT_COUNT} fps={30} width={1920} height={1080} />
+    <Composition id="V08" component={V08Loader} durationInFrames={Math.round(V08.fps * V08.seconds)} fps={V08.fps} width={V08.width} height={V08.height} />
+    <Composition id="V08Clean" component={V08Loader} defaultProps={{ clean: true }} durationInFrames={Math.round(V08.fps * V08.seconds)} fps={V08.fps} width={V08.width} height={V08.height} />
+    <Composition id="V08Thumb" component={V08Thumb} durationInFrames={1} fps={30} width={1920} height={1080} />
+    <Composition id="V08ShotSheet" component={V08ShotSheet} durationInFrames={V08_SHOT_COUNT} fps={30} width={1920} height={1080} />
     <Composition id="V07" component={V07Loader} durationInFrames={Math.round(V07.fps * V07.seconds)} fps={V07.fps} width={V07.width} height={V07.height} />
     <Composition id="V07Clean" component={V07Loader} defaultProps={{ clean: true }} durationInFrames={Math.round(V07.fps * V07.seconds)} fps={V07.fps} width={V07.width} height={V07.height} />
     <Composition id="V07Thumb" component={V07Thumb} durationInFrames={1} fps={30} width={1920} height={1080} />

@@ -18,3 +18,6 @@ node_modules/
 .claude/settings.local.json
 .env
 .env.*
+studio/episodes/video08/renders/sheet/
+studio/episodes/video08/renders/fix*.jpg
+studio/episodes/video08/renders/*.log
