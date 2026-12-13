@@ -134,3 +134,30 @@ The two 26s tie. Infinite IQ goes first because its evidence is **newer** (6-day
 | Fri 1 Jan | Long | Woke Up When Your Parents Were Kids (Max meets 9-year-old Dad, Danny) | VO by Sun 27 Dec |
 
 **Christmas week:** US audiences are on holiday, so watch time is usually higher. We will still publish on Christmas Day; treat it as a test.
+
+---
+
+## Shorts lessons (13 Dec 2026): ki kaj korche, ki korche na
+
+| Short | Length | Views | Stayed | Likes | Read |
+|---|---|---|---|---|---|
+| **Berries**: "Why an 8-Year-Old Slapped the Food Out of His Hand 20,000 Years Ago" | 21 s | **7.3k in ~1 day** (still ~327/hr) | 49% | 23 | ✅ winner |
+| **Bitcoin**: "A 9-Year-Old Begged His Dad to Buy Bitcoin in 2016" | 36 s | **2.1k** (stopped after ~2 days) | 50%, retention up to 180% (rewatches) | 25 | ✅ winner |
+| Game 7: "He Called the Final Score of Game 7 Before It Started" | 48 s | 13 | 33% | 0 | ❌ |
+| Least useful: "You Went Back 20,000 Years and Were the Least Useful Person Alive" | 24 s | 14 | — | 0 | ❌ |
+
+**Audience (Bitcoin Short):** mostly male 13–17 · UK 45%, US 13%, Canada 3% · 99% new viewers.
+
+**What the winners share:**
+1. **One physical action you can see in the first second** (a kid slaps food out of a hand; a kid begs his dad). Nobody needs the story to understand it.
+2. **A title that is a small mystery or regret**: "Why did she…?", "begged his dad to buy Bitcoin". Something everyone understands: food that could kill you, money you could have had.
+3. **Short: 21–36 s.** The 48 s one died.
+4. **No US-only knowledge.** Game 7 needs baseball, and 45% of the audience is in the UK. That's the likely reason it was dropped from the feed after 13 views.
+
+**What's not working yet:** Shorts viewers don't become subscribers or long-video viewers (+1 sub each, long videos still 5–43 views). The Short → long link (Related video) is set, but few people click it.
+
+**Do next:**
+- Cut more Shorts the way Berries works: one danger/shock moment + "Why…?" title, ≤35 s. The best source is V03 (Ice Age survival) plus the funny V07 mall beats (Santa's beard, "TO GO HOME").
+- Avoid sports and US-only references in Shorts. School, food, money, parents and danger travel well.
+- Test a pinned comment on winning Shorts that points to the full story (a link isn't clickable in Shorts comments, so name the title).
+- Re-check on Saturday: whether the professor (13 Dec) and fourth grade (14 Dec) Shorts follow the pattern or not.
