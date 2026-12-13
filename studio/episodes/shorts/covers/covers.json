@@ -167,5 +167,71 @@
    "r": 185
   },
   "textY": 110
+ },
+ "v05_s1_thirty": {
+  "bg": "covers/v5_s1.png",
+  "cropX": 1020,
+  "cropY": 560,
+  "zoom": 1.3,
+  "top": "30 HANDS",
+  "bottom": "30 LIES",
+  "topSize": 150,
+  "bottomSize": 200,
+  "textY": 1250
+ },
+ "v05_s2_slept": {
+  "bg": "covers/v5_s2.png",
+  "cropX": 640,
+  "cropY": 560,
+  "zoom": 1.35,
+  "top": "MOM",
+  "bottom": "LIED?",
+  "topSize": 170,
+  "bottomSize": 230,
+  "textY": 1250
+ },
+ "v05_s3_over_you": {
+  "bg": "covers/v5_s3.png",
+  "cropX": 960,
+  "cropY": 600,
+  "zoom": 1.3,
+  "top": "THE LIE",
+  "bottom": "IS MINE",
+  "topSize": 160,
+  "bottomSize": 200,
+  "textY": 1250
+ },
+ "v07_s1_mall": {
+  "bg": "covers/v7_mall.png",
+  "cropX": 1000,
+  "cropY": 545,
+  "zoom": 1.32,
+  "top": "THEIR REAL",
+  "bottom": "WISH",
+  "topSize": 150,
+  "bottomSize": 230,
+  "textY": 1420
+ },
+ "v07_s2_pony": {
+  "bg": "covers/v7_pony.png",
+  "cropX": 960,
+  "cropY": 545,
+  "zoom": 1.32,
+  "top": "NOT A",
+  "bottom": "PONY",
+  "topSize": 170,
+  "bottomSize": 250,
+  "textY": 1250
+ },
+ "v07_s3_calls": {
+  "bg": "covers/v7_calls.png",
+  "cropX": 1000,
+  "cropY": 545,
+  "zoom": 1.32,
+  "top": "HE'S RIGHT",
+  "bottom": "THERE",
+  "topSize": 150,
+  "bottomSize": 230,
+  "textY": 1420
  }
 }

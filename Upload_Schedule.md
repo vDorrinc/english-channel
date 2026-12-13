@@ -29,18 +29,19 @@
 |---|---|---|
 | Fri 18 Dec | **LONG:** Video 06: What If Your Crush Could Feel Everything You Do? (vidIQ #1 topic, ~10 min long) | script ✅ approved 3 Dec (`Video06_Script_Crush_Feels_Everything.md`), VO ✅ 3 Dec via API (5 parts, 10:01, `studio\episodes\video06\audio\`) · FINAL ✅ 4 Dec (`Video06_FINAL.mp4`, 10:06, QA pass) · thumbnail ✅ · SRT ✅ · SEO ✅ (`Video06_SEO_YouTube.md`) · **SCHEDULED ✅ 4 Dec** → Fri 18 Dec 5:00 PM ET (https://youtu.be/QTXE2cEWXow), subtitles + end screen + playlist done · pinned comment ⏳ publish er pore |
 | Sat 19 Dec | Short: bank (Video 04) `studio\episodes\shorts\v04_s3_bank.mp4` | ✅ scheduled |
-| Sun 20 Dec | Short: Video 05 er Short #1 | Video 05 er por |
-| Mon 21 Dec | Short: Video 05 er Short #2 | Video 05 er por |
+| Sun 20 Dec | Short (V05): "30 Students Said They Did the Reading. All 30 Lied." `v05_s1_thirty.mp4` | ✅ scheduled 13 Dec (https://youtube.com/shorts/pglT4WEHxGU), cover "30 HANDS 30 LIES" |
+| Mon 21 Dec | Short (V05): "Your Mom Said She Slept Great. Then the Word LIE Appeared." `v05_s2_slept.mp4` | ✅ scheduled 13 Dec (https://youtube.com/shorts/joN2K9eyeVg), cover "MOM LIED?" |
 | Tue 22 Dec | 🎄 **LONG (Christmas):** Video 07: **You Can Read Everyone's Christmas Wish for 24 Hours** (Dec 24 er Dad meeting, `Christmas_Video_Ideas.md`) | script ✅ draft 9 Dec (`Video07_Script_Christmas_Wish.md`, 1,169 word ≈ 8:10, hook 76 STRONG) · VO file ✅ (`Video07_ElevenLabs_Voiceover.md`) · script + blue-stone lore **approved ✅ 9 Dec** · VO ✅ 9 Dec via ElevenLabs API (Aminmax, 5 parts, 7:06 with pauses) · FINAL ✅ 10 Dec (`studio\episodes\video07\renders\Video07_FINAL.mp4`, 7:06, QA pass -14 LUFS) · thumbnail ✅ "DON'T GO" (`Video07_Thumbnail.jpg`) · SRT ✅ (`Video07_EN.srt`) · SEO ✅ (`Video07_SEO_YouTube.md`) · **SCHEDULED ✅ 10 Dec** → Tue 22 Dec 5:00 PM ET (https://youtu.be/cIld_i54xo4), title + description + chapters + 13 tags + thumbnail + EN subtitles + end screen (Subscribe + best for viewer) + playlist done · pinned comment ⏳ publish er pore |
-| Wed 23 Dec | Short: Video 05 er Short #3 | Video 05 er por |
-| Thu 24 Dec | 🎄 Short: Video 07 (Christmas) er Short #1, Christmas Eve | Video 07 er por |
+| Wed 23 Dec | Short (V05): "You Could See Every Lie. Then One Appeared Over YOU." `v05_s3_over_you.mp4` | ✅ scheduled 13 Dec (https://youtube.com/shorts/P3Oq0ylP1PA), cover "THE LIE IS MINE" |
+| Thu 24 Dec | 🎄 Short (V07): "On Christmas Eve, Every Mall Worker Wants the Same Thing" `v07_s1_mall.mp4` | ✅ scheduled 13 Dec (https://youtube.com/shorts/L643aMwX7VM), cover "THEIR REAL WISH" |
 
 ## Week 4 (25–31 Dec 2026)
 | Din | Ki | Status |
 |---|---|---|
 | Fri 25 Dec | **LONG:** Video 08: halka topic (Christmas er din manush family r sathe) | script ~16 Dec, VO ~18 Dec |
 | Sat 26 · Sun 27 · Mon 28 | Shorts: Video 06 (toe · lecture · library) `studio\episodes\shorts\v06_s1_toe.mp4`, `v06_s2_lecture.mp4`, `v06_s3_library.mp4` | ✅ scheduled 4 Dec, 5:00 PM ET (toe https://youtube.com/shorts/o7FJYzDK-Ho · lecture https://youtube.com/shorts/SVAwhmJzNWE · library https://youtube.com/shorts/xKkIwLO7_1k) · cover ✅ 9 Dec · Related video = V06, 18 Dec er por |
-| Wed 30 · Thu 31 | Shorts: Video 07 theke | Video 07 er por |
+| Wed 30 Dec | Short (V07): "A Kid Asked Santa for a Pony. His Real Wish Was Different." `v07_s2_pony.mp4` | ✅ scheduled 13 Dec (https://youtube.com/shorts/0dmIwqVGr3A), cover "NOT A PONY" |
+| Thu 31 Dec | Short (V07): "Her Wish Was 'Max Calls First.' He Was Standing 2 Feet Away." `v07_s3_calls.mp4` | ✅ scheduled 13 Dec (https://youtube.com/shorts/H4V_mzJpCLI), cover "HE'S RIGHT THERE" |
 
 **Kaj er chap:** shoptahe 2 ta script + 2 ta VO + 2 ta render + 5 ta Short. Protita long video er VO publish er **~1 shoptah age** lagbe, jate render, QA ar thumbnail er somoy thake.
 
@@ -119,6 +120,7 @@ Shob gulo Studio te **Scheduled**, 5:00 PM ET e (= 22:00 GMT, Bangladesh e porer
 | Tue 15 Dec | LONG: What If You Could See Everyone's Lies for 24 Hours? (title, description + chapters, 13 tags, thumbnail "MOM LIED?", EN subtitles, playlist) | A58p-qW-rYU | — |
 
 **Baki kaj:**
+- ⏳ Related video: V05 er 3 ta Short e V05 link (V05 public 15 Dec er por), V07 er 3 ta Short e V07 link (22 Dec er por). Studio shudhu public video-i Related video hishebe dey.
 - Video 02 public hole Studio shudhu public video-i "Related video" hishebe dite dey. Tai 5 Dec e V02 er 3 ta Short e V02 link kora hobe.
 - ✅ Video 02 end screen: Subscribe + Video 03 (last 20 s).
 - ✅ Playlist "Max's Story (Watch in Order)" (Public, oldest first): Video 03 → Video 02.

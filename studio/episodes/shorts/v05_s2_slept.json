@@ -1,0 +1,18 @@
+{
+ "video": "C:/English Channel/studio/episodes/video05/renders/v05_clean_nosubs.mp4",
+ "audio": "C:/English Channel/studio/episodes/video05/renders/v05_clean_nosubs.mp4",
+ "words": "C:/English Channel/studio/public/episodes/video05/words.json",
+ "endcard": "FULL STORY ON THE CHANNEL",
+ "caps_to_end": true,
+ "fade_in": 0.02,
+ "start": 23.56,
+ "end": 53.8,
+ "hook": "Your mom says she slept great. Then this happens.",
+ "keywords": [
+  "Lie.",
+  "gym",
+  "face",
+  "mirror"
+ ],
+ "out": "episodes/shorts/v05_s2_slept.mp4"
+}

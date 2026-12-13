@@ -1,0 +1,21 @@
+{
+ "video": "C:/English Channel/studio/episodes/video07/renders/v07_clean_nosubs.mp4",
+ "audio": "C:/English Channel/studio/episodes/video07/audio/mix_full.wav",
+ "words": "C:/English Channel/studio/public/episodes/video07/words.json",
+ "endcard": "FULL STORY ON THE CHANNEL",
+ "caps_to_end": true,
+ "fade_in": 0.02,
+ "start": 134.85,
+ "end": 161.95,
+ "hook": "Her secret wish: \"Max calls first.\" He's standing right there.",
+ "keywords": [
+  "Nora.",
+  "yes.",
+  "first.",
+  "feet",
+  "Hi.",
+  "better.",
+  "change."
+ ],
+ "out": "episodes/shorts/v07_s3_calls.mp4"
+}

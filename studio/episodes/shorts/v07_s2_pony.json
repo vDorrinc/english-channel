@@ -1,0 +1,19 @@
+{
+ "video": "C:/English Channel/studio/episodes/video07/renders/v07_clean_nosubs.mp4",
+ "audio": "C:/English Channel/studio/episodes/video07/audio/mix_full.wav",
+ "words": "C:/English Channel/studio/public/episodes/video07/words.json",
+ "endcard": "FULL STORY ON THE CHANNEL",
+ "caps_to_end": true,
+ "fade_in": 0.02,
+ "start": 115.59,
+ "end": 134.75,
+ "hook": "He asked Santa for a pony. His real wish was over his head.",
+ "keywords": [
+  "pony,",
+  "else.",
+  "room.",
+  "hurts.",
+  "real"
+ ],
+ "out": "episodes/shorts/v07_s2_pony.mp4"
+}

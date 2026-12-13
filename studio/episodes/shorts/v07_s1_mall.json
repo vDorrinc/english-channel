@@ -1,0 +1,20 @@
+{
+ "video": "C:/English Channel/studio/episodes/video07/renders/v07_clean_nosubs.mp4",
+ "audio": "C:/English Channel/studio/episodes/video07/audio/mix_full.wav",
+ "words": "C:/English Channel/studio/public/episodes/video07/words.json",
+ "endcard": "FULL STORY ON THE CHANNEL",
+ "caps_to_end": true,
+ "fade_in": 0.02,
+ "start": 86.09,
+ "end": 110.4,
+ "hook": "What does everyone at the mall REALLY want on Christmas Eve?",
+ "keywords": [
+  "mall.",
+  "mistake.",
+  "sit",
+  "home.",
+  "itching.",
+  "sweater."
+ ],
+ "out": "episodes/shorts/v07_s1_mall.mp4"
+}

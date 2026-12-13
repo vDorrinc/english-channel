@@ -1,0 +1,19 @@
+{
+ "video": "C:/English Channel/studio/episodes/video05/renders/v05_clean_nosubs.mp4",
+ "audio": "C:/English Channel/studio/episodes/video05/renders/v05_clean_nosubs.mp4",
+ "words": "C:/English Channel/studio/public/episodes/video05/words.json",
+ "endcard": "FULL STORY ON THE CHANNEL",
+ "caps_to_end": true,
+ "fade_in": 0.02,
+ "start": 185.41,
+ "end": 214.95,
+ "hook": "What if your mom could see YOUR lie?",
+ "keywords": [
+  "no.",
+  "red",
+  "own",
+  "I made him go.",
+  "never"
+ ],
+ "out": "episodes/shorts/v05_s3_over_you.mp4"
+}

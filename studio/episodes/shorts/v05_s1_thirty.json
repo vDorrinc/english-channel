@@ -1,0 +1,19 @@
+{
+ "video": "C:/English Channel/studio/episodes/video05/renders/v05_clean_nosubs.mp4",
+ "audio": "C:/English Channel/studio/episodes/video05/renders/v05_clean_nosubs.mp4",
+ "words": "C:/English Channel/studio/public/episodes/video05/words.json",
+ "endcard": "FULL STORY ON THE CHANNEL",
+ "caps_to_end": true,
+ "fade_in": 0.02,
+ "start": 53.82,
+ "end": 82.95,
+ "hook": "What if you could see every lie in your class?",
+ "keywords": [
+  "Thirty",
+  "popcorn.",
+  "next",
+  "two hundred and twelve",
+  "Lie,"
+ ],
+ "out": "episodes/shorts/v05_s1_thirty.mp4"
+}
