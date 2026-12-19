@@ -1,11 +1,15 @@
 ---
 name: channel-growth-management
-description: Claude manages Maxed Out What If: 2 long videos/week (Tue+Fri) + Shorts the other 5 days, using youtube-growth-manager; Growth_Plan.md holds audit, topic scores, calendar
+description: Claude manages Maxed Out What If; since 19 Dec 2026 a 30-day native-vertical-Shorts plan (no new longs after V08), weekly Saturday review
 metadata:
   type: project
 ---
 
-Since 2026-12-03 the user wants Claude to run the channel. Cadence changed the same day to **2 long videos per week (Tue + Fri) and one Short on each other day (Sat/Sun/Mon/Wed/Thu)**, starting the week of 11 Dec 2026; 3 Shorts are cut from each long video. All at 5 PM ET (a test time). Each long video's VO needs to arrive ~1 week before publish. Use the youtube-growth-manager skill for audits, topic research and weekly reviews. Plan, evidence and topic scores: `C:\English Channel\Growth_Plan.md`. Upload table and Shorts metadata: `Upload_Schedule.md`.
+**Current plan (user approved 2026-12-19, runs 20 Dec 2026 to 18 Jan 2027; replaces the cadence below):** native 9:16 Shorts, 1 a day, written standalone (Max large, action in the first second, 20-35 s, food/money/parents/danger). V07 (22 Dec) and V08 (25 Dec) still publish; V10 is paused; no other new longs. 2 Shorts a day only if the first 4 verticals reach 45%+ stayed to watch (check about 6 Jan). Longs return when 3 Shorts have 5k+ views and 50%+ stayed, on the winning topic. Scripts: `Shorts_Vertical_Batch1_Scripts.md`. The live `~/.claude/youtube/voice.md` belongs to Amin's Hub; use `C:\English Channel\Voice_MaxedOutWhatIf.md` for this channel.
+
+**Why:** 12-18 Dec longs were about 0.5% of views while one Short (Berries) got 9.8k; winners show Max large.
+
+Earlier cadence: since 2026-12-03 the user wants Claude to run the channel. Cadence changed the same day to **2 long videos per week (Tue + Fri) and one Short on each other day (Sat/Sun/Mon/Wed/Thu)**, starting the week of 11 Dec 2026; 3 Shorts are cut from each long video. All at 5 PM ET (a test time). Each long video's VO needs to arrive ~1 week before publish. Use the youtube-growth-manager skill for audits, topic research and weekly reviews. Plan, evidence and topic scores: `C:\English Channel\Growth_Plan.md`. Upload table and Shorts metadata: `Upload_Schedule.md`.
 
 Key findings (3 Dec): the 1,025 subs came from old reused concert-clip Shorts (now Private), so the What If audience is effectively starting from zero. V03 had CTR 1% and AVD 1:34 on very few impressions. Exact-duplicate titles are a problem: V03's title matches a 2.09M-view video, and V02's title matches 6+ small videos.
 

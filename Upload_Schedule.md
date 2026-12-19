@@ -40,7 +40,7 @@
 |---|---|---|
 | Fri 25 Dec | **LONG:** Video 08: **What If Your Mom's Words Came True for 24 Hours?** (vidIQ 99; crush topic dropped because V06 is a crush video, `Video08_Topic_Ideas.md`) | topic chosen 13 Dec (yt-viral + vidIQ) · script ✅ 13 Dec (`Video08_Script_Moms_Words.md`, 659 word ≈ 4:15, hook 77 STRONG) · VO file ✅ · VO Part 1–3 ✅ 13 Dec (ElevenLabs) · script + "Then go" twist approved 13 Dec · animation Part 1–3 built 13 Dec (37 shots, shot sheet checked) · ⏳ Part 4 VO (679 char) after 20 Dec credit reset → Part 4 shots, render, mix, thumbnail, SEO · ⏳ upload + schedule needs OK |
 | Sat 26 · Sun 27 · Mon 28 | Shorts: Video 06 (toe · lecture · library) `studio\episodes\shorts\v06_s1_toe.mp4`, `v06_s2_lecture.mp4`, `v06_s3_library.mp4` | ✅ scheduled 4 Dec, 5:00 PM ET (toe https://youtube.com/shorts/o7FJYzDK-Ho · lecture https://youtube.com/shorts/SVAwhmJzNWE · library https://youtube.com/shorts/xKkIwLO7_1k) · cover ✅ 9 Dec · Related video = V06, 18 Dec er por |
-| Tue 29 Dec | **LONG:** Video 10: **What If You Got Snowed In With Your Crush… and Your Mom?** (vidIQ 98; crush angle, 1.5 weeks after V06; research in `Video08_Topic_Ideas.md`) | topic ✅ 13 Dec · ⏳ script ~22 Dec · VO after 20 Dec credit reset |
+| Tue 29 Dec | **Vertical Short 1:** "Why His Future Self Slapped the Sandwich Out of His Hand" (V10 "Snowed In" **paused**, 19 Dec plan) | script ✅ likha, OK baki · ⏳ VO 20 Dec reset er por |
 | Wed 30 Dec | Short (V07): "A Kid Asked Santa for a Pony. His Real Wish Was Different." `v07_s2_pony.mp4` | ✅ scheduled 13 Dec (https://youtube.com/shorts/0dmIwqVGr3A), cover "NOT A PONY" |
 | Thu 31 Dec | Short (V07): "Her Wish Was 'Max Calls First.' He Was Standing 2 Feet Away." `v07_s3_calls.mp4` | ✅ scheduled 13 Dec (https://youtube.com/shorts/H4V_mzJpCLI), cover "HE'S RIGHT THERE" |
 
@@ -99,6 +99,16 @@
 **Description:** The toe at 7:02. The coffee at 7:15. The ice cube at 12:40. She'd been drawing everything you felt all day. Full story: "What If Your Crush Could Feel Everything You Do?" #whatif #crush #shorts
 
 **Protita Short e:** "Related video" hishebe oi long video ta link korbe (Studio → Short → Related video).
+
+---
+
+## 🎯 30 diner plan (20 Dec – 18 Jan, user OK 19 Dec)
+
+1. Notun sob Short **native 9:16** (blur bar chhara): Max boro, prothom second e ekta kaj, 20–35 s, "Why…/Never…" title, sobar bojhar topic (khabar, taka, Ma, bipod). Long theke kata na, alada lekha.
+2. 20–28, 30, 31 Dec: age schedule kora Short gulo jemon ache temon. V07 (22 Dec) ar V08 (25 Dec) jabe. **V10 paused.**
+3. Vertical Short: **29 Dec** Sandwich · **1 Jan** Dollar · **2 Jan** Box · **3 Jan** Horse. Script: `Shorts_Vertical_Batch1_Scripts.md`.
+4. ~6 Jan: oi 4 tar result dekhe, stayed-to-watch 45%+ hole dine 2 ta (12 PM + 5 PM ET), na hole dine 1 ta. (Age 3 Jan bola chilo; 4 ta Short er data tar age ashbe na.)
+5. Notun long bondho. 3 ta Short 5k+ views **ar** 50%+ stayed pele oi topic e long fire ashbe.
 
 ---
 
