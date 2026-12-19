@@ -5,7 +5,7 @@ metadata:
   type: project
 ---
 
-**Current plan (user approved 2026-12-19, runs 20 Dec 2026 to 18 Jan 2027; replaces the cadence below):** native 9:16 Shorts, 1 a day, written standalone (Max large, action in the first second, 20-35 s, food/money/parents/danger). V07 (22 Dec) and V08 (25 Dec) still publish; V10 is paused; no other new longs. 2 Shorts a day only if the first 4 verticals reach 45%+ stayed to watch (check about 6 Jan). Longs return when 3 Shorts have 5k+ views and 50%+ stayed, on the winning topic. Scripts: `Shorts_Vertical_Batch1_Scripts.md`. The live `~/.claude/youtube/voice.md` belongs to Amin's Hub; use `C:\English Channel\Voice_MaxedOutWhatIf.md` for this channel.
+**Current plan (user approved 2026-12-19, runs 20 Dec 2026 to 18 Jan 2027; replaces the cadence below):** at the user's request all finished Shorts were pulled forward to 2 a day, 20-24 Dec (12 PM + 5 PM ET), done in Studio 19 Dec; then new native 9:16 Shorts start (target 27 Dec), written standalone (Max large, action in the first second, 20-35 s, food/money/parents/danger). V07 (22 Dec) and V08 (25 Dec) still publish; V10 is paused; no other new longs. 2 Shorts a day only if the first 4 verticals reach 45%+ stayed to watch (check a few days after the fourth). Longs return when 3 Shorts have 5k+ views and 50%+ stayed, on the winning topic. Scripts: `Shorts_Vertical_Batch1_Scripts.md`. The live `~/.claude/youtube/voice.md` belongs to Amin's Hub; use `C:\English Channel\Voice_MaxedOutWhatIf.md` for this channel.
 
 **Why:** 12-18 Dec longs were about 0.5% of views while one Short (Berries) got 9.8k; winners show Max large.
 
