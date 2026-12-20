@@ -21,3 +21,5 @@ Key findings (3 Dec): the 1,025 subs came from old reused concert-clip Shorts (n
 - Every Saturday, run a weekly review of the Studio metrics.
 - Give titles a distinct angle; never reuse the exact title of a competitor's video.
 - See [[what-if-channel]], [[yt-agent-skills]], [[studio-production-system]].
+
+**Vertical Shorts batch 1:** 4 scripts approved by the user 2026-12-19 (Sandwich, Dollar, Box, Horse). Pipeline in `studio/episodes/vshorts/`: `vo_gen.py 1 2 3 4` then `sh finish.sh 1 2 3 4` (retimes shots to the real VO, mixes, renders, QA). VO waits for the ElevenLabs reset 2026-12-20 20:33 UTC; V08 part 4 VO goes first. Upload needs the user's OK.

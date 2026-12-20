@@ -1,0 +1,438 @@
+{
+"estimated": true,
+"seconds": 36.66,
+"lines": [
+[
+{
+"text": "Why",
+"start": 0.15,
+"end": 0.421
+},
+{
+"text": "did",
+"start": 0.441,
+"end": 0.712
+},
+{
+"text": "you",
+"start": 0.732,
+"end": 1.003
+},
+{
+"text": "just",
+"start": 1.023,
+"end": 1.341
+},
+{
+"text": "tackle",
+"start": 1.361,
+"end": 1.773
+},
+{
+"text": "your",
+"start": 1.793,
+"end": 2.111
+},
+{
+"text": "own",
+"start": 2.131,
+"end": 2.402
+},
+{
+"text": "mom",
+"start": 2.422,
+"end": 2.693
+},
+{
+"text": "over",
+"start": 2.713,
+"end": 3.031
+},
+{
+"text": "a",
+"start": 3.051,
+"end": 3.228
+},
+{
+"text": "box",
+"start": 3.248,
+"end": 3.519
+},
+{
+"text": "of",
+"start": 3.539,
+"end": 3.763
+},
+{
+"text": "trash?",
+"start": 3.783,
+"end": 4.148
+}
+],
+[
+{
+"text": "Because",
+"start": 4.568,
+"end": 5.027
+},
+{
+"text": "today,",
+"start": 5.047,
+"end": 5.412
+},
+{
+"text": "you",
+"start": 5.572,
+"end": 5.843
+},
+{
+"text": "can",
+"start": 5.863,
+"end": 6.134
+},
+{
+"text": "see",
+"start": 6.154,
+"end": 6.425
+},
+{
+"text": "what",
+"start": 6.445,
+"end": 6.763
+},
+{
+"text": "everything",
+"start": 6.783,
+"end": 7.383
+},
+{
+"text": "will",
+"start": 7.403,
+"end": 7.721
+},
+{
+"text": "be",
+"start": 7.741,
+"end": 7.965
+},
+{
+"text": "worth",
+"start": 7.985,
+"end": 8.35
+},
+{
+"text": "in",
+"start": 8.37,
+"end": 8.594
+},
+{
+"text": "twenty",
+"start": 8.614,
+"end": 9.026
+},
+{
+"text": "years.",
+"start": 9.046,
+"end": 9.411
+}
+],
+[
+{
+"text": "The",
+"start": 9.831,
+"end": 10.102
+},
+{
+"text": "TV?",
+"start": 10.122,
+"end": 10.346
+},
+{
+"text": "Zero.",
+"start": 10.766,
+"end": 11.084
+},
+{
+"text": "The",
+"start": 11.504,
+"end": 11.775
+},
+{
+"text": "couch?",
+"start": 11.795,
+"end": 12.16
+},
+{
+"text": "Four",
+"start": 12.58,
+"end": 12.898
+},
+{
+"text": "dollars.",
+"start": 12.918,
+"end": 13.377
+},
+{
+"text": "Your",
+"start": 13.797,
+"end": 14.115
+},
+{
+"text": "old",
+"start": 14.135,
+"end": 14.406
+},
+{
+"text": "toys?",
+"start": 14.426,
+"end": 14.744
+},
+{
+"text": "Four",
+"start": 15.464,
+"end": 15.782
+},
+{
+"text": "hundred",
+"start": 15.802,
+"end": 16.261
+},
+{
+"text": "thousand.",
+"start": 16.281,
+"end": 16.787
+}
+],
+[
+{
+"text": "You",
+"start": 17.207,
+"end": 17.478
+},
+{
+"text": "hug",
+"start": 17.498,
+"end": 17.769
+},
+{
+"text": "that",
+"start": 17.789,
+"end": 18.107
+},
+{
+"text": "box",
+"start": 18.127,
+"end": 18.398
+},
+{
+"text": "like",
+"start": 18.418,
+"end": 18.736
+},
+{
+"text": "a",
+"start": 18.756,
+"end": 18.933
+},
+{
+"text": "baby.",
+"start": 18.953,
+"end": 19.271
+},
+{
+"text": "Mom",
+"start": 19.691,
+"end": 19.962
+},
+{
+"text": "laughs",
+"start": 19.982,
+"end": 20.394
+},
+{
+"text": "and",
+"start": 20.414,
+"end": 20.685
+},
+{
+"text": "walks",
+"start": 20.705,
+"end": 21.07
+},
+{
+"text": "away.",
+"start": 21.09,
+"end": 21.408
+}
+],
+[
+{
+"text": "Then",
+"start": 21.828,
+"end": 22.146
+},
+{
+"text": "your",
+"start": 22.166,
+"end": 22.484
+},
+{
+"text": "phone",
+"start": 22.504,
+"end": 22.869
+},
+{
+"text": "gets",
+"start": 22.889,
+"end": 23.207
+},
+{
+"text": "a",
+"start": 23.227,
+"end": 23.404
+},
+{
+"text": "tag.",
+"start": 23.424,
+"end": 23.695
+},
+{
+"text": "One",
+"start": 24.115,
+"end": 24.386
+},
+{
+"text": "voicemail,",
+"start": 24.406,
+"end": 24.959
+},
+{
+"text": "from",
+"start": 25.119,
+"end": 25.437
+},
+{
+"text": "her.",
+"start": 25.457,
+"end": 25.728
+},
+{
+"text": "\"Hi",
+"start": 26.148,
+"end": 26.372
+},
+{
+"text": "honey,",
+"start": 26.392,
+"end": 26.757
+},
+{
+"text": "call",
+"start": 26.917,
+"end": 27.235
+},
+{
+"text": "me",
+"start": 27.255,
+"end": 27.479
+},
+{
+"text": "back.\"",
+"start": 27.499,
+"end": 27.817
+},
+{
+"text": "It's",
+"start": 28.637,
+"end": 28.908
+},
+{
+"text": "worth",
+"start": 28.928,
+"end": 29.293
+},
+{
+"text": "more",
+"start": 29.313,
+"end": 29.631
+},
+{
+"text": "than",
+"start": 29.651,
+"end": 29.969
+},
+{
+"text": "everything",
+"start": 29.989,
+"end": 30.589
+},
+{
+"text": "in",
+"start": 30.609,
+"end": 30.833
+},
+{
+"text": "the",
+"start": 30.853,
+"end": 31.124
+},
+{
+"text": "house.",
+"start": 31.144,
+"end": 31.509
+}
+],
+[
+{
+"text": "You",
+"start": 31.929,
+"end": 32.2
+},
+{
+"text": "put",
+"start": 32.22,
+"end": 32.491
+},
+{
+"text": "down",
+"start": 32.511,
+"end": 32.829
+},
+{
+"text": "the",
+"start": 32.849,
+"end": 33.12
+},
+{
+"text": "box.",
+"start": 33.14,
+"end": 33.411
+},
+{
+"text": "And",
+"start": 33.831,
+"end": 34.102
+},
+{
+"text": "you",
+"start": 34.122,
+"end": 34.393
+},
+{
+"text": "call",
+"start": 34.413,
+"end": 34.731
+},
+{
+"text": "her",
+"start": 34.751,
+"end": 35.022
+},
+{
+"text": "back.",
+"start": 35.042,
+"end": 35.36
+}
+]
+]
+}

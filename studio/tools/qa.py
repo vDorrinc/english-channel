@@ -30,7 +30,7 @@ def main():
     dur = float(p["format"]["duration"])
     check("video stream", v is not None, v and f"{v['codec_name']} {v['width']}x{v['height']} {v['r_frame_rate']} {v.get('pix_fmt')}")
     if v:
-        check("resolution 1920x1080", (v["width"], v["height"]) == (1920, 1080), f"{v['width']}x{v['height']}")
+        check("resolution 1920x1080 or 1080x1920", (v["width"], v["height"]) in ((1920, 1080), (1080, 1920)), f"{v['width']}x{v['height']}")
         check("codec h264 / yuv420p", v["codec_name"] == "h264" and v.get("pix_fmt") == "yuv420p", f"{v['codec_name']} {v.get('pix_fmt')}")
         fr = v["r_frame_rate"].split("/"); fps = float(fr[0]) / float(fr[1])
         check("frame rate 30", abs(fps - 30) < 0.01, f"{fps:.3f} fps")

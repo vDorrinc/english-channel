@@ -1,5 +1,7 @@
 # Vertical Shorts, batch 1 (4 scripts)
 
+**Status:** scripts approved 19 Dec 2026. Scenes built. Voice-over waits for the ElevenLabs credit reset (20 Dec, 20:33 UTC).
+
 Native 9:16, 20–35 s each. Every one opens on a physical action and stands alone (no lore, no long video needed).
 Voice: the channel's original voice.md. VO: "Aminmax", speed 0.90. Runtime is an estimate at 150 words per minute; measure it once the VO exists.
 Opening frames: `studio/episodes/shorts/vertical/`. Code: `studio/src/episodes/vshorts/Vertical.tsx`.

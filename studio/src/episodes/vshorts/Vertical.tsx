@@ -37,7 +37,7 @@ export function buildSandwich() {
   for (let i = 0; i < 16; i++) { const c = new THREE.Mesh(new THREE.BoxGeometry(0.022, 0.022, 0.022), M([0xd9a05a, 0x6ab04a, 0xd8483a][i % 3])); c.position.set((r() - 0.3) * 0.75, (r() - 0.35) * 0.55, (r() - 0.5) * 0.3); c.rotation.set(r() * 3, r() * 3, 0); g.add(c); }
   return g;
 }
-const billTex = () => T.canvasTex("bill1", 256, 112, (g, w, h) => { g.fillStyle = "#b9cfa0"; g.fillRect(0, 0, w, h); g.strokeStyle = "#4a6a3a"; g.lineWidth = 7; g.strokeRect(7, 7, w - 14, h - 14); g.fillStyle = "#3a5a2a"; g.beginPath(); g.arc(w / 2, h / 2, 30, 0, 7); g.stroke(); g.font = "900 44px Nunito"; g.textAlign = "center"; g.textBaseline = "middle"; g.fillText("1", w / 2, h / 2 + 3); g.fillText("1", 32, h / 2); g.fillText("1", w - 32, h / 2); });
+export const billTex = () => T.canvasTex("bill1", 256, 112, (g, w, h) => { g.fillStyle = "#b9cfa0"; g.fillRect(0, 0, w, h); g.strokeStyle = "#4a6a3a"; g.lineWidth = 7; g.strokeRect(7, 7, w - 14, h - 14); g.fillStyle = "#3a5a2a"; g.beginPath(); g.arc(w / 2, h / 2, 30, 0, 7); g.stroke(); g.font = "900 44px Nunito"; g.textAlign = "center"; g.textBaseline = "middle"; g.fillText("1", w / 2, h / 2 + 3); g.fillText("1", 32, h / 2); g.fillText("1", w - 32, h / 2); });
 /** a heap of one-dollar bills (instanced) plus bills in the air */
 export function buildMoney(n = 2600, air = 60, seed = 5) {
   const g = new THREE.Group(), r = rng(seed), o = new THREE.Object3D();

@@ -1,0 +1,298 @@
+{
+"estimated": true,
+"seconds": 25.83,
+"lines": [
+[
+{
+"text": "Why",
+"start": 0.15,
+"end": 0.421
+},
+{
+"text": "are",
+"start": 0.441,
+"end": 0.712
+},
+{
+"text": "you",
+"start": 0.732,
+"end": 1.003
+},
+{
+"text": "holding",
+"start": 1.023,
+"end": 1.482
+},
+{
+"text": "your",
+"start": 1.502,
+"end": 1.82
+},
+{
+"text": "hand",
+"start": 1.84,
+"end": 2.158
+},
+{
+"text": "over",
+"start": 2.178,
+"end": 2.496
+},
+{
+"text": "your",
+"start": 2.516,
+"end": 2.834
+},
+{
+"text": "mom's",
+"start": 2.854,
+"end": 3.172
+},
+{
+"text": "mouth?",
+"start": 3.192,
+"end": 3.557
+}
+],
+[
+{
+"text": "Because",
+"start": 3.977,
+"end": 4.436
+},
+{
+"text": "today,",
+"start": 4.456,
+"end": 4.821
+},
+{
+"text": "whatever",
+"start": 4.981,
+"end": 5.487
+},
+{
+"text": "she",
+"start": 5.507,
+"end": 5.778
+},
+{
+"text": "says",
+"start": 5.798,
+"end": 6.116
+},
+{
+"text": "comes",
+"start": 6.136,
+"end": 6.501
+},
+{
+"text": "true.",
+"start": 6.521,
+"end": 6.839
+},
+{
+"text": "And",
+"start": 7.259,
+"end": 7.53
+},
+{
+"text": "she",
+"start": 7.55,
+"end": 7.821
+},
+{
+"text": "said",
+"start": 7.841,
+"end": 8.159
+},
+{
+"text": "she",
+"start": 8.179,
+"end": 8.45
+},
+{
+"text": "could",
+"start": 8.47,
+"end": 8.835
+},
+{
+"text": "eat",
+"start": 8.855,
+"end": 9.126
+},
+{
+"text": "a",
+"start": 9.146,
+"end": 9.323
+},
+{
+"text": "horse.",
+"start": 9.343,
+"end": 9.708
+}
+],
+[
+{
+"text": "You",
+"start": 10.128,
+"end": 10.399
+},
+{
+"text": "open",
+"start": 10.419,
+"end": 10.737
+},
+{
+"text": "the",
+"start": 10.757,
+"end": 11.028
+},
+{
+"text": "window.",
+"start": 11.048,
+"end": 11.46
+},
+{
+"text": "She",
+"start": 11.88,
+"end": 12.151
+},
+{
+"text": "says",
+"start": 12.171,
+"end": 12.489
+},
+{
+"text": "it's",
+"start": 12.509,
+"end": 12.78
+},
+{
+"text": "raining",
+"start": 12.8,
+"end": 13.259
+},
+{
+"text": "cats",
+"start": 13.279,
+"end": 13.597
+},
+{
+"text": "and",
+"start": 13.617,
+"end": 13.888
+},
+{
+"text": "dogs.",
+"start": 13.908,
+"end": 14.226
+},
+{
+"text": "You",
+"start": 14.946,
+"end": 15.217
+},
+{
+"text": "close",
+"start": 15.237,
+"end": 15.602
+},
+{
+"text": "the",
+"start": 15.622,
+"end": 15.893
+},
+{
+"text": "window.",
+"start": 15.913,
+"end": 16.325
+}
+],
+[
+{
+"text": "\"Mom.",
+"start": 16.745,
+"end": 17.016
+},
+{
+"text": "Please.",
+"start": 17.436,
+"end": 17.848
+},
+{
+"text": "Say",
+"start": 18.268,
+"end": 18.539
+},
+{
+"text": "something",
+"start": 18.559,
+"end": 19.112
+},
+{
+"text": "nice.\"",
+"start": 19.132,
+"end": 19.45
+}
+],
+[
+{
+"text": "She",
+"start": 19.87,
+"end": 20.141
+},
+{
+"text": "thinks",
+"start": 20.161,
+"end": 20.573
+},
+{
+"text": "about",
+"start": 20.593,
+"end": 20.958
+},
+{
+"text": "it.",
+"start": 20.978,
+"end": 21.202
+},
+{
+"text": "\"You'll",
+"start": 21.622,
+"end": 21.987
+},
+{
+"text": "always",
+"start": 22.007,
+"end": 22.419
+},
+{
+"text": "be",
+"start": 22.439,
+"end": 22.663
+},
+{
+"text": "my",
+"start": 22.683,
+"end": 22.907
+},
+{
+"text": "baby.\"",
+"start": 22.927,
+"end": 23.245
+}
+],
+[
+{
+"text": "Oh",
+"start": 24.065,
+"end": 24.289
+},
+{
+"text": "no.",
+"start": 24.309,
+"end": 24.533
+}
+]
+]
+}

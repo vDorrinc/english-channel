@@ -1,0 +1,368 @@
+{
+"estimated": true,
+"seconds": 30.96,
+"lines": [
+[
+{
+"text": "Why",
+"start": 0.15,
+"end": 0.421
+},
+{
+"text": "did",
+"start": 0.441,
+"end": 0.712
+},
+{
+"text": "your",
+"start": 0.732,
+"end": 1.05
+},
+{
+"text": "future",
+"start": 1.07,
+"end": 1.482
+},
+{
+"text": "self",
+"start": 1.502,
+"end": 1.82
+},
+{
+"text": "just",
+"start": 1.84,
+"end": 2.158
+},
+{
+"text": "slap",
+"start": 2.178,
+"end": 2.496
+},
+{
+"text": "a",
+"start": 2.516,
+"end": 2.693
+},
+{
+"text": "sandwich",
+"start": 2.713,
+"end": 3.219
+},
+{
+"text": "out",
+"start": 3.239,
+"end": 3.51
+},
+{
+"text": "of",
+"start": 3.53,
+"end": 3.754
+},
+{
+"text": "your",
+"start": 3.774,
+"end": 4.092
+},
+{
+"text": "hand?",
+"start": 4.112,
+"end": 4.43
+}
+],
+[
+{
+"text": "He",
+"start": 4.85,
+"end": 5.074
+},
+{
+"text": "has",
+"start": 5.094,
+"end": 5.365
+},
+{
+"text": "your",
+"start": 5.385,
+"end": 5.703
+},
+{
+"text": "face.",
+"start": 5.723,
+"end": 6.041
+},
+{
+"text": "Your",
+"start": 6.461,
+"end": 6.779
+},
+{
+"text": "glasses.",
+"start": 6.799,
+"end": 7.258
+},
+{
+"text": "And",
+"start": 7.678,
+"end": 7.949
+},
+{
+"text": "ten",
+"start": 7.969,
+"end": 8.24
+},
+{
+"text": "seconds",
+"start": 8.26,
+"end": 8.719
+},
+{
+"text": "left.",
+"start": 8.739,
+"end": 9.057
+}
+],
+[
+{
+"text": "You",
+"start": 9.777,
+"end": 10.048
+},
+{
+"text": "ask",
+"start": 10.068,
+"end": 10.339
+},
+{
+"text": "if",
+"start": 10.359,
+"end": 10.583
+},
+{
+"text": "it's",
+"start": 10.603,
+"end": 10.874
+},
+{
+"text": "poison.",
+"start": 10.894,
+"end": 11.306
+},
+{
+"text": "He",
+"start": 11.726,
+"end": 11.95
+},
+{
+"text": "shakes",
+"start": 11.97,
+"end": 12.382
+},
+{
+"text": "his",
+"start": 12.402,
+"end": 12.673
+},
+{
+"text": "head.",
+"start": 12.693,
+"end": 13.011
+},
+{
+"text": "\"Worse.",
+"start": 13.431,
+"end": 13.796
+},
+{
+"text": "It",
+"start": 14.216,
+"end": 14.44
+},
+{
+"text": "takes",
+"start": 14.46,
+"end": 14.825
+},
+{
+"text": "four",
+"start": 14.845,
+"end": 15.163
+},
+{
+"text": "minutes",
+"start": 15.183,
+"end": 15.642
+},
+{
+"text": "to",
+"start": 15.662,
+"end": 15.886
+},
+{
+"text": "eat.\"",
+"start": 15.906,
+"end": 16.177
+}
+],
+[
+{
+"text": "\"So",
+"start": 16.597,
+"end": 16.821
+},
+{
+"text": "you",
+"start": 16.841,
+"end": 17.112
+},
+{
+"text": "miss",
+"start": 17.132,
+"end": 17.45
+},
+{
+"text": "that",
+"start": 17.47,
+"end": 17.788
+},
+{
+"text": "bus.",
+"start": 17.808,
+"end": 18.079
+},
+{
+"text": "And",
+"start": 18.499,
+"end": 18.77
+},
+{
+"text": "I've",
+"start": 18.79,
+"end": 19.061
+},
+{
+"text": "spent",
+"start": 19.081,
+"end": 19.446
+},
+{
+"text": "sixty",
+"start": 19.466,
+"end": 19.831
+},
+{
+"text": "years",
+"start": 19.851,
+"end": 20.216
+},
+{
+"text": "wondering",
+"start": 20.236,
+"end": 20.789
+},
+{
+"text": "who",
+"start": 20.809,
+"end": 21.08
+},
+{
+"text": "was",
+"start": 21.1,
+"end": 21.371
+},
+{
+"text": "on",
+"start": 21.391,
+"end": 21.615
+},
+{
+"text": "it.\"",
+"start": 21.635,
+"end": 21.859
+}
+],
+[
+{
+"text": "You",
+"start": 22.279,
+"end": 22.55
+},
+{
+"text": "run.",
+"start": 22.57,
+"end": 22.841
+}
+],
+[
+{
+"text": "Then",
+"start": 23.261,
+"end": 23.579
+},
+{
+"text": "you",
+"start": 23.599,
+"end": 23.87
+},
+{
+"text": "look",
+"start": 23.89,
+"end": 24.208
+},
+{
+"text": "back.",
+"start": 24.228,
+"end": 24.546
+},
+{
+"text": "He's",
+"start": 24.966,
+"end": 25.237
+},
+{
+"text": "eating",
+"start": 25.257,
+"end": 25.669
+},
+{
+"text": "the",
+"start": 25.689,
+"end": 25.96
+},
+{
+"text": "sandwich.",
+"start": 25.98,
+"end": 26.486
+},
+{
+"text": "Sixty",
+"start": 27.206,
+"end": 27.571
+},
+{
+"text": "years.",
+"start": 27.591,
+"end": 27.956
+},
+{
+"text": "He",
+"start": 28.376,
+"end": 28.6
+},
+{
+"text": "missed",
+"start": 28.62,
+"end": 29.032
+},
+{
+"text": "that",
+"start": 29.052,
+"end": 29.37
+},
+{
+"text": "too.",
+"start": 29.39,
+"end": 29.661
+}
+]
+]
+}

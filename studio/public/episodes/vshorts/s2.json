@@ -1,0 +1,403 @@
+{
+"estimated": true,
+"seconds": 35.36,
+"lines": [
+[
+{
+"text": "What",
+"start": 0.15,
+"end": 0.468
+},
+{
+"text": "if",
+"start": 0.488,
+"end": 0.712
+},
+{
+"text": "you",
+"start": 0.732,
+"end": 1.003
+},
+{
+"text": "found",
+"start": 1.023,
+"end": 1.388
+},
+{
+"text": "a",
+"start": 1.408,
+"end": 1.585
+},
+{
+"text": "dollar",
+"start": 1.605,
+"end": 2.017
+},
+{
+"text": "that",
+"start": 2.037,
+"end": 2.355
+},
+{
+"text": "doubled",
+"start": 2.375,
+"end": 2.834
+},
+{
+"text": "every",
+"start": 2.854,
+"end": 3.219
+},
+{
+"text": "minute,",
+"start": 3.239,
+"end": 3.651
+},
+{
+"text": "but",
+"start": 3.811,
+"end": 4.082
+},
+{
+"text": "you",
+"start": 4.102,
+"end": 4.373
+},
+{
+"text": "could",
+"start": 4.393,
+"end": 4.758
+},
+{
+"text": "never",
+"start": 4.778,
+"end": 5.143
+},
+{
+"text": "stop",
+"start": 5.163,
+"end": 5.481
+},
+{
+"text": "it?",
+"start": 5.501,
+"end": 5.725
+}
+],
+[
+{
+"text": "Ten",
+"start": 6.145,
+"end": 6.416
+},
+{
+"text": "minutes",
+"start": 6.436,
+"end": 6.895
+},
+{
+"text": "in,",
+"start": 6.915,
+"end": 7.139
+},
+{
+"text": "you",
+"start": 7.299,
+"end": 7.57
+},
+{
+"text": "have",
+"start": 7.59,
+"end": 7.908
+},
+{
+"text": "a",
+"start": 7.928,
+"end": 8.105
+},
+{
+"text": "thousand",
+"start": 8.125,
+"end": 8.631
+},
+{
+"text": "dollars.",
+"start": 8.651,
+"end": 9.11
+},
+{
+"text": "You're",
+"start": 9.53,
+"end": 9.895
+},
+{
+"text": "dancing.",
+"start": 9.915,
+"end": 10.374
+}
+],
+[
+{
+"text": "Minute",
+"start": 10.794,
+"end": 11.206
+},
+{
+"text": "twenty.",
+"start": 11.226,
+"end": 11.638
+},
+{
+"text": "A",
+"start": 12.058,
+"end": 12.235
+},
+{
+"text": "million.",
+"start": 12.255,
+"end": 12.714
+},
+{
+"text": "In",
+"start": 13.134,
+"end": 13.358
+},
+{
+"text": "ones.",
+"start": 13.378,
+"end": 13.696
+},
+{
+"text": "It",
+"start": 14.116,
+"end": 14.34
+},
+{
+"text": "weighs",
+"start": 14.36,
+"end": 14.772
+},
+{
+"text": "more",
+"start": 14.792,
+"end": 15.11
+},
+{
+"text": "than",
+"start": 15.13,
+"end": 15.448
+},
+{
+"text": "two",
+"start": 15.468,
+"end": 15.739
+},
+{
+"text": "thousand",
+"start": 15.759,
+"end": 16.265
+},
+{
+"text": "pounds.",
+"start": 16.285,
+"end": 16.697
+},
+{
+"text": "The",
+"start": 17.417,
+"end": 17.688
+},
+{
+"text": "floor",
+"start": 17.708,
+"end": 18.073
+},
+{
+"text": "creaks.",
+"start": 18.093,
+"end": 18.505
+}
+],
+[
+{
+"text": "You",
+"start": 18.925,
+"end": 19.196
+},
+{
+"text": "try",
+"start": 19.216,
+"end": 19.487
+},
+{
+"text": "the",
+"start": 19.507,
+"end": 19.778
+},
+{
+"text": "door.",
+"start": 19.798,
+"end": 20.116
+},
+{
+"text": "It",
+"start": 20.536,
+"end": 20.76
+},
+{
+"text": "won't",
+"start": 20.78,
+"end": 21.098
+},
+{
+"text": "open.",
+"start": 21.118,
+"end": 21.436
+}
+],
+[
+{
+"text": "Minute",
+"start": 21.856,
+"end": 22.268
+},
+{
+"text": "twenty",
+"start": 22.288,
+"end": 22.7
+},
+{
+"text": "nine.",
+"start": 22.72,
+"end": 23.038
+},
+{
+"text": "Your",
+"start": 23.458,
+"end": 23.776
+},
+{
+"text": "whole",
+"start": 23.796,
+"end": 24.161
+},
+{
+"text": "house",
+"start": 24.181,
+"end": 24.546
+},
+{
+"text": "is",
+"start": 24.566,
+"end": 24.79
+},
+{
+"text": "full.",
+"start": 24.81,
+"end": 25.128
+},
+{
+"text": "You're",
+"start": 25.848,
+"end": 26.213
+},
+{
+"text": "the",
+"start": 26.233,
+"end": 26.504
+},
+{
+"text": "richest",
+"start": 26.524,
+"end": 26.983
+},
+{
+"text": "person",
+"start": 27.003,
+"end": 27.415
+},
+{
+"text": "on",
+"start": 27.435,
+"end": 27.659
+},
+{
+"text": "your",
+"start": 27.679,
+"end": 27.997
+},
+{
+"text": "street.",
+"start": 28.017,
+"end": 28.429
+}
+],
+[
+{
+"text": "And",
+"start": 28.849,
+"end": 29.12
+},
+{
+"text": "nobody",
+"start": 29.14,
+"end": 29.552
+},
+{
+"text": "can",
+"start": 29.572,
+"end": 29.843
+},
+{
+"text": "find",
+"start": 29.863,
+"end": 30.181
+},
+{
+"text": "you.",
+"start": 30.201,
+"end": 30.472
+},
+{
+"text": "One",
+"start": 31.192,
+"end": 31.463
+},
+{
+"text": "more",
+"start": 31.483,
+"end": 31.801
+},
+{
+"text": "minute,",
+"start": 31.821,
+"end": 32.233
+},
+{
+"text": "and",
+"start": 32.393,
+"end": 32.664
+},
+{
+"text": "there's",
+"start": 32.684,
+"end": 33.096
+},
+{
+"text": "twice",
+"start": 33.116,
+"end": 33.481
+},
+{
+"text": "as",
+"start": 33.501,
+"end": 33.725
+},
+{
+"text": "much.",
+"start": 33.745,
+"end": 34.063
+}
+]
+]
+}
