@@ -10,8 +10,8 @@ import type { LightPreset } from "../../lib/lighting/presets";
 import type { Rig } from "../v04/people";
 import type { Perf, Pose } from "../v04/anim";
 import { ChapterTag, BigText } from "../v04/overlays";
-import { NameCard6, QuoteCard, RuleStamp, Chip } from "../v06/overlays";
-import { P7 } from "../v07/people";
+import { NameCard6, QuoteCard, RuleStamp, Chip, PhoneText } from "../v06/overlays";
+import { P7, phoneR } from "../v07/people";
 import { stoneMesh, newsBox, twinkle, type SetName7 } from "../v07/world";
 import { RuleCards, NoteCard } from "../v07/overlays";
 import { buildHorse, horseAt, buildPig, buildAnimalRain, animalRainAt, buildBills, billsAt, buildSparkles, sparkleAt } from "./props";
@@ -226,7 +226,7 @@ const SHOTS_RAW: ShotDef[] = [
   // ============ THE QUIET DINNER (evening)
   // 138.02 By evening 140.66 Mostly. 141.34 the horse lives in the garage now
   { at: 137.90, set: "street", light: L.streetDusk, focus: [2.6, 1, -1.6], shadow: 5, cam: S([0.2, 1.4, 2.6], [2.4, 1.0, -1.6], 40),
-    props: [HORSE({ x: 2.6, z: -1.6, yaw: -0.8 }, { braid: true, chew: true })], update: streetLife, ov: (t) => <ChapterTag text="6:00 PM" sub="DEC 25" t={t} /> },
+    props: [HORSE({ x: 2.6, z: -1.6, yaw: -0.8 }, { braid: true, chew: true })], update: streetLife, ov: (t) => <ChapterTag text="6:00 PM" sub="DEC 25" t={t} align="right" /> },
   // 145.24 Your mom stopped talking. 146.50 notes instead. 148.62 Pass the potatoes. Please. Merry Christmas.
   { at: 145.00, set: "kitchen", light: L.kitchenEve, focus: [0.3, 0.9, -0.4], shadow: 4, cam: D([0.3, 1.7, 1.9], [0.3, 1.65, 1.6], [0.3, 0.9, -0.4], 38),
     actors: [MOM(MOM_SIT, { keys: [[0, "sit", WRITE]], face: face([0, "focus"], [4.0, "smile"]) }, stoneDim), MAX(MAX_SIT, { keys: [[0, "sit"]], face: face([0, "smile"]) })], update: kitchenNight,
@@ -268,20 +268,61 @@ const SHOTS_RAW: ShotDef[] = [
   { at: 197.06, set: "kitchen", light: L.kitchenEve, focus: [0.3, 1, -1.5], shadow: 4, cam: D([-1.6, 1.45, 0.9], [-1.45, 1.45, 0.8], [0.9, 1.4, -2.9], 40),
     actors: [MOM((t) => ({ ...MOM_SIT, yaw: PI / 2 - Math.min(1, Math.max(0, (t - 2.4) / 0.8)) * 1.1 }), { keys: [[0, "sit", { h: [0, 0.35, 0] }], [0.5, "sit", { h: [0, -0.35, 0] }], [1.0, "sit", { h: [0, 0.3, 0] }], [1.5, "sit"]], face: face([0, "sad"]) }, stoneDim)],
     update: kitchenNight, ov: (t) => <RuleStamp t={t} at={1.1} text="2. ONLY WHAT SHE CAN SEE" /> },
+
+  // ============ ONE LAST SENTENCE (living room, 11:58 PM)
+  // 204.09 Two minutes to midnight. 205.73 She puts the notepad down. 207.11 one more sentence
+  { at: 203.97, set: "livingroom", light: L.livingEve, focus: [0, 1, -0.1], shadow: 5, cam: D([-1.6, 1.6, 3.0], [-1.3, 1.55, 2.6], [0.1, 1.15, -0.2], 40),
+    actors: [MOM(MOM_LR, { keys: [[0, "stand", WRITE_STAND()], [1.9, "stand", { sR: [-0.9, 0, -0.2], eR: [-1.3, 0, 0] }]], face: face([0, "focus"], [3.0, "neutral"]) }, stoneIn),
+      MAX(MAX_LR, { keys: st(), face: face([0, "worried"]) })],
+    update: living, ov: (t) => <ChapterTag text="11:58 PM" sub="DEC 25" t={t} align="right" /> },
+  // 211.51 Money. 211.91 A new car. 212.71 A house with no bills on the table.
+  { at: 211.39, macro: true, set: "livingroom", light: L.livingEve, focus: [0.5, 1.4, -0.5], shadow: 3, cam: closeOn(MOM_LR, 1.45, { side: 0.35, dist: 2.1 }),
+    actors: [MOM(MOM_LR, { keys: [[0, "stand", { sR: [-0.9, 0, -0.2], eR: [-1.3, 0, 0], h: [-0.1, 0.25, 0] }]], face: face([0, "focus"]) }, stoneIn)], update: living,
+    ov: (t) => <><Chip t={t} at={0.1} out={4.0} text="MONEY?" x={300} y={330} color={BLUE} /><Chip t={t} at={0.5} out={4.0} text="A NEW CAR?" x={1250} y={380} color={BLUE} /><Chip t={t} at={1.3} out={4.0} text="NO MORE BILLS?" x={700} y={250} color={BLUE} /></> },
+  // 215.57 She looks right at you.
+  { at: 215.45, macro: true, set: "livingroom", light: L.livingEve, focus: [0.5, 1.4, -0.5], shadow: 3, cam: closeOn(MOM_LR, 1.45, { side: -0.1, dist: 1.9 }),
+    actors: [MOM(MOM_LR, { keys: [[0, "stand", { sR: [-0.9, 0, -0.2], eR: [-1.3, 0, 0], h: [0.05, 0, 0] }]], face: face([0, "neutral"], [1.6, "smile"]) }, stoneIn)], update: living },
+  // 218.69 You're going to be okay, Max. (midnight hits, the stone goes dark)
+  { at: 218.57, macro: true, set: "livingroom", light: L.livingEve, focus: [0.5, 1.4, -0.5], shadow: 3, cam: closeOn(MOM_LR, 1.45, { side: 0.15, dist: 2.0 }),
+    actors: [MOM(MOM_LR, { keys: [[0, "stand", { sR: [-0.9, 0, -0.2], eR: [-1.3, 0, 0] }]], face: face([0, "smile"]), talk: [[0.1, 1.9]] }, stoneIn)], update: living,
+    hudPulse: (t) => Math.max(0, 1 - Math.abs(t - 1.9) * 2),
+    ov: (t) => <><QuoteCard t={t} at={0.2} out={2.6} text="You're going to be okay, Max." /><BlueGlow t={t} at={1.5} /></> },
+  // 221.31 And for the first time in ten years, you believe it.
+  { at: 221.19, macro: true, set: "livingroom", light: L.livingEve, focus: [-0.5, 1.4, 0.3], shadow: 3, cam: closeOn(MAX_LR, 1.5, { side: 0.25, dist: 2.1 }),
+    props: [{ id: "spark", build: () => buildSparkles(24, [-1.2, 0.2, 0.6, 2.2, -0.4, 1.0]), update: (g, t) => sparkleAt(g, t + 0.3) }],
+    actors: [MAX(MAX_LR, { keys: [[0, "stand", { h: [0.05, 0, 0] }]], face: face([0, "awe"], [2.0, "smile"]) })], update: living },
+  // 225.87 The bad stuff is still there. 227.39 Dad is out there somewhere. 229.15 But so is that sentence.
+  { at: 225.75, set: "livingroom", light: L.livingEve, focus: [0, 1, -0.1], shadow: 5, cam: D([2.6, 1.7, 2.8], [2.3, 1.65, 2.5], [0.0, 1.1, -0.1], 42),
+    actors: [MOM(MOM_LR, { keys: [[0, "stand", { sL: [-0.6, 0, 0.3], eL: [-0.4, 0, 0] }]], face: face([0, "smile"]) }, stoneDim),
+      MAX(MAX_LR, { keys: st(), face: face([0, "smile"]) })], update: living },
+  // 232.15 Then your phone buzzes. 233.57 I felt that from here. She's always right. D.
+  { at: 232.03, macro: true, set: "livingroom", light: L.livingEve, focus: [-0.5, 1.3, 0.3], shadow: 3, cam: closeOn(MAX_LR, 1.4, { side: 0.45, dist: 2.2, ly: -0.05 }),
+    actors: [MAX(MAX_LR, { keys: [[0, "stand"], [0.4, "stand", { sR: [-0.85, 0, -0.18], eR: [-1.25, 0, 0], h: [0.3, 0, 0] }]], face: face([0, "neutral"], [1.3, "shock"], [4.6, "awe"]) }, phoneR)], update: living,
+    ov: (t) => <><Chip t={t} at={0.15} out={1.4} text="BZZT" x={1250} y={330} color={BLUE} /><PhoneText t={t} at={1.3} from="Unknown number" text="I felt that from here. She's always right. — D" x={1220} y={420} /></> },
+  // 237.57 So, if everything your mom said came true... (end card)
+  { at: 237.45, noHud: true, set: "livingroom", light: L.livingEve, focus: [0, 1, -0.1], shadow: 5, cam: D([1.1, 1.9, 3.7], [1.1, 1.85, 3.5], [1.1, 1.55, -0.1], 52),
+    actors: [MOM(MOM_LR, { keys: st(), face: face([0, "smile"]) }, stoneDim), MAX(MAX_LR, { keys: st(), face: face([0, "smile"]) })],
+    update: living, ov: (t) => <EndCard8 t={t} /> },
 ];
 
-// Part 4 (after the 20 Dec VO): one last sentence, midnight, stinger, end card. Placeholder until then.
-export const END = 206.39;
+/** blue light washing over the frame when the last sentence lands */
+function BlueGlow({ t, at }: { t: number; at: number }) {
+  const k = Math.max(0, Math.min(1, (t - at) / 0.4)) * Math.max(0, 1 - Math.max(0, t - at - 0.4) / 1.4);
+  return k > 0 ? <div style={{ position: "absolute", inset: 0, background: `radial-gradient(circle at 50% 55%, rgba(106,168,255,${0.55 * k}), rgba(106,168,255,0) 70%)` }} /> : null;
+}
+function WRITE_STAND(): Partial<Pose> { return { sL: [-0.7, 0, 0.12], sR: [-0.85, 0, -0.02], eL: [-0.95, 0, 0], eR: [-0.95, 0, 0], h: [0.42, 0, 0] }; }
+
+export const END = 253.27;
 export const SHOTS = SHOTS_RAW;
 export const CUTS = [...SHOTS.map((s) => s.at), END];
 
 // HUD: seconds left until midnight, and sentences that came true
-export const CLOCK: [number, number][] = [[0, 57600], [137.8, 49000], [137.9, 21600], [167.0, 19800], [181.7, 19800], [206.4, 8100]];
-export const WORDS: [number, number][] = [[0, 0], [30.9, 0], [31.0, 1], [43.6, 1], [43.7, 2], [68.0, 2], [68.1, 3], [85.8, 3], [85.9, 4], [95.2, 4], [95.3, 5], [109.4, 5], [109.5, 6], [129.7, 6], [129.8, 7]];
+export const CLOCK: [number, number][] = [[0, 57600], [137.8, 49000], [137.9, 21600], [167.0, 19800], [181.7, 19800], [203.9, 8100], [204.0, 120], [220.5, 0]];
+export const WORDS: [number, number][] = [[0, 0], [30.9, 0], [31.0, 1], [43.6, 1], [43.7, 2], [68.0, 2], [68.1, 3], [85.8, 3], [85.9, 4], [95.2, 4], [95.3, 5], [109.4, 5], [109.5, 6], [129.7, 6], [129.8, 7], [220.4, 7], [220.5, 8]];
 export const HUD_ON = (gt: number) => gt >= 0.8 && gt < 1e9;
 
 /** thumbnail: Mom with her hands over her mouth, the horse in the kitchen behind her */
 export const THUMB8: ShotDef = { at: 0, macro: true, set: "kitchen", light: L.kitchenAM, focus: [0.3, 1.3, -1.4], shadow: 4,
-  cam: S([1.2, 1.45, 0.6], [-0.2, 1.3, -1.5], 34),
+  cam: S([1.5, 1.5, 0.9], [0.55, 1.3, -1.5], 36),
   actors: [MOM({ x: 0.4, z: -1.0, yaw: 0.6 }, { keys: [[0, HANDS_MOUTH]], face: face([0, "shock"]) }, stoneDim)],
   props: [HORSE({ x: -1.0, z: -1.9, yaw: 0.9 }, { towel: true })], update: noEnv };

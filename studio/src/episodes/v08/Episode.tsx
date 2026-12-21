@@ -178,7 +178,7 @@ export const V08Thumb: React.FC = () => {
   return (
     <AbsoluteFill style={{ background: "#05070d" }}>
       <ShotView idx={-1} t={0.6} def={THUMB8} />
-      <div style={{ position: "absolute", right: 70, top: 60, font: "400 190px 'Archivo Black'", lineHeight: 1, color: "#F6F1E7", textAlign: "right", ...outline }}>DON'T<br /><span style={{ color: "#6aa8ff" }}>SAY IT</span></div>
+      <div style={{ position: "absolute", right: 70, top: 60, font: "400 170px 'Archivo Black'", lineHeight: 1, color: "#F6F1E7", textAlign: "right", ...outline }}>DON'T<br /><span style={{ color: "#6aa8ff" }}>SAY IT</span></div>
     </AbsoluteFill>
   );
 };

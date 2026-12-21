@@ -114,7 +114,7 @@
 | Tue 22 Dec | V05 "One Appeared Over YOU" (P3Oq0ylP1PA) | **LONG V07** (cIld_i54xo4) |
 | Wed 23 Dec | V07 "Pony" (0dmIwqVGr3A) | V07 "Max Calls First" (H4V_mzJpCLI) |
 | Thu 24 Dec | V06 "She Had Timestamps" (xKkIwLO7_1k) | V07 "Mall Worker" (L643aMwX7VM) |
-| Fri 25 Dec | — | **LONG V08** (ekhono banano baki) |
+| Fri 25 Dec | — | **LONG V08** ✅ final ready 21 Dec (4:13, QA pass, thumbnail + SEO: `Video08_SEO_YouTube.md`). Upload er OK baki |
 
 | Sat 26 Dec | 🆕 Sandwich (Dbimk3XS4LI) 12 PM ET | 🆕 Dollar (eEOZ3uyxuec) 5 PM ET |
 | Sun 27 Dec | 🆕 Box (IIWCAcFw6wg) 12 PM ET | 🆕 Horse (kGtOMIrxyck) 5 PM ET |
