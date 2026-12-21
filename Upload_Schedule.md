@@ -119,7 +119,7 @@
 | Sat 26 Dec | 🆕 Sandwich (Dbimk3XS4LI) 12 PM ET | 🆕 Dollar (eEOZ3uyxuec) 5 PM ET |
 | Sun 27 Dec | 🆕 Box (IIWCAcFw6wg) 12 PM ET | 🆕 Horse (kGtOMIrxyck) 5 PM ET |
 
-3. Notun vertical Short ✅ scheduled 21 Dec (upload file <10 MB: `studio/episodes/vshorts/renders/upload/`). Script: `Shorts_Vertical_Batch1_Scripts.md`. Baki: Horse e Related video = V08 (V08 upload er por), pinned comment (OK lagbe).
+3. Notun vertical Short ✅ scheduled 21 Dec (upload file <10 MB: `studio/episodes/vshorts/renders/upload/`). Script: `Shorts_Vertical_Batch1_Scripts.md`. Baki: Horse e Related video = V08 (V08 upload er por). Pinned comment: OK peyechi 21 Dec; private video te comment jay na, tai 4 ta auto task (pin-comment-sandwich/dollar/box/horse) 26-27 Dec 5:15 PM ar 10:15 PM London e post+pin korbe (PC + Chrome on thakte hobe).
 4. Oi 4 tar result dekhe thik hobe dine 1 ta na 2 ta (stayed-to-watch 45%+ hole 2 ta).
 5. Notun long bondho. 3 ta Short 5k+ views **ar** 50%+ stayed pele oi topic e long fire ashbe.
 
