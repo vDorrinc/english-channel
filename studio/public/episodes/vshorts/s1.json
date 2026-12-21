@@ -1,367 +1,367 @@
 {
-"estimated": true,
-"seconds": 30.96,
+"estimated": false,
+"seconds": 24.4,
 "lines": [
 [
 {
 "text": "Why",
-"start": 0.15,
-"end": 0.421
+"start": 0.0,
+"end": 0.36
 },
 {
 "text": "did",
-"start": 0.441,
-"end": 0.712
+"start": 0.36,
+"end": 0.56
 },
 {
 "text": "your",
-"start": 0.732,
-"end": 1.05
+"start": 0.56,
+"end": 0.72
 },
 {
 "text": "future",
-"start": 1.07,
-"end": 1.482
+"start": 0.72,
+"end": 1.0
 },
 {
 "text": "self",
-"start": 1.502,
-"end": 1.82
+"start": 1.0,
+"end": 1.34
 },
 {
 "text": "just",
-"start": 1.84,
-"end": 2.158
+"start": 1.34,
+"end": 1.58
 },
 {
 "text": "slap",
-"start": 2.178,
-"end": 2.496
+"start": 1.58,
+"end": 2.22
 },
 {
 "text": "a",
-"start": 2.516,
-"end": 2.693
+"start": 2.22,
+"end": 2.46
 },
 {
 "text": "sandwich",
-"start": 2.713,
-"end": 3.219
+"start": 2.46,
+"end": 2.94
 },
 {
 "text": "out",
-"start": 3.239,
-"end": 3.51
+"start": 2.94,
+"end": 3.16
 },
 {
 "text": "of",
-"start": 3.53,
-"end": 3.754
+"start": 3.16,
+"end": 3.26
 },
 {
 "text": "your",
-"start": 3.774,
-"end": 4.092
+"start": 3.26,
+"end": 3.4
 },
 {
 "text": "hand?",
-"start": 4.112,
-"end": 4.43
+"start": 3.4,
+"end": 3.8
 }
 ],
 [
 {
 "text": "He",
-"start": 4.85,
-"end": 5.074
+"start": 4.18,
+"end": 4.3
 },
 {
 "text": "has",
-"start": 5.094,
-"end": 5.365
+"start": 4.3,
+"end": 4.52
 },
 {
 "text": "your",
-"start": 5.385,
-"end": 5.703
+"start": 4.52,
+"end": 4.7
 },
 {
 "text": "face.",
-"start": 5.723,
-"end": 6.041
+"start": 4.7,
+"end": 5.08
 },
 {
 "text": "Your",
-"start": 6.461,
-"end": 6.779
+"start": 5.42,
+"end": 5.58
 },
 {
 "text": "glasses.",
-"start": 6.799,
-"end": 7.258
+"start": 5.58,
+"end": 6.06
 },
 {
 "text": "And",
-"start": 7.678,
-"end": 7.949
+"start": 6.48,
+"end": 6.66
 },
 {
 "text": "ten",
-"start": 7.969,
-"end": 8.24
+"start": 6.66,
+"end": 6.86
 },
 {
 "text": "seconds",
-"start": 8.26,
-"end": 8.719
+"start": 6.86,
+"end": 7.14
 },
 {
 "text": "left.",
-"start": 8.739,
-"end": 9.057
+"start": 7.14,
+"end": 7.52
 }
 ],
 [
 {
 "text": "You",
-"start": 9.777,
-"end": 10.048
+"start": 7.84,
+"end": 7.92
 },
 {
 "text": "ask",
-"start": 10.068,
-"end": 10.339
+"start": 7.92,
+"end": 8.12
 },
 {
 "text": "if",
-"start": 10.359,
-"end": 10.583
+"start": 8.12,
+"end": 8.28
 },
 {
 "text": "it's",
-"start": 10.603,
-"end": 10.874
+"start": 8.28,
+"end": 8.42
 },
 {
 "text": "poison.",
-"start": 10.894,
-"end": 11.306
+"start": 8.42,
+"end": 8.76
 },
 {
 "text": "He",
-"start": 11.726,
-"end": 11.95
+"start": 9.28,
+"end": 9.4
 },
 {
 "text": "shakes",
-"start": 11.97,
-"end": 12.382
+"start": 9.4,
+"end": 9.58
 },
 {
 "text": "his",
-"start": 12.402,
-"end": 12.673
+"start": 9.58,
+"end": 9.78
 },
 {
 "text": "head.",
-"start": 12.693,
-"end": 13.011
+"start": 9.78,
+"end": 9.98
 },
 {
 "text": "\"Worse.",
-"start": 13.431,
-"end": 13.796
+"start": 10.46,
+"end": 10.6
 },
 {
 "text": "It",
-"start": 14.216,
-"end": 14.44
+"start": 11.0,
+"end": 11.12
 },
 {
 "text": "takes",
-"start": 14.46,
-"end": 14.825
+"start": 11.12,
+"end": 11.34
 },
 {
 "text": "four",
-"start": 14.845,
-"end": 15.163
+"start": 11.34,
+"end": 11.76
 },
 {
 "text": "minutes",
-"start": 15.183,
-"end": 15.642
+"start": 11.76,
+"end": 12.02
 },
 {
 "text": "to",
-"start": 15.662,
-"end": 15.886
+"start": 12.02,
+"end": 12.24
 },
 {
 "text": "eat.\"",
-"start": 15.906,
-"end": 16.177
+"start": 12.24,
+"end": 12.54
 }
 ],
 [
 {
 "text": "\"So",
-"start": 16.597,
-"end": 16.821
+"start": 13.04,
+"end": 13.2
 },
 {
 "text": "you",
-"start": 16.841,
-"end": 17.112
+"start": 13.2,
+"end": 13.38
 },
 {
 "text": "miss",
-"start": 17.132,
-"end": 17.45
+"start": 13.38,
+"end": 13.54
 },
 {
 "text": "that",
-"start": 17.47,
-"end": 17.788
+"start": 13.54,
+"end": 13.78
 },
 {
 "text": "bus.",
-"start": 17.808,
-"end": 18.079
+"start": 13.78,
+"end": 14.14
 },
 {
 "text": "And",
-"start": 18.499,
-"end": 18.77
+"start": 14.46,
+"end": 14.58
 },
 {
 "text": "I've",
-"start": 18.79,
-"end": 19.061
+"start": 14.58,
+"end": 14.74
 },
 {
 "text": "spent",
-"start": 19.081,
-"end": 19.446
+"start": 14.74,
+"end": 14.9
 },
 {
 "text": "sixty",
-"start": 19.466,
-"end": 19.831
+"start": 14.9,
+"end": 15.52
 },
 {
 "text": "years",
-"start": 19.851,
-"end": 20.216
+"start": 15.52,
+"end": 15.88
 },
 {
 "text": "wondering",
-"start": 20.236,
-"end": 20.789
+"start": 15.88,
+"end": 16.52
 },
 {
 "text": "who",
-"start": 20.809,
-"end": 21.08
+"start": 16.52,
+"end": 17.04
 },
 {
 "text": "was",
-"start": 21.1,
-"end": 21.371
+"start": 17.04,
+"end": 17.38
 },
 {
 "text": "on",
-"start": 21.391,
-"end": 21.615
+"start": 17.38,
+"end": 17.72
 },
 {
 "text": "it.\"",
-"start": 21.635,
-"end": 21.859
+"start": 17.72,
+"end": 18.0
 }
 ],
 [
 {
 "text": "You",
-"start": 22.279,
-"end": 22.55
+"start": 18.3,
+"end": 18.44
 },
 {
 "text": "run.",
-"start": 22.57,
-"end": 22.841
+"start": 18.44,
+"end": 18.74
 }
 ],
 [
 {
 "text": "Then",
-"start": 23.261,
-"end": 23.579
+"start": 18.96,
+"end": 19.04
 },
 {
 "text": "you",
-"start": 23.599,
-"end": 23.87
+"start": 19.04,
+"end": 19.12
 },
 {
 "text": "look",
-"start": 23.89,
-"end": 24.208
+"start": 19.12,
+"end": 19.26
 },
 {
 "text": "back.",
-"start": 24.228,
-"end": 24.546
+"start": 19.26,
+"end": 19.52
 },
 {
 "text": "He's",
-"start": 24.966,
-"end": 25.237
+"start": 19.74,
+"end": 19.88
 },
 {
 "text": "eating",
-"start": 25.257,
-"end": 25.669
+"start": 19.88,
+"end": 20.0
 },
 {
 "text": "the",
-"start": 25.689,
-"end": 25.96
+"start": 20.0,
+"end": 20.2
 },
 {
 "text": "sandwich.",
-"start": 25.98,
-"end": 26.486
+"start": 20.2,
+"end": 20.66
 },
 {
 "text": "Sixty",
-"start": 27.206,
-"end": 27.571
+"start": 20.66,
+"end": 21.46
 },
 {
 "text": "years.",
-"start": 27.591,
-"end": 27.956
+"start": 21.46,
+"end": 21.98
 },
 {
 "text": "He",
-"start": 28.376,
-"end": 28.6
+"start": 22.26,
+"end": 22.34
 },
 {
 "text": "missed",
-"start": 28.62,
-"end": 29.032
+"start": 22.34,
+"end": 22.52
 },
 {
 "text": "that",
-"start": 29.052,
-"end": 29.37
+"start": 22.52,
+"end": 22.82
 },
 {
 "text": "too.",
-"start": 29.39,
-"end": 29.661
+"start": 22.82,
+"end": 23.1
 }
 ]
 ]
