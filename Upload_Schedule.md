@@ -116,7 +116,10 @@
 | Thu 24 Dec | V06 "She Had Timestamps" (xKkIwLO7_1k) | V07 "Mall Worker" (L643aMwX7VM) |
 | Fri 25 Dec | — | **LONG V08** (ekhono banano baki) |
 
-3. Tarpor notun vertical Short, target **27 Dec** Sandwich · **28** Dollar · **29** Box · **30** Horse (✅ FINAL ready 21 Dec, QA pass: `studio/episodes/vshorts/renders/VShort_N_FINAL.mp4`, cover `studio/episodes/vshorts/covers/`. Upload er OK baki). Script: `Shorts_Vertical_Batch1_Scripts.md`. **V10 paused.**
+| Sat 26 Dec | 🆕 Sandwich (Dbimk3XS4LI) 12 PM ET | 🆕 Dollar (eEOZ3uyxuec) 5 PM ET |
+| Sun 27 Dec | 🆕 Box (IIWCAcFw6wg) 12 PM ET | 🆕 Horse (kGtOMIrxyck) 5 PM ET |
+
+3. Notun vertical Short ✅ scheduled 21 Dec (upload file <10 MB: `studio/episodes/vshorts/renders/upload/`). Script: `Shorts_Vertical_Batch1_Scripts.md`. Baki: Horse e Related video = V08 (V08 upload er por), pinned comment (OK lagbe).
 4. Oi 4 tar result dekhe thik hobe dine 1 ta na 2 ta (stayed-to-watch 45%+ hole 2 ta).
 5. Notun long bondho. 3 ta Short 5k+ views **ar** 50%+ stayed pele oi topic e long fire ashbe.
 

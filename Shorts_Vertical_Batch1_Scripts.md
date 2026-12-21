@@ -1,6 +1,6 @@
 # Vertical Shorts, batch 1 (4 scripts)
 
-**Status:** approved 19 Dec 2026. Finals done 21 Dec (VO, mix, QA pass): `studio/episodes/vshorts/renders/VShort_N_FINAL.mp4`. Upload needs OK.
+**Status:** approved 19 Dec 2026. Finals done 21 Dec (VO, mix, QA pass): `studio/episodes/vshorts/renders/VShort_N_FINAL.mp4`. Scheduled 21 Dec: Sandwich + Dollar 26 Dec, Box + Horse 27 Dec (12 PM / 5 PM ET).
 
 Native 9:16, 20–35 s each. Every one opens on a physical action and stands alone (no lore, no long video needed).
 Voice: the channel's original voice.md. VO: "Aminmax", speed 0.90. Runtime is an estimate at 150 words per minute; measure it once the VO exists.
