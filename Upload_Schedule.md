@@ -120,8 +120,9 @@
 | Sun 27 Dec | 🆕 Box (IIWCAcFw6wg) 12 PM ET | 🆕 Horse (kGtOMIrxyck) 5 PM ET |
 
 3. Notun vertical Short ✅ scheduled 21 Dec (upload file <10 MB: `studio/episodes/vshorts/renders/upload/`). Script: `Shorts_Vertical_Batch1_Scripts.md`. Baki: Horse e Related video = V08 (V08 upload er por). Pinned comment: OK peyechi 21 Dec; private video te comment jay na, tai 4 ta auto task (pin-comment-sandwich/dollar/box/horse) 26-27 Dec 5:15 PM ar 10:15 PM London e post+pin korbe (PC + Chrome on thakte hobe).
-4. Oi 4 tar result dekhe thik hobe dine 1 ta na 2 ta (stayed-to-watch 45%+ hole 2 ta).
-5. Notun long bondho. 3 ta Short 5k+ views **ar** 50%+ stayed pele oi topic e long fire ashbe.
+4. Notun vertical Shorts batch 2 ("Which one are you?"): script draft 22 Dec, approval baki. Script: `Shorts_Vertical_Batch2_Scripts.md`, VO: `VO_Vertical_Batch2.txt`. Plan: 28 Dec Christmas Day + Oldest, 29 Dec Middle + Youngest (12 PM / 5 PM ET).
+5. Oi 4 tar result dekhe thik hobe dine 1 ta na 2 ta (stayed-to-watch 45%+ hole 2 ta).
+6. Notun long bondho. 3 ta Short 5k+ views **ar** 50%+ stayed pele oi topic e long fire ashbe.
 
 ---
 
