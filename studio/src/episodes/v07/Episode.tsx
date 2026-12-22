@@ -20,7 +20,7 @@ import type { Rig } from "../v04/people";
 import { Letterbox, Vignette, Flash } from "../v04/overlays";
 import { MemoryTint } from "../v06/overlays";
 import { getSet7, tagTexture, morph, scramble } from "./world";
-import { SHOTS, CUTS, END, THUMB7, type ActorSpec, type ShotDef, type WishTag } from "./shots";
+import { SHOTS, CUTS, END, THUMB7B, type ActorSpec, type ShotDef, type WishTag } from "./shots";
 import { GoldHud } from "./overlays";
 
 export const V07 = { fps: 30, seconds: END, width: 1920, height: 1080 };
@@ -166,7 +166,7 @@ export const V07Thumb: React.FC = () => {
   const outline = { WebkitTextStroke: `18px ${ink}`, paintOrder: "stroke fill", textShadow: `12px 12px 0 ${ink}` } as React.CSSProperties;
   return (
     <AbsoluteFill style={{ background: "#05070d" }}>
-      <ShotView idx={-1} t={0.6} def={THUMB7} />
+      <ShotView idx={-1} t={0.6} def={THUMB7B} />
       <div style={{ position: "absolute", left: 70, bottom: 70, font: "400 210px 'Archivo Black'", lineHeight: 1, color: "#F6F1E7", ...outline }}>DON'T <span style={{ color: "#ff5a4a" }}>GO</span></div>
     </AbsoluteFill>
   );

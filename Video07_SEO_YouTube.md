@@ -2,7 +2,7 @@
 
 **Title:** You Can Read Everyone's Christmas Wish for 24 Hours  (51 chars, title.py 94/100. Similar titles checked 9 Dec: "What If You Could See Everyone's Christmas Wish?" (What If Gerald, 61 views) and "What If You Knew What Everyone Wants for Christmas?" (What If Money, 0 views). Ours uses different wording.)
 **Backup title:** You Can See Everyone's Christmas Wish. Dad's Says You.
-**Thumbnail:** `studio\episodes\video07\renders\Video07_Thumbnail.jpg`. Night desert, a man by a fire with a big gold tag **TAKE MAX** over his head, Max small in the headlights. Overlay text: **DON'T GO**.
+**Thumbnail:** `studio\episodes\video07\renders\Video07_Thumbnail.jpg`. Night desert (new 22 Dec): Max in shock, big in front on the left; Dad behind him with a gold tag **TAKE MAX** over his head. Overlay text: **DON'T GO**.
 - The title promises the power (everyone's wish). The thumbnail shows the one wish that matters and the danger. No words are repeated.
 
 **Publish:** Tue 22 Dec 2026, 5:00 PM ET · Playlist: "Max's Story (Watch in Order)" · Category: Film & Animation · Not made for kids · Language: English · Captions: `studio\episodes\video07\renders\Video07_EN.srt`

@@ -506,8 +506,20 @@ export const THUMB7: ShotDef = { at: 0, set: "desert", light: L.desert, focus: [
   cam: (() => { const lx = DADX - MAXSTOPX, lz = DADZ - MAXSTOPZ, n = Math.hypot(lx, lz), ux = lx / n, uz = lz / n, px = uz * RS, pz = -ux * RS;
     const cx = MAXSTOPX - ux * 3.2 + px * 2.2, cz = MAXSTOPZ - uz * 3.2 + pz * 2.2;
     return S([cx, dy(cx, cz, 1.25), cz], [DADX + px * 0.2, dy(DADX, DADZ, 1.55), DADZ + pz * 0.2], 30); })(),
-  actors: [MAX(MAXSTOP, { keys: st(), face: face([0, "worried"]) }), DADA(DAD, { keys: st(), face: face([0, "neutral"]) }, { at: -1, text: "TAKE MAX", scale: 1.5, drop: 0.62 })],
+  actors: [MAX(MAXSTOP, { keys: st(), face: face([0, "worried"]) }), DADA(DAD, { keys: st(), face: face([0, "neutral"]) }, { at: -1, text: "TAKE MAX", scale: 1.35, drop: 0.2 })],
   update: (h, t) => desertNight(h, 1.3) };
+
+/** v2 (22 Dec): Max's face big in front, Dad and the TAKE MAX tag by the fire behind him */
+export const THUMB7B: ShotDef = (() => {
+  const lx = DADX - MAXSTOPX, lz = DADZ - MAXSTOPZ, n = Math.hypot(lx, lz), ux = lx / n, uz = lz / n, px = uz * RS, pz = -ux * RS;
+  const at = (u: number, p: number): [number, number] => [DADX + ux * u + px * p, DADZ + uz * u + pz * p], [mx, mz] = at(-1.6, -0.98), [cx, cz] = at(-3.3, 0), [tx, tz] = at(0, -0.85), y0 = duneY(DADX, DADZ);
+  return { at: 0, set: "desert", macro: true, focus: [mx, y0 + 1, mz], shadow: 6,
+    light: { ...L.desert, hemi: { sky: 0x7a8ad0, ground: 0x3a2a20, intensity: 0.9 }, key: { color: 0xffd9b0, intensity: 1.7, dir: [-ux * 3 + px * 3, 2.6, -uz * 3 + pz * 3], shadow: false }, rim: { color: 0xff9a4a, intensity: 2.2, dir: [ux * 4, 2.5, uz * 4] }, exposure: 1.3 },
+    cam: S([cx, y0 + 1.45, cz], [tx, y0 + 1.32, tz], 40),
+    actors: [MAX({ x: mx, y: y0, z: mz, yaw: yawTo([mx, mz], [cx, cz]) }, { keys: st(), face: face([0, "shock"]) }),
+      DADA({ ...DAD, yaw: yawTo([DADX, DADZ], [cx, cz]) }, { keys: st(), face: face([0, "worried"]) }, { at: -1, text: "TAKE MAX", scale: 1.35, drop: 0.2 })],
+    update: (h, t) => desertNight(h, 1.3, 0.45) } as ShotDef;
+})();
 
 export const END = 426.32;
 export const SHOTS = SHOTS_RAW;

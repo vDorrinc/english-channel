@@ -1,7 +1,7 @@
 # Video 08: YouTube SEO (yt-seo + yt-package)
 
 **Title:** What If Your Mom's Words Came True for 24 Hours?  (48 chars, vidIQ 99, chosen 13 Dec)
-**Thumbnail:** `studio\episodes\video08\renders\Video08_Thumbnail.jpg`. Mom in shock, hands up, the blue stone in her hand, a horse in the kitchen behind her. Overlay text: **DON'T SAY IT**.
+**Thumbnail:** `studio\episodes\video08\renders\Video08_Thumbnail.jpg`. New 22 Dec: Max big in front with his hand at Mom's mouth, Mom in shock, the horse behind them. Overlay text: **DON'T SAY IT**.
 - The title promises the power (her words come true). The thumbnail shows the first thing that went wrong (the horse) and the warning. No words are repeated.
 
 **Publish:** Fri 25 Dec 2026, 5:00 PM ET (10:00 PM London) · Playlist: "Max's Story (Watch in Order)" · Category: Film & Animation · Not made for kids · Language: English · Captions: `studio\episodes\video08\renders\Video08_EN.srt`

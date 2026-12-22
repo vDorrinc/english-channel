@@ -151,6 +151,7 @@ Shob gulo Studio te **Scheduled**, 5:00 PM ET e (= 22:00 GMT, Bangladesh e porer
 - ✅ Playlist "Max's Story (Watch in Order)" (Public, oldest first): Video 03 → Video 02.
 - ✅ Pinned comment "What's the first thing you'd change? 👇" Video 02 e post + pin kora hoyeche (5 Dec).
 - ✅ Shorts cover: V06 er 3 ta Short e o cover deya hoyeche (9 Dec): "SHE FELT MY TOE", "WHY IS SHE RED?", "SHE KNOWS IT'S YOU".
+- ✅ 22 Dec: V07 + V08 er notun thumbnail, Max er mukh samne (YouTube e bosano). Purono gulo `_old.jpg`. Render: `studio/episodes/render_long_thumbs.sh`.
 - ✅ Shorts cover: vertical 8 ta Short (26-29 Dec) e cover bosano hoyeche (22 Dec). Files: `studio/episodes/vshorts/covers/`, render: `covers.sh`.
 - ✅ Shorts cover: 9 ta Short e notun cover (boro white + yellow text, Max er chobi, red circle). Files: `studio\episodes\shorts\covers\`.
 - ✅ Long thumbnail redesign (3 Dec): Video 04 → "GONE AT / MIDNIGHT" (`video04\renders\Video04_Thumbnail.jpg`, purono ta `_old.jpg`), Video 03 → "SABER-TOOTH / BEHIND YOU" (`video03\renders\Video03_Thumbnail_v2.jpg`). Video 02 er "HE LEAVES TONIGHT" rakha hoyeche.

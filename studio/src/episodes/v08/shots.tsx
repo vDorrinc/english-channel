@@ -322,6 +322,12 @@ export const WORDS: [number, number][] = [[0, 0], [30.9, 0], [31.0, 1], [43.6, 1
 export const HUD_ON = (gt: number) => gt >= 0.8 && gt < 1e9;
 
 /** thumbnail: Mom with her hands over her mouth, the horse in the kitchen behind her */
+/** v2 (22 Dec): Max big in front with his hand over Mom's mouth, the horse behind them */
+export const THUMB8B: ShotDef = { at: 0, macro: true, set: "kitchen", light: { ...L.kitchenAM, fill: { color: 0xfff0e0, intensity: 2.0, dir: [1.2, 1.4, 5] } }, focus: [1.6, 1.2, 0], shadow: 4,
+  cam: S([1.75, 1.52, 2.1], [1.95, 1.44, 0], 40),
+  actors: [MOM({ x: 1.75, z: -0.05, yaw: -0.05 }, { keys: st(), face: face([0, "shock"]) }, stoneDim),
+    MAX({ x: 1.2, z: 0.3, yaw: 0.85 }, { keys: st({ sR: [-1.95, 0, -0.1], eR: [-0.05, 0, 0], sL: [-0.3, 0, -0.1] }), face: face([0, "shock"]) })],
+  props: [HORSE({ x: 2.6, z: -1.1, yaw: -0.45 }, { towel: true, chew: true })], update: noEnv };
 export const THUMB8: ShotDef = { at: 0, macro: true, set: "kitchen", light: L.kitchenAM, focus: [0.3, 1.3, -1.4], shadow: 4,
   cam: S([1.5, 1.5, 0.9], [0.55, 1.3, -1.5], 36),
   actors: [MOM({ x: 0.4, z: -1.0, yaw: 0.6 }, { keys: [[0, HANDS_MOUTH]], face: face([0, "shock"]) }, stoneDim)],

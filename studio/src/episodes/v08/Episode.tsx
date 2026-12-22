@@ -20,7 +20,7 @@ import type { Rig } from "../v04/people";
 import { Letterbox, Vignette, Flash } from "../v04/overlays";
 import { MemoryTint } from "../v06/overlays";
 import { getSet7, tagTexture, morph, scramble } from "../v07/world";
-import { SHOTS, CUTS, END, THUMB8, type ActorSpec, type ShotDef, type WishTag, type PropSpec } from "./shots";
+import { SHOTS, CUTS, END, THUMB8B, type ActorSpec, type ShotDef, type WishTag, type PropSpec } from "./shots";
 import { BlueHud } from "./overlays";
 
 export const V08 = { fps: 30, seconds: END, width: 1920, height: 1080 };
@@ -177,8 +177,8 @@ export const V08Thumb: React.FC = () => {
   const outline = { WebkitTextStroke: `18px ${ink}`, paintOrder: "stroke fill", textShadow: `12px 12px 0 ${ink}` } as React.CSSProperties;
   return (
     <AbsoluteFill style={{ background: "#05070d" }}>
-      <ShotView idx={-1} t={0.6} def={THUMB8} />
-      <div style={{ position: "absolute", right: 70, top: 60, font: "400 170px 'Archivo Black'", lineHeight: 1, color: "#F6F1E7", textAlign: "right", ...outline }}>DON'T<br /><span style={{ color: "#6aa8ff" }}>SAY IT</span></div>
+      <ShotView idx={-1} t={0.6} def={THUMB8B} />
+      <div style={{ position: "absolute", right: 50, top: 40, font: "400 165px 'Archivo Black'", lineHeight: 1, color: "#F6F1E7", textAlign: "right", ...outline }}>DON'T<br /><span style={{ color: "#6aa8ff" }}>SAY IT</span></div>
     </AbsoluteFill>
   );
 };
