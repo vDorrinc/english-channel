@@ -8,6 +8,7 @@ import { ThreeCanvas } from "@remotion/three";
 import { useThree } from "@react-three/fiber";
 import * as THREE from "three";
 import { LightRig } from "../../lib/lighting/LightRig";
+import { Cam } from "../../lib/camera/rig";
 import { CameraDirector } from "../../lib/camera/CameraDirector";
 import { Subtitles } from "../../lib/subtitles/Subtitles";
 import type { Word } from "../../lib/subtitles/phrases";
@@ -90,7 +91,7 @@ const Prop: React.FC<{ spec: VProp; t: number }> = ({ spec, t }) => {
   useLayoutEffect(() => { spec.update?.(o, t); });
   return null;
 };
-const View: React.FC<{ n: number; i: number; t: number }> = ({ n, i, t }) => {
+const View: React.FC<{ n: number; i: number; t: number; cover?: VDef["cam"] }> = ({ n, i, t, cover }) => {
   const f = FILMS[n], s = f.defs[i], dur = f.cuts[i + 1] - f.cuts[i], k = `${n}-${i}-`;
   return (
     <AbsoluteFill style={{ backgroundColor: "#05070d" }}>
@@ -99,10 +100,10 @@ const View: React.FC<{ n: number; i: number; t: number }> = ({ n, i, t }) => {
         <Stage key={k + "set"} def={s} t={t} />
         {(s.actors ?? []).map((a) => <Actor key={k + a.id} spec={a} t={t} />)}
         {(s.props ?? []).map((p) => <Prop key={k + p.id} spec={p} t={t} />)}
-        <CameraDirector t={t} shots={[{ start: 0, end: dur, cam: s.cam }]} ctx={{}} />
+        <CameraDirector t={t} shots={[{ start: 0, end: dur, cam: cover ?? s.cam }]} ctx={{}} />
       </ThreeCanvas>
       <Vignette k={0.35} />
-      <AbsoluteFill>{s.ov?.(t, dur)}</AbsoluteFill>
+      {!cover && <AbsoluteFill>{s.ov?.(t, dur)}</AbsoluteFill>}
     </AbsoluteFill>
   );
 };
@@ -121,5 +122,30 @@ export const VShortSheet: React.FC<{ n: number }> = ({ n }) => {
   loadBrandFonts(); const fr = useCurrentFrame(), i = fr >> 1, f = FILMS[n - 1], dur = f.cuts[i + 1] - f.cuts[i];
   return <AbsoluteFill><View n={n - 1} i={i} t={dur * (fr % 2 ? 0.85 : 0.2)} /></AbsoluteFill>;
 };
-/** covers: the opening action with its hook text, no captions (frame n-1 = Short n) */
-export const VShortCovers: React.FC = () => { loadBrandFonts(); const n = useCurrentFrame(); return <View n={n} i={0} t={[0.98, 0.55, 0.5, 0.7][n]} />; };
+/** covers (frame n-1 = Short n): one shot without its overlay, its own camera, big two-line text in the channel's cover style */
+type Cover = { i: number; t: number; pos: [number, number, number]; look: [number, number, number]; fov: number; top: string; bottom: string; size?: number; size2?: number; y?: number; circle?: [number, number, number]; bright?: number };
+const COVERS: Cover[] = [
+  { i: 0, t: 0.98, pos: [1.95, 1.6, 2.7], look: [1.95, 1.48, 0], fov: 52, top: "SLAPPED", bottom: "BY MYSELF", size2: 152 },
+  { i: 0, t: 0.55, pos: [0.3, 1.7, 2.1], look: [0.3, 1.6, -0.3], fov: 46, top: "IT WON'T", bottom: "STOP", size2: 250 },
+  { i: 0, t: 0.5, pos: [2.02, 1.6, 2.7], look: [2.02, 1.48, 0], fov: 52, top: "MOM, STOP!", bottom: "$400,000", size: 135, size2: 175 },
+  { i: 0, t: 0.7, pos: [1.6, 1.65, 2.6], look: [1.62, 1.55, -0.1], fov: 54, top: "DON'T LET", bottom: "MOM TALK", size2: 155 },
+  { i: 1, t: 4.7, pos: [0.7, 1.35, 2.15], look: [0.7, 1.18, -0.6], fov: 50, top: "ONE GIFT", bottom: "ALL YEAR", size2: 165 },
+  { i: 1, t: 0.4, pos: [0.12, 1.15, 1.75], look: [0.1, 1.06, -0.1], fov: 50, top: "ONE", bottom: "SECOND?", size: 190, size2: 180, y: 60 },
+  { i: 0, t: 1.75, pos: [0.95, 1.3, 4.35], look: [0.82, 1.2, 1.0], fov: 50, top: "THEY LEFT", bottom: "WITHOUT ME", size2: 130 },
+  { i: 0, t: 0.7, pos: [-0.52, 1.1, 2.4], look: [-0.6, 0.52, -0.7], fov: 54, top: "WHY ISN'T IT", bottom: "PLUGGED IN?", size: 118, size2: 124, y: 70, circle: [384, 1590, 180] },
+];
+const bold = (size: number, color: string): React.CSSProperties => ({ font: `400 ${size}px 'Archivo Black'`, color, lineHeight: 0.98, whiteSpace: "nowrap", letterSpacing: 1,
+  WebkitTextStroke: `${Math.round(size * 0.13)}px #111014`, paintOrder: "stroke fill", textShadow: `0 ${Math.round(size * 0.07)}px 0 #111014` });
+export const VShortCovers: React.FC = () => {
+  loadBrandFonts(); const n = useCurrentFrame(), c = COVERS[n];
+  return (
+    <AbsoluteFill>
+      <AbsoluteFill style={{ filter: `brightness(${c.bright ?? 1.12}) saturate(1.08)` }}><View n={n} i={c.i} t={c.t} cover={Cam.static(c.pos, c.look, c.fov)} /></AbsoluteFill>
+      <AbsoluteFill style={{ background: "linear-gradient(180deg, rgba(0,0,0,.45) 0%, rgba(0,0,0,0) 32%)" }} />
+      {c.circle && <div style={{ position: "absolute", left: c.circle[0] - c.circle[2], top: c.circle[1] - c.circle[2], width: c.circle[2] * 2, height: c.circle[2] * 2, borderRadius: "50%", border: "16px solid #E3241B", boxShadow: "0 0 0 5px rgba(0,0,0,.35), inset 0 0 0 5px rgba(0,0,0,.25)" }} />}
+      <div style={{ position: "absolute", left: 0, right: 0, top: c.y ?? 120, display: "flex", flexDirection: "column", alignItems: "center" }}>
+        <div style={bold(c.size ?? 155, "#FFFFFF")}>{c.top}</div><div style={bold(c.size2 ?? 170, "#FFCC1F")}>{c.bottom}</div>
+      </div>
+    </AbsoluteFill>
+  );
+};
