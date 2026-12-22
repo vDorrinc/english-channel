@@ -1,6 +1,6 @@
 # Vertical Shorts, batch 2: "Which one are you?" (4 scripts)
 
-**Status:** draft 22 Dec 2026, waiting for approval. Proposed dates: Christmas Day + Oldest 28 Dec, Middle + Youngest 29 Dec (12 PM / 5 PM ET).
+**Status:** scripts approved 22 Dec 2026 and built the same day (`studio/episodes/vshorts/renders/VShort_5..8_FINAL.mp4`; 44.0, 34.8, 44.1, 42.8 s). Upload waits for the OK. Proposed dates: Christmas Day + Oldest 28 Dec, Middle + Youngest 29 Dec (12 PM / 5 PM ET).
 
 Native 9:16. One whole life in under a minute, told through one object or one line that comes back at the end. Every script stands alone (no lore).
 **Our own take:** family roles instead of countries, each Short opens on a physical action, and one joke pays off in old age. No globe, no spin, no odds line, no "top comment picks" ending.

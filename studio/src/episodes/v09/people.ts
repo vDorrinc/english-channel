@@ -12,7 +12,7 @@ import { MAX_COLORS } from "../../lib/max/buildMax";
 import { buildMaxV4, buildPerson, type Rig } from "../v04/people";
 import * as T from "../v04/tex";
 
-const recolour = (root: THREE.Object3D, map: Record<number, number>) => {
+export const recolour = (root: THREE.Object3D, map: Record<number, number>) => {
   const done = new Map<THREE.Material, THREE.Material>();
   root.traverse((o) => {
     const m = o as THREE.Mesh; if (!m.isMesh) return;

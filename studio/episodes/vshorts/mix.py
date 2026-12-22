@@ -37,6 +37,16 @@ def sneaky(sec, bpm=112): # original pizzicato comedy bed
         if m: b = pluck(m + 12, 0.35); x[s:s + len(b)] += 0.28 * b
     return st(x[:int(SR * sec)])
 
+def crash(): # lamp: a thump and a spray of small glass rings
+    x = np.zeros(int(SR * 0.9)); t = T(0.2); x[:len(t)] += 0.7 * lp(rs.randn(len(t)), 4) * np.exp(-26 * t)
+    for _ in range(26): s = int(rs.uniform(0, 0.4) * SR); q = T(0.3); x[s:s + len(q)] += rs.uniform(.04, .13) * np.sin(2 * np.pi * rs.uniform(2200, 6200) * q) * np.exp(-22 * q)
+    return st(x)
+def vroom(d, up=True): # small car pulling away / passing
+    t = T(d); fr = 62 + (70 if up else -18) * t / d; ph = 2 * np.pi * np.cumsum(fr) / SR
+    return st((0.35 * np.sin(ph) + 0.22 * np.sin(2 * ph + 0.4) + 0.12 * lp(rs.randn(len(t)), 9)) * np.exp(-1.1 * t / d) * np.minimum(1, t * 12))
+def printer_(d): x = np.concatenate([lp(rs.randn(int(SR * 0.09)), 6) * np.hanning(int(SR * 0.09)) * (0.5 if i % 4 else 0.9) for i in range(int(d / 0.09))]); return st(0.8 * x)
+def steps(a, n, gap=0.3): return [(f("v2/thud"), a + i * gap, -21, 0.25) for i in range(n)]
+
 def events(n, t, end):
     """(sound, time, gain dB[, max seconds])"""
     if n == 1: return [(slap(), 0.20, -2), (f("pub/whoosh"), 0.05, -12), (f("v2/thud"), 1.05, -13), *[(f("v2/tick"), t(1, 7) + i * 0.45, -10, 0.4) for i in range(5)],
@@ -49,6 +59,15 @@ def events(n, t, end):
     if n == 3: return [(f("pub/whoosh"), 0.0, -8), (f("v2/thud"), 0.26, -6), *[(bell(x), t(1, w), -14) for x, w in ((880, 3), (990, 5), (1100, 6), (1180, 7))],
         (f("v3/synth_error"), t(2, 2), -12), (f("v3/synth_error"), t(2, 5), -14), (bell(1320), t(2, 10), -8), (f("v2/shimmer"), t(2, 10), -13, 3), (f("v2/rustle"), t(3, 1), -14, 0.6),
         (f("v2/tick"), t(4) + 0.2, -12, 0.3), (spin(t(4, 6) - t(4, 4)), t(4, 4), -14), (f("pub/ding"), t(4, 6), -12), (f("v2/shimmer"), t(4, 15), -12, 4), (f("v2/thud"), t(5) + 0.85, -14), (f("v7/ring"), t(5, 5), -20, 1.0)]
+    if n == 5: return [(f("v2/rustle"), 0.05, -6, 1.1), (f("pub/whoosh"), 0.0, -15), (f("v2/rustle"), 1.3, -15, 0.5), (pop(), t(0, 8), -12), (bell(660), t(1, 7), -13), (f("v2/shimmer"), t(2, 7), -14, 2.5), (pop(), t(3, 9) - 0.2, -8), (f("pub/ding"), t(3, 9), -15),
+        (f("pub/ding"), t(4, 4), -14), (f("v3/synth_error"), t(4, 13), -17), *[(pop(), t(5, 8) + i * 0.15, -7) for i in range(4)], (f("v3/crowd_cheer"), t(5, 8), -19, 1.9), (f("v3/wind_pine"), t(6), -20, t(7, 3) - t(6)), *[(f("pub/step_snow"), t(6) + i * 0.4, -11, 0.3) for i in range(3)],
+        *[(f("v4/click"), t(7, 3) + i * 0.07, -8) for i in range(7)], (f("v2/thud"), t(7, 3), -8), (f("v2/shimmer"), t(7, 3) + 0.1, -9, 5), (bell(880), t(8, 6), -13), (bell(1175), t(8, 6) + 0.22, -13)]
+    if n == 6: return [(f("pub/whoosh"), 0.0, -10), (f("v2/thud"), 0.28, -7), *steps(t(0, 15) + 0.35, 4, 0.22), *[(f("v2/tick"), t(1) + i * 0.16, -11, 0.15) for i in range(12)], (slap(), t(2, 3) + 0.2, -10), (crash(), t(2, 3) + 0.5, -3), (f("v3/synth_error"), t(2, 6), -17), (f("pub/ding"), t(3, 6) - 0.1, -12), (f("pub/ding"), t(3, 9), -10),
+        *steps(t(4), 4, 0.24), (f("v2/thud"), t(4, 8), -13), (f("v7/ring"), t(5, 1), -17, 1.2), (printer_(1.2), t(5, 10) - 0.1, -11), (creak(), t(5, 10) + 0.2, -17), *steps(t(6), 6, 0.33), (vroom(1.3, False), t(6, 9) - 0.35, -6), (f("pub/whoosh"), t(6, 9) + 0.05, -5), (f("v2/thud"), t(6, 9), -10), (f("v2/shimmer"), t(7, 2), -13, 4), *steps(t(8), 6, 0.45)]
+    if n == 7: return [(vroom(2.6), 0.0, -5), (vroom(1.4), t(1), -17), (f("pub/sting_surprise"), t(1, 11), -15, 1.2), *[(pop(), t(2, w), -9) for w in (11, 14, 17)], (bell(330, 0.6), t(2, 20), -11), (f("v2/tick"), t(3, 3), -12, 0.3), (f("pub/whoosh"), t(3, 9), -15), (f("v3/synth_error"), t(3, 14), -15), (pop(), t(4, 6), -6), (f("v2/shimmer"), t(4, 6), -17, 1),
+        *[(f("v2/tick"), t(4, 7) + i * 0.62, -7, 0.3) for i in range(4)], (f("v2/thud"), t(5, 7), -14), (f("v7/ring"), t(5, 11), -18, 0.9), (f("v7/ring"), t(5, 13), -17, 1.1), (f("v3/crowd_talking"), t(6), -23, t(7) - t(6)), *[(bell(660 + 80 * i, 0.4), t(7, 5) + i * 0.38, -13) for i in range(4)], *[(bell(660 + 80 * i, 0.3), t(7, 9) + i * 0.13, -13) for i in range(4)], (f("v2/thud"), t(8) + 0.15, -5), (vroom(1.6), t(8, 1), -16), (f("v2/shimmer"), t(8, 3), -13, 4)]
+    if n == 8: return [*[(f("v4/click"), i * 0.115 + (i % 3) * 0.015, -7) for i in range(20)], (f("v3/synth_powerdown"), t(0, 11), -15), (pop(), t(1, 5), -13), (f("v2/rustle"), t(2), -13, 0.6), *[(f("v4/scribble"), t(2, 7) + i * 0.25, -11, 0.2) for i in range(2)], (f("pub/ding"), t(3, 12), -12), (f("pub/sting_surprise"), t(3, 13), -14, 1.2), (f("v2/thud"), t(3, 22), -6),
+        *steps(t(4), 4, 0.28), (f("v2/tick"), t(4, 16), -9, 0.3), (f("v2/rustle"), t(4, 16), -15, 0.6), (f("pub/ding"), t(5, 4), -13), *[(f("v2/tick"), t(5, 10) + i * 0.2, -10, 0.15) for i in range(6)], (bell(880), t(6, 7), -14), (f("v4/click"), t(6, 10), -7), *[(bell(520, 0.3), t(7) - 0.1 + i * 0.45, -13) for i in range(2)], (f("v3/synth_powerdown"), t(7, 4), -9), (pop(), t(8, 2) + 0.05, -4), (f("v2/shimmer"), t(8, 4), -13, 4)]
     return [(slap(), 0.18, -12), (pop(), t(1, 14), -4), (f("v2/thud"), t(1, 14) + 0.06, -10), (f("pub/whoosh"), t(2) + 0.2, -13), (f("v2/shimmer"), t(2, 7), -16, 2.5), (pop(), t(2, 8), -12), (pop(), t(2, 10), -12),
         (f("v2/thud"), t(2, 11) + 0.1, -3), (f("v2/shimmer"), t(4, 4), -15, 3.5), (pop(), t(5) - 0.55, -4), (f("pub/sting_surprise"), t(5) - 0.45, -15, 1.5)]
 
@@ -57,6 +76,10 @@ def music(n, t, end):
     if n == 1: return [(f("v3/2_iceage_Standoff"), 8, 0, t(4), -15), (f("v3/6_end_A_Single_Step"), 4, t(4), end, -13)]
     if n == 2: return [(f("v3/3_camp_Scale_The_Mountain"), 12, 0, end, -15)]
     if n == 3: return [(sneaky(t(4) + 0.5), 0, 0, t(4), -13), (f("v3/6_end_A_Single_Step"), 4, t(4), end, -12)]
+    if n == 5: return [(sneaky(t(6)), 0, 0, t(6) - 0.1, -13), (f("v3/6_end_A_Single_Step"), 4, t(6), end, -12)]
+    if n == 6: return [(sneaky(t(7)), 0, 0, t(6, 9) - 0.1, -13), (f("v3/6_end_A_Single_Step"), 4, t(7) - 0.1, end, -11)]
+    if n == 7: return [(sneaky(t(6)), 0, 0, t(6) - 0.1, -13), (f("v3/6_end_A_Single_Step"), 4, t(6), end, -12)]
+    if n == 8: return [(sneaky(end), 0, 0, t(6) - 0.1, -13), (f("v3/6_end_A_Single_Step"), 4, t(6), t(7), -13), (sneaky(end), 0, t(8) - 0.1, end, -11)]
     return [(sneaky(end), 0, 0, t(4) - 0.1, -12), (f("v3/6_end_A_Single_Step"), 4, t(4), t(5) - 0.55, -14), (sneaky(end), 0, t(5) - 0.1, end, -11)]
 
 def put(buf, x, at, g, dur=None, fi=0.004, fo=0.06):

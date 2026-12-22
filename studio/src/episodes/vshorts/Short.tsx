@@ -1,6 +1,6 @@
 /**
  * The vertical Shorts (1080×1920, 30 fps, silent; the mix is muxed afterwards).
- *   <VShort n={1..4}/>   the full Short with captions     <VShortSheet n/>  two frames per shot (layout check)
+ *   <VShort n={1..8}/>   the full Short with captions     <VShortSheet n/>  two frames per shot (layout check)
  */
 import React, { useLayoutEffect, useMemo } from "react";
 import { AbsoluteFill, useCurrentFrame } from "remotion";
@@ -15,20 +15,30 @@ import { loadBrandFonts } from "../../lib/util/fonts";
 import { Vignette } from "../v04/overlays";
 import { animate } from "../v04/anim";
 import { getSet7 } from "../v07/world";
-import { SHORTS } from "./shots";
+import { SHORTS as BATCH1 } from "./shots";
+import { SHORTS2 } from "./shots2";
 import type { TFn, VActor, VDef, VProp } from "./kit";
 import s1 from "../../../public/episodes/vshorts/s1.json";
 import s2 from "../../../public/episodes/vshorts/s2.json";
 import s3 from "../../../public/episodes/vshorts/s3.json";
 import s4 from "../../../public/episodes/vshorts/s4.json";
+import s5 from "../../../public/episodes/vshorts/s5.json";
+import s6 from "../../../public/episodes/vshorts/s6.json";
+import s7 from "../../../public/episodes/vshorts/s7.json";
+import s8 from "../../../public/episodes/vshorts/s8.json";
 
-const DATA = [s1, s2, s3, s4] as { estimated: boolean; seconds: number; lines: Word[][] }[];
+const SHORTS = [...BATCH1, ...SHORTS2];
+const DATA = [s1, s2, s3, s4, s5, s6, s7, s8] as { estimated: boolean; seconds: number; lines: Word[][] }[];
 const FPS = 30;
 const KEYS = [
   ["ten seconds", "poison.", "four minutes", "bus.", "sandwich.", "Sixty years."],
   ["doubled", "thousand", "million.", "two thousand pounds.", "Minute twenty nine.", "twice"],
   ["trash?", "twenty years.", "Zero.", "Four dollars.", "Four hundred thousand.", "voicemail,", "call her back."],
   ["mouth?", "comes true.", "horse.", "cats and dogs.", "baby."],
+  ["twice?", "both,\"", "lights", "Grandma", "Max.\"", "July.", "dark.", "every light", "for you.", "two gifts."],
+  ["one second\"?", "lamp.", "trouble.", "phone.", "same day.", "your room", "printer.", "arm", "lets you.", "Longest second"],
+  ["without you?", "middle child.", "eleven miles", "dog's name.", "elbow.", "blue.", "four days.", "both call you.", "Twice.", "anybody"],
+  ["plugged in?", "youngest child.", "two other names", "\"Sure.\"", "EIGHT!\"", "a week.", "measured", "surgeon.", "plugged in.", "three seconds.", "unplug it."],
 ];
 
 const FILMS = SHORTS.map((shots, n) => {

@@ -1,0 +1,594 @@
+{
+"estimated": false,
+"seconds": 42.76,
+"lines": [
+[
+{
+"text": "You've",
+"start": 0.0,
+"end": 0.3
+},
+{
+"text": "played",
+"start": 0.3,
+"end": 0.5
+},
+{
+"text": "this",
+"start": 0.5,
+"end": 0.68
+},
+{
+"text": "game",
+"start": 0.68,
+"end": 0.86
+},
+{
+"text": "for",
+"start": 0.86,
+"end": 1.1
+},
+{
+"text": "two",
+"start": 1.1,
+"end": 1.48
+},
+{
+"text": "years.",
+"start": 1.48,
+"end": 2.0
+},
+{
+"text": "Why",
+"start": 2.48,
+"end": 2.66
+},
+{
+"text": "isn't",
+"start": 2.66,
+"end": 2.94
+},
+{
+"text": "your",
+"start": 2.94,
+"end": 3.12
+},
+{
+"text": "controller",
+"start": 3.12,
+"end": 3.62
+},
+{
+"text": "plugged",
+"start": 3.62,
+"end": 4.04
+},
+{
+"text": "in?",
+"start": 4.04,
+"end": 4.22
+}
+],
+[
+{
+"text": "Because",
+"start": 4.34,
+"end": 4.52
+},
+{
+"text": "you're",
+"start": 4.52,
+"end": 4.86
+},
+{
+"text": "the",
+"start": 4.86,
+"end": 5.0
+},
+{
+"text": "youngest",
+"start": 5.0,
+"end": 5.38
+},
+{
+"text": "child.",
+"start": 5.38,
+"end": 5.94
+},
+{
+"text": "\"You're",
+"start": 6.4,
+"end": 6.48
+},
+{
+"text": "doing",
+"start": 6.48,
+"end": 6.76
+},
+{
+"text": "great,\"",
+"start": 6.76,
+"end": 7.28
+},
+{
+"text": "says",
+"start": 7.56,
+"end": 7.64
+},
+{
+"text": "your",
+"start": 7.64,
+"end": 7.82
+},
+{
+"text": "brother.",
+"start": 7.82,
+"end": 8.06
+}
+],
+[
+{
+"text": "At",
+"start": 8.5,
+"end": 8.64
+},
+{
+"text": "eight,",
+"start": 8.64,
+"end": 9.0
+},
+{
+"text": "everything",
+"start": 9.3,
+"end": 9.64
+},
+{
+"text": "you",
+"start": 9.64,
+"end": 9.94
+},
+{
+"text": "own",
+"start": 9.94,
+"end": 10.24
+},
+{
+"text": "has",
+"start": 10.24,
+"end": 10.48
+},
+{
+"text": "two",
+"start": 10.48,
+"end": 10.86
+},
+{
+"text": "other",
+"start": 10.86,
+"end": 11.18
+},
+{
+"text": "names",
+"start": 11.18,
+"end": 11.48
+},
+{
+"text": "in",
+"start": 11.48,
+"end": 11.7
+},
+{
+"text": "it.",
+"start": 11.7,
+"end": 11.9
+}
+],
+[
+{
+"text": "At",
+"start": 12.08,
+"end": 12.18
+},
+{
+"text": "thirteen,",
+"start": 12.18,
+"end": 12.82
+},
+{
+"text": "you",
+"start": 13.02,
+"end": 13.18
+},
+{
+"text": "ask",
+"start": 13.18,
+"end": 13.44
+},
+{
+"text": "to",
+"start": 13.44,
+"end": 13.72
+},
+{
+"text": "stay",
+"start": 13.72,
+"end": 14.14
+},
+{
+"text": "out",
+"start": 14.14,
+"end": 14.48
+},
+{
+"text": "until",
+"start": 14.48,
+"end": 14.9
+},
+{
+"text": "eleven.",
+"start": 14.9,
+"end": 15.36
+},
+{
+"text": "Your",
+"start": 15.74,
+"end": 15.94
+},
+{
+"text": "mom",
+"start": 15.94,
+"end": 16.16
+},
+{
+"text": "says,",
+"start": 16.16,
+"end": 16.46
+},
+{
+"text": "\"Sure.\"",
+"start": 16.9,
+"end": 17.0
+},
+{
+"text": "Your",
+"start": 17.48,
+"end": 17.66
+},
+{
+"text": "sister",
+"start": 17.66,
+"end": 17.92
+},
+{
+"text": "screams,",
+"start": 17.92,
+"end": 18.34
+},
+{
+"text": "\"I",
+"start": 18.68,
+"end": 18.84
+},
+{
+"text": "had",
+"start": 18.84,
+"end": 19.06
+},
+{
+"text": "to",
+"start": 19.06,
+"end": 19.2
+},
+{
+"text": "be",
+"start": 19.2,
+"end": 19.36
+},
+{
+"text": "home",
+"start": 19.36,
+"end": 19.58
+},
+{
+"text": "at",
+"start": 19.58,
+"end": 19.74
+},
+{
+"text": "EIGHT!\"",
+"start": 19.74,
+"end": 20.16
+}
+],
+[
+{
+"text": "At",
+"start": 20.62,
+"end": 20.82
+},
+{
+"text": "nineteen,",
+"start": 20.82,
+"end": 21.42
+},
+{
+"text": "you",
+"start": 21.78,
+"end": 22.12
+},
+{
+"text": "move",
+"start": 22.12,
+"end": 22.4
+},
+{
+"text": "out.",
+"start": 22.4,
+"end": 22.7
+},
+{
+"text": "Your",
+"start": 22.98,
+"end": 23.12
+},
+{
+"text": "mom",
+"start": 23.12,
+"end": 23.46
+},
+{
+"text": "cries",
+"start": 23.46,
+"end": 24.04
+},
+{
+"text": "for",
+"start": 24.04,
+"end": 24.42
+},
+{
+"text": "a",
+"start": 24.42,
+"end": 24.6
+},
+{
+"text": "week.",
+"start": 24.6,
+"end": 24.96
+},
+{
+"text": "When",
+"start": 25.24,
+"end": 25.36
+},
+{
+"text": "your",
+"start": 25.36,
+"end": 25.5
+},
+{
+"text": "brother",
+"start": 25.5,
+"end": 25.8
+},
+{
+"text": "left,",
+"start": 25.8,
+"end": 26.18
+},
+{
+"text": "she",
+"start": 26.36,
+"end": 26.58
+},
+{
+"text": "measured",
+"start": 26.58,
+"end": 26.98
+},
+{
+"text": "his",
+"start": 26.98,
+"end": 27.2
+},
+{
+"text": "room.",
+"start": 27.2,
+"end": 27.58
+}
+],
+[
+{
+"text": "At",
+"start": 27.76,
+"end": 27.9
+},
+{
+"text": "forty,",
+"start": 27.9,
+"end": 28.32
+},
+{
+"text": "you're",
+"start": 28.6,
+"end": 28.88
+},
+{
+"text": "a",
+"start": 28.88,
+"end": 29.1
+},
+{
+"text": "surgeon.",
+"start": 29.1,
+"end": 29.5
+},
+{
+"text": "At",
+"start": 29.5,
+"end": 30.24
+},
+{
+"text": "dinner,",
+"start": 30.24,
+"end": 30.72
+},
+{
+"text": "your",
+"start": 31.04,
+"end": 31.14
+},
+{
+"text": "sister",
+"start": 31.14,
+"end": 31.54
+},
+{
+"text": "still",
+"start": 31.54,
+"end": 32.02
+},
+{
+"text": "cuts",
+"start": 32.02,
+"end": 32.34
+},
+{
+"text": "up",
+"start": 32.34,
+"end": 32.58
+},
+{
+"text": "your",
+"start": 32.58,
+"end": 32.74
+},
+{
+"text": "food.",
+"start": 32.74,
+"end": 33.1
+}
+],
+[
+{
+"text": "At",
+"start": 33.4,
+"end": 33.54
+},
+{
+"text": "seventy,",
+"start": 33.54,
+"end": 34.08
+},
+{
+"text": "your",
+"start": 34.52,
+"end": 34.66
+},
+{
+"text": "brother",
+"start": 34.66,
+"end": 35.1
+},
+{
+"text": "hands",
+"start": 35.1,
+"end": 35.48
+},
+{
+"text": "you",
+"start": 35.48,
+"end": 35.68
+},
+{
+"text": "a",
+"start": 35.68,
+"end": 35.78
+},
+{
+"text": "controller.",
+"start": 35.78,
+"end": 36.24
+},
+{
+"text": "This",
+"start": 36.66,
+"end": 36.86
+},
+{
+"text": "one's",
+"start": 36.86,
+"end": 37.16
+},
+{
+"text": "plugged",
+"start": 37.16,
+"end": 37.36
+},
+{
+"text": "in.",
+"start": 37.36,
+"end": 37.62
+}
+],
+[
+{
+"text": "You",
+"start": 37.84,
+"end": 37.94
+},
+{
+"text": "lose",
+"start": 37.94,
+"end": 38.28
+},
+{
+"text": "in",
+"start": 38.28,
+"end": 38.54
+},
+{
+"text": "three",
+"start": 38.54,
+"end": 38.76
+},
+{
+"text": "seconds.",
+"start": 38.76,
+"end": 39.24
+}
+],
+[
+{
+"text": "So",
+"start": 39.64,
+"end": 39.7
+},
+{
+"text": "you",
+"start": 39.7,
+"end": 39.88
+},
+{
+"text": "unplug",
+"start": 39.88,
+"end": 40.36
+},
+{
+"text": "it.",
+"start": 40.36,
+"end": 40.64
+},
+{
+"text": "Much",
+"start": 40.64,
+"end": 41.0
+},
+{
+"text": "better.",
+"start": 41.0,
+"end": 41.46
+}
+]
+]
+}
