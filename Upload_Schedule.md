@@ -164,3 +164,6 @@ Shob gulo Studio te **Scheduled**, 5:00 PM ET e (= 22:00 GMT, Bangladesh e porer
 - 📊 19 Dec weekly report: `Weekly_Report_2026-12-19.md`. 13.1k views (Berries 9.8k), long mot er 0.5%. V03 A/B test sesh: winner nei (impression kom). Long er prothom 30–60 s e beshir bhag lok chole jay. Proposal (OK baki): V07 er 0:12–0:24 backstory choto kora, January theke shoptahe 1 ta long.
 - ⏳ 15 Dec er por: V05 er pinned comment "You can see every lie for 24 hours. Who are you scared to ask? 👇" + end screen.
 - ⏳ 11 Dec er por: V04 er 3 ta Short e "Related video" = Video 04. Pinned comment o tokhon.
+
+## Purono long video kothay (23 Dec 2026)
+V02–V07 ar V09-er final, ar V04–V07-er clean (subtitle chhara) video ekhon portable drive-e: `D:\video graphy\Maxed Out What If Long Videos`. PC te ar nai. 30 ta Short-er copy: `D:\video graphy\Maxed Out What If Shorts`.
