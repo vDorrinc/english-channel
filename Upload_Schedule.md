@@ -121,7 +121,7 @@
 
 3. Notun vertical Short ✅ scheduled 21 Dec (upload file <10 MB: `studio/episodes/vshorts/renders/upload/`). Script: `Shorts_Vertical_Batch1_Scripts.md`. Baki: Horse e Related video = V08 (V08 upload er por). Pinned comment: OK peyechi 21 Dec; private video te comment jay na, tai 4 ta auto task (pin-comment-sandwich/dollar/box/horse) 26-27 Dec 5:15 PM ar 10:15 PM London e post+pin korbe (PC + Chrome on thakte hobe).
 4. Notun vertical Shorts batch 2 ("Which one are you?"): script approve hoyeche ar 4 ta final render ready (VShort_5–8_FINAL.mp4, QA pass, 22 Dec). YouTube e scheduled (Christmas Day utxCYWuDch0, Oldest YKgwQHpIFXw, Middle iZb0gNGGrTM, Youngest 134VpbUR3og); pinned comment er approval baki. Script: `Shorts_Vertical_Batch2_Scripts.md`, VO: `VO_Vertical_Batch2.txt`. Plan: 28 Dec Christmas Day + Oldest, 29 Dec Middle + Youngest (12 PM / 5 PM ET).
-5. Vertical Shorts batch 3 (New Year, 30-31 Dec): 4 ta video 23 Dec banano sesh (S9-S12, QA pass, cover shoho). Upload ar schedule er OK baki. `Shorts_Vertical_Batch3_Scripts.md`, VO text `VO_Vertical_Batch3.txt`.
+5. Vertical Shorts batch 3 (New Year, 30-31 Dec): 4 ta video 23 Dec banano sesh (S9-S12, QA pass, cover shoho). 23 Dec e upload ar schedule kora: C1 xHE826cD1zg (30 Dec 5 PM), C2 RP8fqu3XxJ8 (30 Dec 10 PM), C3 Bz5KrHlTbL8 (31 Dec 5 PM), C4 q5hmvQN2FjQ (31 Dec 10 PM), London time. Pinned comment er OK baki. `Shorts_Vertical_Batch3_Scripts.md`, VO text `VO_Vertical_Batch3.txt`.
 5. Oi 4 tar result dekhe thik hobe dine 1 ta na 2 ta (stayed-to-watch 45%+ hole 2 ta).
 6. Notun long bondho. 3 ta Short 5k+ views **ar** 50%+ stayed pele oi topic e long fire ashbe.
 

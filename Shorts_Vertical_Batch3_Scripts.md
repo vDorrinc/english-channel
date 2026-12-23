@@ -1,6 +1,6 @@
 # Vertical Shorts, batch 3: New Year (4 scripts)
 
-**Status:** scripts approved and videos built 23 Dec 2026 as S9-S12 (41.0, 33.5, 35.1, 36.2 s), QA passed, covers made. Not uploaded: upload and scheduling need the user's OK. VO used 2,259 ElevenLabs credits. Finals: `studio/episodes/vshorts/renders/VShort_9..12_FINAL.mp4`; covers: `studio/episodes/vshorts/covers/cover_s9..s12.jpg`.
+**Status:** scripts approved and videos built 23 Dec 2026 as S9-S12 (41.0, 33.5, 35.1, 36.2 s), QA passed, covers made. Uploaded and scheduled 23 Dec with covers: C1 xHE826cD1zg (30 Dec 5 PM), C2 RP8fqu3XxJ8 (30 Dec 10 PM), C3 Bz5KrHlTbL8 (31 Dec 5 PM), C4 q5hmvQN2FjQ (31 Dec 10 PM), London time. Pinned comments still need the user's OK. VO used 2,259 ElevenLabs credits. Finals: `studio/episodes/vshorts/renders/VShort_9..12_FINAL.mp4`; covers: `studio/episodes/vshorts/covers/cover_s9..s12.jpg`.
 
 Native 9:16, 1080x1920. Every script stands alone (no lore), opens on a physical action, and brings its first object back at the end.
 Voice: `Voice_MaxedOutWhatIf.md`. VO: "Aminmax", speed 0.90. The text to paste is in `VO_Vertical_Batch3.txt`.
