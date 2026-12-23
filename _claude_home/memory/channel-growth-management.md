@@ -29,3 +29,5 @@ Key findings (3 Dec): the 1,025 subs came from old reused concert-clip Shorts (n
 **Every Short needs a cover (user asked 2026-12-22):** make one with each new vertical Short and set it in Studio (Details > Thumbnail > Upload file) at upload time. **Why:** the first 8 vertical Shorts went up with auto frames and the user noticed. **How to apply:** add the shot to `COVERS` in `studio/src/episodes/vshorts/Short.tsx`, raise the VSCovers frame count in Root.tsx, run `studio/episodes/vshorts/covers.sh`; style = big white line + yellow line, Archivo Black.
 
 **Long thumbnails must show Max's face, big and in front (user asked 2026-12-22):** V07 had only his back and V08 did not show him, so both were redone. **How to apply:** put Max in front in every long-video thumbnail.
+
+**Vertical Shorts batch 3 (New Year, scripts approved by the user 2026-12-23, built the same day as S9-S12):** Only Child + The Text for 30 Dec, The Resolution + Midnight for 31 Dec (12 PM / 5 PM ET), in `Shorts_Vertical_Batch3_Scripts.md`; finals and covers in `studio/episodes/vshorts/`. Upload, schedule and pinned comments still need the user's OK. New scripts are needed for 1 Jan onward.

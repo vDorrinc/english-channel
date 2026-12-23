@@ -84,6 +84,8 @@ export const sib = (who: Who, age = 19, extra?: (r: Rig) => void) => () => {
     : buildPerson({ skin: 0xe2a57c, hair: old ? 0xdedbd4 : 0x4a3020, hairStyle: "bob", lashes: true, top: old ? 0xc89a3a : 0xf0b83a, top2: 0xf0ece4, topStyle: old ? "cardigan" : "tee", pants: 0x5a4a7a, glasses: old, height: 0.97 });
   extra?.(r); return kid(r, age);
 };
+export const gran0 = () => buildPerson({ skin: 0xe8b490, hair: 0xe4e0d8, hairStyle: "bun", lashes: true, top: 0x9a6ab0, top2: 0xf2ece0, topStyle: "cardigan", pants: 0x5a5468, glasses: true, height: 0.93 });
+export const stool = () => { const g = new THREE.Group(); box(g, [0.46, 0.05, 0.4], [0, 0.335, 0], 0xb8804a); [[-0.18, -0.15], [0.18, -0.15], [-0.18, 0.15], [0.18, 0.15]].forEach(([x, z]) => box(g, [0.05, 0.32, 0.05], [x, 0.16, z], 0x7a5230)); return g; };
 export const grandma = () => { const r = buildPerson({ skin: 0xe8b490, hair: 0xe4e0d8, hairStyle: "bun", lashes: true, top: 0x9a6ab0, top2: 0xf2ece0, topStyle: "cardigan", pants: 0x5a5468, glasses: true, height: 0.93 }); partyHat(0xe8b04a)(r); return r; };
 export const actor = (id: string, build: () => Rig, at: VActor["at"], perf: Perf, o: Partial<VActor> = {}): VActor => ({ id, build, at, perf: { seed: id.length + id.charCodeAt(0) % 7, ...perf }, ...o });
 export const babyBro = () => { const r = buildBaby(); r.root.children.forEach((c) => { if ((c as THREE.Mesh).geometry?.type === "CircleGeometry") c.visible = false; }); return r; };

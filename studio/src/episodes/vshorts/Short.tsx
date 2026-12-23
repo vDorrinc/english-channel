@@ -1,6 +1,6 @@
 /**
  * The vertical Shorts (1080×1920, 30 fps, silent; the mix is muxed afterwards).
- *   <VShort n={1..8}/>   the full Short with captions     <VShortSheet n/>  two frames per shot (layout check)
+ *   <VShort n={1..12}/>   the full Short with captions     <VShortSheet n/>  two frames per shot (layout check)
  */
 import React, { useLayoutEffect, useMemo } from "react";
 import { AbsoluteFill, useCurrentFrame } from "remotion";
@@ -18,6 +18,7 @@ import { animate } from "../v04/anim";
 import { getSet7 } from "../v07/world";
 import { SHORTS as BATCH1 } from "./shots";
 import { SHORTS2 } from "./shots2";
+import { SHORTS3, COVER9, COVER12 } from "./shots3";
 import type { TFn, VActor, VDef, VProp } from "./kit";
 import s1 from "../../../public/episodes/vshorts/s1.json";
 import s2 from "../../../public/episodes/vshorts/s2.json";
@@ -27,9 +28,13 @@ import s5 from "../../../public/episodes/vshorts/s5.json";
 import s6 from "../../../public/episodes/vshorts/s6.json";
 import s7 from "../../../public/episodes/vshorts/s7.json";
 import s8 from "../../../public/episodes/vshorts/s8.json";
+import s9 from "../../../public/episodes/vshorts/s9.json";
+import s10 from "../../../public/episodes/vshorts/s10.json";
+import s11 from "../../../public/episodes/vshorts/s11.json";
+import s12 from "../../../public/episodes/vshorts/s12.json";
 
-const SHORTS = [...BATCH1, ...SHORTS2];
-const DATA = [s1, s2, s3, s4, s5, s6, s7, s8] as { estimated: boolean; seconds: number; lines: Word[][] }[];
+const SHORTS = [...BATCH1, ...SHORTS2, ...SHORTS3];
+const DATA = [s1, s2, s3, s4, s5, s6, s7, s8, s9, s10, s11, s12] as { estimated: boolean; seconds: number; lines: Word[][] }[];
 const FPS = 30;
 const KEYS = [
   ["ten seconds", "poison.", "four minutes", "bus.", "sandwich.", "Sixty years."],
@@ -40,6 +45,10 @@ const KEYS = [
   ["one second\"?", "lamp.", "trouble.", "phone.", "same day.", "your room", "printer.", "arm", "lets you.", "Longest second"],
   ["without you?", "middle child.", "eleven miles", "dog's name.", "elbow.", "blue.", "four days.", "both call you.", "Twice.", "anybody"],
   ["plugged in?", "youngest child.", "two other names", "\"Sure.\"", "EIGHT!\"", "a week.", "measured", "surgeon.", "plugged in.", "three seconds.", "unplug it."],
+  ["bag of potatoes?", "lamp.", "a dog.", "four people.", "last.", "one minute late.", "Everybody's", "your plate.", "favorite.", "potatoes.\"", "doesn't move.", "four grandkids", "Up you go."],
+  ["\"Duck\"?", "snowball", "one year from now.", "\"Step left.\"", "ceiling fan", "shrimp.\"", "\"Call Mom.\"", "What happens", "Three dots.", "\"Nothing", "tomorrow.", "first ring.", "\"Thanks.", "Now duck.\""],
+  ["run more.\"", "stop?", "midnight.", "came true.", "a dog.\"", "forty.", "vegetables.\"", "broccoli.", "another state.", "socks.", "\"Give up.\"", "January first.", "best year", "never quits."],
+  ["Three.", "Two.", "One.", "midnight?", "eleven fifty-nine.", "breath.", "homework", "no tomorrow.", "never comes up.", "coats.", "clock.", "minute hand.", "one more minute.\"", "hold it", "lets go.", "Happy New Year."],
 ];
 
 const FILMS = SHORTS.map((shots, n) => {
@@ -91,8 +100,8 @@ const Prop: React.FC<{ spec: VProp; t: number }> = ({ spec, t }) => {
   useLayoutEffect(() => { spec.update?.(o, t); });
   return null;
 };
-const View: React.FC<{ n: number; i: number; t: number; cover?: VDef["cam"] }> = ({ n, i, t, cover }) => {
-  const f = FILMS[n], s = f.defs[i], dur = f.cuts[i + 1] - f.cuts[i], k = `${n}-${i}-`;
+const View: React.FC<{ n: number; i: number; t: number; cover?: VDef["cam"]; def?: VDef }> = ({ n, i, t, cover, def }) => {
+  const f = FILMS[n], s = def ?? f.defs[i], dur = f.cuts[i + 1] - f.cuts[i], k = `${n}-${i}-`;
   return (
     <AbsoluteFill style={{ backgroundColor: "#05070d" }}>
       <ThreeCanvas width={1080} height={1920} shadows gl={{ antialias: true, preserveDrawingBuffer: true }} camera={{ fov: 44, near: 0.03, far: 600, position: [0, 1.4, 3] }}>
@@ -123,7 +132,7 @@ export const VShortSheet: React.FC<{ n: number }> = ({ n }) => {
   return <AbsoluteFill><View n={n - 1} i={i} t={dur * (fr % 2 ? 0.85 : 0.2)} /></AbsoluteFill>;
 };
 /** covers (frame n-1 = Short n): one shot without its overlay, its own camera, big two-line text in the channel's cover style */
-type Cover = { i: number; t: number; pos: [number, number, number]; look: [number, number, number]; fov: number; top: string; bottom: string; size?: number; size2?: number; y?: number; circle?: [number, number, number]; bright?: number };
+type Cover = { i: number; def?: VDef; t: number; pos: [number, number, number]; look: [number, number, number]; fov: number; top: string; bottom: string; size?: number; size2?: number; y?: number; circle?: [number, number, number]; bright?: number };
 const COVERS: Cover[] = [
   { i: 0, t: 0.98, pos: [1.95, 1.6, 2.7], look: [1.95, 1.48, 0], fov: 52, top: "SLAPPED", bottom: "BY MYSELF", size2: 152 },
   { i: 0, t: 0.55, pos: [0.3, 1.7, 2.1], look: [0.3, 1.6, -0.3], fov: 46, top: "IT WON'T", bottom: "STOP", size2: 250 },
@@ -133,6 +142,10 @@ const COVERS: Cover[] = [
   { i: 1, t: 0.4, pos: [0.12, 1.15, 1.75], look: [0.1, 1.06, -0.1], fov: 50, top: "ONE", bottom: "SECOND?", size: 190, size2: 180, y: 60 },
   { i: 0, t: 1.75, pos: [0.95, 1.3, 4.35], look: [0.82, 1.2, 1.0], fov: 50, top: "THEY LEFT", bottom: "WITHOUT ME", size2: 130 },
   { i: 0, t: 0.7, pos: [-0.52, 1.1, 2.4], look: [-0.6, 0.52, -0.7], fov: 54, top: "WHY ISN'T IT", bottom: "PLUGGED IN?", size: 118, size2: 124, y: 70, circle: [384, 1590, 180] },
+  { i: 0, t: 0.75, def: COVER9, pos: [2.3, 1.3, 2.7], look: [0.14, 1.25, 0], fov: 57, top: "HIS BEST", bottom: "FRIEND", size2: 190 },
+  { i: 0, t: 1.9, pos: [0.98, 1.5, 1.35], look: [0.98, 1.44, -0.5], fov: 48, top: "DUCK.", bottom: "NOW.", size: 210, size2: 230, y: 80 },
+  { i: 0, t: 1.75, pos: [0.35, 1.25, 3.6], look: [0, 1.42, 1.0], fov: 46, top: "I SAID", bottom: "\"RUN MORE\"", size2: 145, y: 80, bright: 1.45 },
+  { i: 0, t: 1, def: COVER12, pos: [0, 1.75, 2.35], look: [0, 1.9, -0.4], fov: 52, top: "WHO STOPPED", bottom: "THE CLOCK?", size: 125, size2: 145, y: 80 },
 ];
 const bold = (size: number, color: string): React.CSSProperties => ({ font: `400 ${size}px 'Archivo Black'`, color, lineHeight: 0.98, whiteSpace: "nowrap", letterSpacing: 1,
   WebkitTextStroke: `${Math.round(size * 0.13)}px #111014`, paintOrder: "stroke fill", textShadow: `0 ${Math.round(size * 0.07)}px 0 #111014` });
@@ -140,7 +153,7 @@ export const VShortCovers: React.FC = () => {
   loadBrandFonts(); const n = useCurrentFrame(), c = COVERS[n];
   return (
     <AbsoluteFill>
-      <AbsoluteFill style={{ filter: `brightness(${c.bright ?? 1.12}) saturate(1.08)` }}><View n={n} i={c.i} t={c.t} cover={Cam.static(c.pos, c.look, c.fov)} /></AbsoluteFill>
+      <AbsoluteFill style={{ filter: `brightness(${c.bright ?? 1.12}) saturate(1.08)` }}><View n={n} i={c.i} t={c.t} def={c.def} cover={Cam.static(c.pos, c.look, c.fov)} /></AbsoluteFill>
       <AbsoluteFill style={{ background: "linear-gradient(180deg, rgba(0,0,0,.45) 0%, rgba(0,0,0,0) 32%)" }} />
       {c.circle && <div style={{ position: "absolute", left: c.circle[0] - c.circle[2], top: c.circle[1] - c.circle[2], width: c.circle[2] * 2, height: c.circle[2] * 2, borderRadius: "50%", border: "16px solid #E3241B", boxShadow: "0 0 0 5px rgba(0,0,0,.35), inset 0 0 0 5px rgba(0,0,0,.25)" }} />}
       <div style={{ position: "absolute", left: 0, right: 0, top: c.y ?? 120, display: "flex", flexDirection: "column", alignItems: "center" }}>

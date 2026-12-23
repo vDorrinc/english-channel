@@ -1,0 +1,494 @@
+{
+"estimated": false,
+"seconds": 33.54,
+"lines": [
+[
+{
+"text": "Why",
+"start": 0.0,
+"end": 0.2
+},
+{
+"text": "did",
+"start": 0.2,
+"end": 0.32
+},
+{
+"text": "your",
+"start": 0.32,
+"end": 0.44
+},
+{
+"text": "own",
+"start": 0.44,
+"end": 0.62
+},
+{
+"text": "number",
+"start": 0.62,
+"end": 0.9
+},
+{
+"text": "just",
+"start": 0.9,
+"end": 1.12
+},
+{
+"text": "text",
+"start": 1.12,
+"end": 1.42
+},
+{
+"text": "you,",
+"start": 1.42,
+"end": 1.6
+},
+{
+"text": "\"Duck\"?",
+"start": 1.6,
+"end": 2.0
+}
+],
+[
+{
+"text": "You",
+"start": 2.5,
+"end": 2.58
+},
+{
+"text": "duck.",
+"start": 2.58,
+"end": 2.94
+},
+{
+"text": "A",
+"start": 3.52,
+"end": 3.52
+},
+{
+"text": "snowball",
+"start": 3.52,
+"end": 4.2
+},
+{
+"text": "comes",
+"start": 4.2,
+"end": 4.62
+},
+{
+"text": "through",
+"start": 4.62,
+"end": 4.98
+},
+{
+"text": "the",
+"start": 4.98,
+"end": 5.18
+},
+{
+"text": "window.",
+"start": 5.18,
+"end": 5.52
+}
+],
+[
+{
+"text": "It's",
+"start": 5.98,
+"end": 6.22
+},
+{
+"text": "you,",
+"start": 6.22,
+"end": 6.6
+},
+{
+"text": "one",
+"start": 6.6,
+"end": 7.12
+},
+{
+"text": "year",
+"start": 7.12,
+"end": 7.34
+},
+{
+"text": "from",
+"start": 7.34,
+"end": 7.56
+},
+{
+"text": "now.",
+"start": 7.56,
+"end": 7.98
+},
+{
+"text": "\"Step",
+"start": 8.72,
+"end": 8.76
+},
+{
+"text": "left.\"",
+"start": 8.76,
+"end": 9.12
+},
+{
+"text": "You",
+"start": 9.86,
+"end": 10.04
+},
+{
+"text": "step",
+"start": 10.04,
+"end": 10.4
+},
+{
+"text": "left.",
+"start": 10.4,
+"end": 10.88
+},
+{
+"text": "The",
+"start": 11.36,
+"end": 11.44
+},
+{
+"text": "ceiling",
+"start": 11.44,
+"end": 11.8
+},
+{
+"text": "fan",
+"start": 11.8,
+"end": 12.12
+},
+{
+"text": "lands",
+"start": 12.12,
+"end": 12.42
+},
+{
+"text": "where",
+"start": 12.42,
+"end": 12.68
+},
+{
+"text": "you",
+"start": 12.68,
+"end": 12.82
+},
+{
+"text": "were",
+"start": 12.82,
+"end": 12.94
+},
+{
+"text": "standing.",
+"start": 12.94,
+"end": 13.36
+}
+],
+[
+{
+"text": "\"Don't",
+"start": 13.92,
+"end": 14.08
+},
+{
+"text": "eat",
+"start": 14.08,
+"end": 14.18
+},
+{
+"text": "the",
+"start": 14.18,
+"end": 14.38
+},
+{
+"text": "shrimp.\"",
+"start": 14.38,
+"end": 14.66
+},
+{
+"text": "You",
+"start": 15.14,
+"end": 15.3
+},
+{
+"text": "put",
+"start": 15.3,
+"end": 15.52
+},
+{
+"text": "down",
+"start": 15.52,
+"end": 15.84
+},
+{
+"text": "the",
+"start": 15.84,
+"end": 16.04
+},
+{
+"text": "shrimp.",
+"start": 16.04,
+"end": 16.4
+}
+],
+[
+{
+"text": "Then",
+"start": 16.7,
+"end": 16.82
+},
+{
+"text": "it",
+"start": 16.82,
+"end": 16.92
+},
+{
+"text": "says,",
+"start": 16.92,
+"end": 17.2
+},
+{
+"text": "\"Call",
+"start": 17.58,
+"end": 17.68
+},
+{
+"text": "Mom.\"",
+"start": 17.68,
+"end": 17.98
+},
+{
+"text": "You",
+"start": 18.34,
+"end": 18.42
+},
+{
+"text": "type,",
+"start": 18.42,
+"end": 18.64
+},
+{
+"text": "\"Why?",
+"start": 19.2,
+"end": 19.24
+},
+{
+"text": "What",
+"start": 19.6,
+"end": 19.68
+},
+{
+"text": "happens",
+"start": 19.68,
+"end": 19.96
+},
+{
+"text": "to",
+"start": 19.96,
+"end": 20.18
+},
+{
+"text": "her?\"",
+"start": 20.18,
+"end": 20.4
+}
+],
+[
+{
+"text": "Three",
+"start": 20.74,
+"end": 21.0
+},
+{
+"text": "dots.",
+"start": 21.0,
+"end": 21.28
+},
+{
+"text": "For",
+"start": 21.28,
+"end": 21.58
+},
+{
+"text": "a",
+"start": 21.58,
+"end": 21.76
+},
+{
+"text": "long",
+"start": 21.76,
+"end": 22.0
+},
+{
+"text": "time.",
+"start": 22.0,
+"end": 22.42
+}
+],
+[
+{
+"text": "\"Nothing",
+"start": 22.84,
+"end": 23.1
+},
+{
+"text": "happens.",
+"start": 23.1,
+"end": 23.5
+},
+{
+"text": "You",
+"start": 23.66,
+"end": 23.74
+},
+{
+"text": "just",
+"start": 23.74,
+"end": 23.9
+},
+{
+"text": "keep",
+"start": 23.9,
+"end": 24.08
+},
+{
+"text": "saying",
+"start": 24.08,
+"end": 24.44
+},
+{
+"text": "tomorrow.",
+"start": 24.44,
+"end": 24.82
+},
+{
+"text": "I'm",
+"start": 25.04,
+"end": 25.22
+},
+{
+"text": "still",
+"start": 25.22,
+"end": 25.46
+},
+{
+"text": "saying",
+"start": 25.46,
+"end": 25.88
+},
+{
+"text": "it.\"",
+"start": 25.88,
+"end": 26.16
+}
+],
+[
+{
+"text": "So",
+"start": 26.42,
+"end": 26.6
+},
+{
+"text": "you",
+"start": 26.6,
+"end": 26.78
+},
+{
+"text": "call.",
+"start": 26.78,
+"end": 27.06
+},
+{
+"text": "She",
+"start": 27.06,
+"end": 27.44
+},
+{
+"text": "picks",
+"start": 27.44,
+"end": 27.64
+},
+{
+"text": "up",
+"start": 27.64,
+"end": 27.82
+},
+{
+"text": "on",
+"start": 27.82,
+"end": 27.94
+},
+{
+"text": "the",
+"start": 27.94,
+"end": 28.08
+},
+{
+"text": "first",
+"start": 28.08,
+"end": 28.34
+},
+{
+"text": "ring.",
+"start": 28.34,
+"end": 28.72
+}
+],
+[
+{
+"text": "And",
+"start": 28.72,
+"end": 29.02
+},
+{
+"text": "your",
+"start": 29.02,
+"end": 29.14
+},
+{
+"text": "phone",
+"start": 29.14,
+"end": 29.44
+},
+{
+"text": "buzzes",
+"start": 29.44,
+"end": 29.94
+},
+{
+"text": "one",
+"start": 29.94,
+"end": 30.16
+},
+{
+"text": "more",
+"start": 30.16,
+"end": 30.34
+},
+{
+"text": "time.",
+"start": 30.34,
+"end": 30.72
+},
+{
+"text": "\"Thanks.",
+"start": 31.04,
+"end": 31.38
+},
+{
+"text": "Now",
+"start": 31.7,
+"end": 31.92
+},
+{
+"text": "duck.\"",
+"start": 31.92,
+"end": 32.24
+}
+]
+]
+}

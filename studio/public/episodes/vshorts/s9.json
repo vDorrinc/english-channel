@@ -1,0 +1,609 @@
+{
+"estimated": false,
+"seconds": 40.92,
+"lines": [
+[
+{
+"text": "What",
+"start": 0.0,
+"end": 0.2
+},
+{
+"text": "if",
+"start": 0.2,
+"end": 0.34
+},
+{
+"text": "you",
+"start": 0.34,
+"end": 0.48
+},
+{
+"text": "were",
+"start": 0.48,
+"end": 0.66
+},
+{
+"text": "an",
+"start": 0.66,
+"end": 0.86
+},
+{
+"text": "only",
+"start": 0.86,
+"end": 1.26
+},
+{
+"text": "child,",
+"start": 1.26,
+"end": 1.86
+},
+{
+"text": "and",
+"start": 2.26,
+"end": 2.38
+},
+{
+"text": "your",
+"start": 2.38,
+"end": 2.56
+},
+{
+"text": "seesaw",
+"start": 2.56,
+"end": 3.3
+},
+{
+"text": "partner",
+"start": 3.3,
+"end": 3.64
+},
+{
+"text": "was",
+"start": 3.64,
+"end": 3.84
+},
+{
+"text": "a",
+"start": 3.84,
+"end": 3.98
+},
+{
+"text": "bag",
+"start": 3.98,
+"end": 4.2
+},
+{
+"text": "of",
+"start": 4.2,
+"end": 4.36
+},
+{
+"text": "potatoes?",
+"start": 4.36,
+"end": 4.84
+}
+],
+[
+{
+"text": "At",
+"start": 5.12,
+"end": 5.3
+},
+{
+"text": "eight,",
+"start": 5.3,
+"end": 5.58
+},
+{
+"text": "you",
+"start": 5.58,
+"end": 5.98
+},
+{
+"text": "break",
+"start": 5.98,
+"end": 6.18
+},
+{
+"text": "a",
+"start": 6.18,
+"end": 6.36
+},
+{
+"text": "lamp.",
+"start": 6.36,
+"end": 6.62
+},
+{
+"text": "You",
+"start": 6.92,
+"end": 7.06
+},
+{
+"text": "blame",
+"start": 7.06,
+"end": 7.26
+},
+{
+"text": "the",
+"start": 7.26,
+"end": 7.46
+},
+{
+"text": "dog.",
+"start": 7.46,
+"end": 7.78
+},
+{
+"text": "You",
+"start": 8.0,
+"end": 8.12
+},
+{
+"text": "don't",
+"start": 8.12,
+"end": 8.54
+},
+{
+"text": "have",
+"start": 8.54,
+"end": 8.86
+},
+{
+"text": "a",
+"start": 8.86,
+"end": 9.06
+},
+{
+"text": "dog.",
+"start": 9.06,
+"end": 9.52
+}
+],
+[
+{
+"text": "At",
+"start": 9.76,
+"end": 9.84
+},
+{
+"text": "eleven,",
+"start": 9.84,
+"end": 10.22
+},
+{
+"text": "you",
+"start": 10.22,
+"end": 10.58
+},
+{
+"text": "play",
+"start": 10.58,
+"end": 10.82
+},
+{
+"text": "a",
+"start": 10.82,
+"end": 10.96
+},
+{
+"text": "board",
+"start": 10.96,
+"end": 11.18
+},
+{
+"text": "game",
+"start": 11.18,
+"end": 11.38
+},
+{
+"text": "for",
+"start": 11.38,
+"end": 11.58
+},
+{
+"text": "four.",
+"start": 11.58,
+"end": 12.2
+},
+{
+"text": "You",
+"start": 12.2,
+"end": 12.34
+},
+{
+"text": "play",
+"start": 12.34,
+"end": 12.54
+},
+{
+"text": "all",
+"start": 12.54,
+"end": 12.92
+},
+{
+"text": "four",
+"start": 12.92,
+"end": 13.26
+},
+{
+"text": "people.",
+"start": 13.26,
+"end": 13.64
+},
+{
+"text": "You",
+"start": 13.84,
+"end": 13.94
+},
+{
+"text": "still",
+"start": 13.94,
+"end": 14.28
+},
+{
+"text": "come",
+"start": 14.28,
+"end": 14.58
+},
+{
+"text": "last.",
+"start": 14.58,
+"end": 15.02
+}
+],
+[
+{
+"text": "At",
+"start": 15.26,
+"end": 15.4
+},
+{
+"text": "sixteen,",
+"start": 15.4,
+"end": 16.06
+},
+{
+"text": "you",
+"start": 16.06,
+"end": 16.44
+},
+{
+"text": "get",
+"start": 16.44,
+"end": 16.56
+},
+{
+"text": "home",
+"start": 16.56,
+"end": 16.82
+},
+{
+"text": "one",
+"start": 16.82,
+"end": 17.24
+},
+{
+"text": "minute",
+"start": 17.24,
+"end": 17.5
+},
+{
+"text": "late.",
+"start": 17.5,
+"end": 17.98
+},
+{
+"text": "Everybody's",
+"start": 18.34,
+"end": 19.1
+},
+{
+"text": "awake.",
+"start": 19.1,
+"end": 19.48
+},
+{
+"text": "They",
+"start": 19.78,
+"end": 19.86
+},
+{
+"text": "only",
+"start": 19.86,
+"end": 19.98
+},
+{
+"text": "have",
+"start": 19.98,
+"end": 20.22
+},
+{
+"text": "you",
+"start": 20.22,
+"end": 20.36
+},
+{
+"text": "to",
+"start": 20.36,
+"end": 20.48
+},
+{
+"text": "wait",
+"start": 20.48,
+"end": 20.68
+},
+{
+"text": "up",
+"start": 20.68,
+"end": 20.88
+},
+{
+"text": "for.",
+"start": 20.88,
+"end": 21.2
+}
+],
+[
+{
+"text": "At",
+"start": 21.4,
+"end": 21.56
+},
+{
+"text": "nineteen,",
+"start": 21.56,
+"end": 22.26
+},
+{
+"text": "you",
+"start": 22.26,
+"end": 22.78
+},
+{
+"text": "move",
+"start": 22.78,
+"end": 23.06
+},
+{
+"text": "out.",
+"start": 23.06,
+"end": 23.36
+},
+{
+"text": "Your",
+"start": 23.48,
+"end": 23.58
+},
+{
+"text": "mom",
+"start": 23.58,
+"end": 23.94
+},
+{
+"text": "still",
+"start": 23.94,
+"end": 24.28
+},
+{
+"text": "sets",
+"start": 24.28,
+"end": 24.58
+},
+{
+"text": "your",
+"start": 24.58,
+"end": 24.76
+},
+{
+"text": "plate.",
+"start": 24.76,
+"end": 25.06
+}
+],
+[
+{
+"text": "At",
+"start": 25.34,
+"end": 25.56
+},
+{
+"text": "forty,",
+"start": 25.56,
+"end": 26.14
+},
+{
+"text": "she",
+"start": 26.14,
+"end": 26.5
+},
+{
+"text": "finally",
+"start": 26.5,
+"end": 26.98
+},
+{
+"text": "admits",
+"start": 26.98,
+"end": 27.36
+},
+{
+"text": "it.",
+"start": 27.36,
+"end": 27.72
+},
+{
+"text": "You're",
+"start": 27.84,
+"end": 28.12
+},
+{
+"text": "her",
+"start": 28.12,
+"end": 28.28
+},
+{
+"text": "favorite.",
+"start": 28.28,
+"end": 28.86
+}
+],
+[
+{
+"text": "You",
+"start": 28.86,
+"end": 29.34
+},
+{
+"text": "ask",
+"start": 29.34,
+"end": 29.64
+},
+{
+"text": "who",
+"start": 29.64,
+"end": 30.06
+},
+{
+"text": "came",
+"start": 30.06,
+"end": 30.36
+},
+{
+"text": "second.",
+"start": 30.36,
+"end": 30.92
+},
+{
+"text": "\"The",
+"start": 31.32,
+"end": 31.58
+},
+{
+"text": "potatoes.\"",
+"start": 31.58,
+"end": 32.02
+}
+],
+[
+{
+"text": "At",
+"start": 32.52,
+"end": 32.68
+},
+{
+"text": "seventy,",
+"start": 32.68,
+"end": 33.1
+},
+{
+"text": "you",
+"start": 33.1,
+"end": 33.62
+},
+{
+"text": "sit",
+"start": 33.62,
+"end": 33.88
+},
+{
+"text": "on",
+"start": 33.88,
+"end": 34.02
+},
+{
+"text": "that",
+"start": 34.02,
+"end": 34.14
+},
+{
+"text": "seesaw",
+"start": 34.14,
+"end": 34.68
+},
+{
+"text": "again.",
+"start": 34.68,
+"end": 35.0
+},
+{
+"text": "Your",
+"start": 35.14,
+"end": 35.26
+},
+{
+"text": "end",
+"start": 35.26,
+"end": 35.46
+},
+{
+"text": "doesn't",
+"start": 35.46,
+"end": 35.82
+},
+{
+"text": "move.",
+"start": 35.82,
+"end": 36.1
+}
+],
+[
+{
+"text": "Then",
+"start": 36.32,
+"end": 36.5
+},
+{
+"text": "four",
+"start": 36.5,
+"end": 36.88
+},
+{
+"text": "grandkids",
+"start": 36.88,
+"end": 37.56
+},
+{
+"text": "climb",
+"start": 37.56,
+"end": 37.82
+},
+{
+"text": "on",
+"start": 37.82,
+"end": 38.0
+},
+{
+"text": "the",
+"start": 38.0,
+"end": 38.1
+},
+{
+"text": "other",
+"start": 38.1,
+"end": 38.28
+},
+{
+"text": "side.",
+"start": 38.28,
+"end": 38.7
+},
+{
+"text": "Up",
+"start": 39.02,
+"end": 39.12
+},
+{
+"text": "you",
+"start": 39.12,
+"end": 39.32
+},
+{
+"text": "go.",
+"start": 39.32,
+"end": 39.62
+}
+]
+]
+}

@@ -49,9 +49,9 @@ export const RemotionRoot: React.FC = () => (
     <Composition id="V05Clean" component={V05Loader} defaultProps={{ clean: true }} durationInFrames={Math.round(V05.fps * V05.seconds)} fps={V05.fps} width={V05.width} height={V05.height} />
     <Composition id="V05Sheet" component={V05Sheet} durationInFrames={V05_SHOT_COUNT} fps={30} width={1920} height={1080} />
     <Composition id="VShortKeys" component={VShortKeys} durationInFrames={OPENINGS.length} fps={30} width={1080} height={1920} />
-    {[1, 2, 3, 4, 5, 6, 7, 8].map((n) => <Composition key={"VS" + n} id={`VS${n}`} component={VShort} defaultProps={{ n }} durationInFrames={VS_FRAMES[n - 1]} fps={30} width={1080} height={1920} />)}
-    <Composition id="VSCovers" component={VShortCovers} durationInFrames={8} fps={30} width={1080} height={1920} />
-    {[1, 2, 3, 4, 5, 6, 7, 8].map((n) => <Composition key={"VSheet" + n} id={`VSheet${n}`} component={VShortSheet} defaultProps={{ n }} durationInFrames={VS_SHOTS[n - 1] * 2} fps={30} width={1080} height={1920} />)}
+    {[1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12].map((n) => <Composition key={"VS" + n} id={`VS${n}`} component={VShort} defaultProps={{ n }} durationInFrames={VS_FRAMES[n - 1]} fps={30} width={1080} height={1920} />)}
+    <Composition id="VSCovers" component={VShortCovers} durationInFrames={12} fps={30} width={1080} height={1920} />
+    {[1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12].map((n) => <Composition key={"VSheet" + n} id={`VSheet${n}`} component={VShortSheet} defaultProps={{ n }} durationInFrames={VS_SHOTS[n - 1] * 2} fps={30} width={1080} height={1920} />)}
     <Composition id="MaxLookdev" component={MaxLookdev} durationInFrames={4} fps={30} width={1920} height={1080} />
   </>
 );

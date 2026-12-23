@@ -1,7 +1,7 @@
 """Word timings for the vertical Shorts -> public/episodes/vshorts/sN.json
   python timing.py est          estimated timings (before the voice-over exists)
   python timing.py vo 1 2 3 4   real timings from vo/sN.mp3 (Whisper), aligned to the approved script text
-Text comes from Shorts_Vertical_Batch1_Scripts.md (S1-S4) and Batch2 (B1-B4 = 5-8), so the scripts stay the single source."""
+Text comes from Shorts_Vertical_Batch1_Scripts.md (S1-S4) Batch2 (B1-B4 = 5-8) and Batch3 (C1-C4 = 9-12), so the scripts stay the single source."""
 import json, re, sys, subprocess, pathlib, difflib
 ROOT = pathlib.Path(__file__).resolve().parents[3]
 HERE = pathlib.Path(__file__).resolve().parent
@@ -14,6 +14,9 @@ def scripts():
     md = (ROOT / "Shorts_Vertical_Batch2_Scripts.md").read_text(encoding="utf-8")
     for n, body in re.findall(r"\n## B(\d)\.(.*?)(?=\n## )", md, re.S):
         d[int(n) + 4] = [re.sub(r"^\d\. \[.*?\] ", "", l).strip() for l in body.splitlines() if re.match(r"\d\. \[", l)]
+    md = (ROOT / "Shorts_Vertical_Batch3_Scripts.md").read_text(encoding="utf-8")
+    for n, body in re.findall(r"\n## C(\d)\.(.*?)(?=\n## )", md, re.S):
+        d[int(n) + 8] = [re.sub(r"^\d\. \[.*?\] ", "", l).strip() for l in body.splitlines() if re.match(r"\d\. \[", l)]
     return d
 def vo_text(lines): return "\n\n".join(re.sub(r"\s*<break[^>]*>\s*", "\n\n", l) for l in lines)
 def estimate(lines):
