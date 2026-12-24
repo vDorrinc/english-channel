@@ -167,3 +167,40 @@ Shob gulo Studio te **Scheduled**, 5:00 PM ET e (= 22:00 GMT, Bangladesh e porer
 
 ## Purono long video kothay (23 Dec 2026)
 V02–V07 ar V09-er final, ar V04–V07-er clean (subtitle chhara) video ekhon portable drive-e: `D:\video graphy\Maxed Out What If Long Videos`. PC te ar nai. 30 ta Short-er copy: `D:\video graphy\Maxed Out What If Shorts`.
+
+## TikTok schedule (@maxedoutwhatif, 24 Dec 2026 e boshano)
+
+30 ta Short-i scheduled, UK shomoy, AI label on.
+
+| Date | Time | File | Caption |
+|---|---|---|---|
+| 2026-12-24 | 18:00 | v03_s2_berries.mp4 | Why would an 8-year-old slap the food out of his hand? 20,000 years ago, one berry could end you. |
+| 2026-12-24 | 22:30 | v07_s1_mall.mp4 | On Christmas Eve, you can see what everyone secretly wants. Every mall worker wants the same thing. |
+| 2026-12-25 | 18:00 | v07_s2_pony.mp4 | A kid asked Santa for a pony. His real wish was something else. |
+| 2026-12-26 | 18:00 | vshort_1.mp4 | Why did his future self slap the sandwich out of his hand? Would you run for the bus? |
+| 2026-12-27 | 18:00 | v07_s3_calls.mp4 | Her Christmas wish was "Max calls first." He was standing 2 feet away. |
+| 2026-12-28 | 18:00 | vshort_5.mp4 | What if you were born on Christmas Day? One gift. Twice. When is your birthday? |
+| 2026-12-29 | 18:00 | vshort_2.mp4 | Never pick up a dollar that doubles every minute. Which minute would you run? |
+| 2026-12-30 | 18:00 | vshort_9.mp4 | What if you were an only child? Who did you blame when there was nobody to blame? |
+| 2026-12-31 | 18:00 | vshort_11.mp4 | What if your New Year's resolution came true instantly, and you couldn't stop? |
+| 2026-12-31 | 22:30 | vshort_12.mp4 | What if midnight never came on New Year's Eve? Who would you hold the clock for? |
+| 2027-01-01 | 18:00 | vshort_10.mp4 | What if you got a text from yourself, one year later? It says: duck. |
+| 2027-01-02 | 18:00 | v02_s2_bitcoin.mp4 | A 9-year-old begged his dad to buy Bitcoin in 2016. Dad handed him a hammer. |
+| 2027-01-03 | 18:00 | vshort_6.mp4 | What if you were the oldest child? What did you get blamed for that wasn't you? |
+| 2027-01-04 | 18:00 | vshort_3.mp4 | Why did he tackle his own mom over a box of trash? What did your mom throw away? |
+| 2027-01-05 | 18:00 | v06_s1_toe.mp4 | You stubbed your toe. Five miles away, your crush screamed. |
+| 2027-01-06 | 18:00 | vshort_7.mp4 | What if you were the middle child? What's the longest it took them to notice? |
+| 2027-01-07 | 18:00 | v05_s2_slept.mp4 | Your mom said she slept great. Then the word LIE appeared over her head. |
+| 2027-01-08 | 18:00 | vshort_4.mp4 | Never let your mom say she's hungry. Everything she says comes true. |
+| 2027-01-09 | 18:00 | vshort_8.mp4 | What if you were the youngest child? Did they ever give you the unplugged controller? |
+| 2027-01-10 | 18:00 | v04_s1_professor.mp4 | He solved his professor's 30-year problem in 9 seconds. |
+| 2027-01-11 | 18:00 | v06_s2_lecture.mp4 | You blushed in class. Your crush turned red instead. |
+| 2027-01-12 | 18:00 | v02_s3_fourth_grade.mp4 | Never tell a 4th grade class what you want to be. |
+| 2027-01-13 | 18:00 | v05_s1_thirty.mp4 | 30 students said they did the reading. All 30 lied. |
+| 2027-01-14 | 18:00 | v06_s3_library.mp4 | She figured out it was you. She had timestamps. |
+| 2027-01-15 | 18:00 | v04_s3_bank.mp4 | The bank charged his mom twice. He found it on page 31. |
+| 2027-01-16 | 18:00 | v05_s3_over_you.mp4 | You could see every lie. Then one appeared over YOU. |
+| 2027-01-17 | 18:00 | v04_s2_lonely.mp4 | The worst part of having infinite IQ? You know the punchline before the joke. |
+| 2027-01-18 | 18:00 | v03_s3_sabertooth.mp4 | A phone at 9% vs a saber-toothed cat. |
+| 2027-01-19 | 18:00 | v03_s1_least_useful.mp4 | You went back 20,000 years and were the least useful person alive. |
+| 2027-01-20 | 18:00 | v02_s1_game7.mp4 | A 9-year-old called the final score of Game 7 before it started. |

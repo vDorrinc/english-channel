@@ -6,3 +6,4 @@
 - [Always use yt-script](always-use-yt-script.md) — every future script goes through /yt-script (hookscore, voice.md, top-2 hooks, VO file)
 - [Backup: GitHub + Drive](backup-github-drive.md) — repo at C:\English Channel, tools\backup.ps1 after each task, media zip in Drive
 - [Calendar Google Sheet](calendar-google-sheet.md) — update "Maxed Out What If: Calendar" sheet after every channel task
+- [TikTok account](tiktok-account.md) — @maxedoutwhatif, UK region, 1 Short a day plan, upload via TikTok Studio in Chrome
