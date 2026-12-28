@@ -204,3 +204,6 @@ V02–V07 ar V09-er final, ar V04–V07-er clean (subtitle chhara) video ekhon p
 | 2027-01-18 | 18:00 | v03_s3_sabertooth.mp4 | A phone at 9% vs a saber-toothed cat. |
 | 2027-01-19 | 18:00 | v03_s1_least_useful.mp4 | You went back 20,000 years and were the least useful person alive. |
 | 2027-01-20 | 18:00 | v02_s1_game7.mp4 | A 9-year-old called the final score of Game 7 before it started. |
+
+## Vertical batch 4 (1-2 Jan 2027)
+4 ta script draft 28 Dec (`Shorts_Vertical_Batch4_Scripts.md`, VO `VO_Vertical_Batch4.txt`): Mom "I'm Fine" + Pizza 1 Jan, Phone + Shoes 2 Jan, London 5 PM / 10 PM. User er OK baki; VO ekhono hoyni.
