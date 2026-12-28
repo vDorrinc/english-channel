@@ -1,6 +1,6 @@
 # Vertical Shorts, batch 4: follow-ups to the winners (4 scripts)
 
-**Status:** draft, 28 Dec 2026. Waiting for the user's OK. No voice-over made yet.
+**Status:** scripts approved 28 Dec 2026 ("Haan, banao"). Voice-over made (1,690 ElevenLabs characters) and videos built the same day as Shorts 13-16 (`studio/episodes/vshorts`, shots in `studio/src/episodes/vshorts/shots4.tsx`). Not uploaded or scheduled yet: that needs its own OK.
 
 Native 9:16, 1080x1920. Every script stands alone (no lore), opens on a physical action, and brings its first object back at the end.
 Voice: `Voice_MaxedOutWhatIf.md`. VO: "Aminmax", speed 0.90. The text to paste is in `VO_Vertical_Batch4.txt`.
@@ -68,7 +68,7 @@ A shows the bite, the rule and the problem in three short beats.
 8. [ON SCREEN: empty room, one small piece on a plate; Max's hand creeps toward it] One piece left. Everyone's gone. <break time="0.4s" /> And you're still a little hungry.
 
 **Loop:** his hand reaching the last piece cuts straight to the first bite. **Pinned comment:** Which bite would you stop at? Tag the friend who never shares.
-**Cover:** BITE 12 / IT'S HOLDING ME
+**Cover:** IT GREW / BACK BIGGER (changed at build: Max's face shows; the "bite 12" frame hid him)
 
 ---
 

@@ -1,0 +1,407 @@
+{
+"estimated": false,
+"seconds": 31.64,
+"lines": [
+[
+{
+"text": "Why",
+"start": 0.0,
+"end": 0.24
+},
+{
+"text": "did",
+"start": 0.24,
+"end": 0.4
+},
+{
+"text": "your",
+"start": 0.4,
+"end": 0.54
+},
+{
+"text": "mom",
+"start": 0.54,
+"end": 0.72
+},
+{
+"text": "just",
+"start": 0.72,
+"end": 0.94
+},
+{
+"text": "say",
+"start": 0.94,
+"end": 1.2
+},
+{
+"text": "\"I'm",
+"start": 1.7,
+"end": 1.92
+},
+{
+"text": "fine,\"",
+"start": 1.92,
+"end": 2.2
+},
+{
+"text": "and",
+"start": 2.86,
+"end": 2.98
+},
+{
+"text": "why",
+"start": 2.98,
+"end": 3.34
+},
+{
+"text": "are",
+"start": 3.34,
+"end": 3.56
+},
+{
+"text": "you",
+"start": 3.56,
+"end": 3.72
+},
+{
+"text": "more",
+"start": 3.72,
+"end": 3.92
+},
+{
+"text": "scared",
+"start": 3.92,
+"end": 4.48
+},
+{
+"text": "than",
+"start": 4.48,
+"end": 4.74
+},
+{
+"text": "ever?",
+"start": 4.74,
+"end": 5.1
+}
+],
+[
+{
+"text": "Because",
+"start": 5.4,
+"end": 5.62
+},
+{
+"text": "you",
+"start": 5.62,
+"end": 6.04
+},
+{
+"text": "just",
+"start": 6.04,
+"end": 6.24
+},
+{
+"text": "walked",
+"start": 6.24,
+"end": 6.76
+},
+{
+"text": "mud",
+"start": 6.76,
+"end": 7.26
+},
+{
+"text": "across",
+"start": 7.26,
+"end": 7.64
+},
+{
+"text": "her",
+"start": 7.64,
+"end": 7.9
+},
+{
+"text": "clean",
+"start": 7.9,
+"end": 8.22
+},
+{
+"text": "floor.",
+"start": 8.22,
+"end": 8.7
+},
+{
+"text": "And",
+"start": 9.14,
+"end": 9.18
+},
+{
+"text": "today,",
+"start": 9.18,
+"end": 9.52
+},
+{
+"text": "everything",
+"start": 9.88,
+"end": 10.3
+},
+{
+"text": "she",
+"start": 10.3,
+"end": 10.66
+},
+{
+"text": "says",
+"start": 10.66,
+"end": 11.1
+},
+{
+"text": "comes",
+"start": 11.1,
+"end": 11.66
+},
+{
+"text": "true.",
+"start": 11.66,
+"end": 12.28
+}
+],
+[
+{
+"text": "So",
+"start": 12.8,
+"end": 12.86
+},
+{
+"text": "she",
+"start": 12.86,
+"end": 13.16
+},
+{
+"text": "is",
+"start": 13.16,
+"end": 13.36
+},
+{
+"text": "fine.",
+"start": 13.36,
+"end": 13.8
+}
+],
+[
+{
+"text": "You",
+"start": 14.18,
+"end": 14.38
+},
+{
+"text": "drop",
+"start": 14.38,
+"end": 14.62
+},
+{
+"text": "a",
+"start": 14.62,
+"end": 14.78
+},
+{
+"text": "plate.",
+"start": 14.78,
+"end": 15.06
+},
+{
+"text": "\"I'm",
+"start": 15.52,
+"end": 15.8
+},
+{
+"text": "fine.\"",
+"start": 15.8,
+"end": 16.14
+},
+{
+"text": "You",
+"start": 16.68,
+"end": 16.86
+},
+{
+"text": "show",
+"start": 16.86,
+"end": 17.18
+},
+{
+"text": "her",
+"start": 17.18,
+"end": 17.36
+},
+{
+"text": "your",
+"start": 17.36,
+"end": 17.5
+},
+{
+"text": "math",
+"start": 17.5,
+"end": 17.74
+},
+{
+"text": "test.",
+"start": 17.74,
+"end": 18.12
+},
+{
+"text": "\"I'm",
+"start": 18.66,
+"end": 18.92
+},
+{
+"text": "fine.\"",
+"start": 18.92,
+"end": 19.42
+}
+],
+[
+{
+"text": "You",
+"start": 20.0,
+"end": 20.16
+},
+{
+"text": "have",
+"start": 20.16,
+"end": 20.32
+},
+{
+"text": "never",
+"start": 20.32,
+"end": 20.92
+},
+{
+"text": "been",
+"start": 20.92,
+"end": 21.52
+},
+{
+"text": "this",
+"start": 21.52,
+"end": 22.06
+},
+{
+"text": "free.",
+"start": 22.06,
+"end": 22.66
+}
+],
+[
+{
+"text": "Then",
+"start": 23.12,
+"end": 23.24
+},
+{
+"text": "she",
+"start": 23.24,
+"end": 23.42
+},
+{
+"text": "smiles",
+"start": 23.42,
+"end": 23.88
+},
+{
+"text": "and",
+"start": 23.88,
+"end": 24.18
+},
+{
+"text": "says,",
+"start": 24.18,
+"end": 24.4
+},
+{
+"text": "\"Wait",
+"start": 24.74,
+"end": 24.86
+},
+{
+"text": "till",
+"start": 24.86,
+"end": 25.04
+},
+{
+"text": "your",
+"start": 25.04,
+"end": 25.22
+},
+{
+"text": "grandma",
+"start": 25.22,
+"end": 25.7
+},
+{
+"text": "hears",
+"start": 25.7,
+"end": 26.06
+},
+{
+"text": "about",
+"start": 26.06,
+"end": 26.38
+},
+{
+"text": "this.\"",
+"start": 26.38,
+"end": 26.72
+}
+],
+[
+{
+"text": "The",
+"start": 27.18,
+"end": 27.38
+},
+{
+"text": "doorbell",
+"start": 27.38,
+"end": 27.76
+},
+{
+"text": "rings.",
+"start": 27.76,
+"end": 28.18
+}
+],
+[
+{
+"text": "Your",
+"start": 28.18,
+"end": 28.62
+},
+{
+"text": "grandma",
+"start": 28.62,
+"end": 29.02
+},
+{
+"text": "never",
+"start": 29.02,
+"end": 29.28
+},
+{
+"text": "says",
+"start": 29.28,
+"end": 29.62
+},
+{
+"text": "she's",
+"start": 29.62,
+"end": 30.02
+},
+{
+"text": "fine.",
+"start": 30.02,
+"end": 30.34
+}
+]
+]
+}

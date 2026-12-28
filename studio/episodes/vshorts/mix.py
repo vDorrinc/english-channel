@@ -47,7 +47,29 @@ def vroom(d, up=True): # small car pulling away / passing
 def printer_(d): x = np.concatenate([lp(rs.randn(int(SR * 0.09)), 6) * np.hanning(int(SR * 0.09)) * (0.5 if i % 4 else 0.9) for i in range(int(d / 0.09))]); return st(0.8 * x)
 def steps(a, n, gap=0.3): return [(f("v2/thud"), a + i * gap, -21, 0.25) for i in range(n)]
 
+def splash_(d=1.1): t = T(d); x = lp(rs.randn(len(t)), 9) * np.exp(-4.5 * t) + 0.5 * lp(rs.randn(len(t)), 40) * np.exp(-2.5 * t) + 0.35 * np.sin(2 * np.pi * (90 - 30 * t) * t) * np.exp(-9 * t); return st(0.9 * x * np.minimum(1, t / 0.012))
+def sniff(d=0.22): t = T(d); return st(0.55 * (rs.randn(len(t)) - lp(rs.randn(len(t)), 5)) * np.sin(np.pi * t / d) ** 2)
+def munch(): t = T(0.11); return st(0.6 * lp(rs.randn(len(t)), 4) * np.exp(-30 * t) * (1 + np.sign(np.sin(2 * np.pi * 45 * t))) / 2)
+def warm(sec, bpm=84): # original slow plucked bed for the quiet middle of a Short
+    x = np.zeros(int(SR * (sec + 2))); n = 60 / bpm / 2; arp = [48, 55, 60, 64, 53, 60, 65, 69, 45, 52, 57, 60, 43, 50, 55, 59]
+    for i in range(int(sec / n)): b = pluck(arp[i % 16] + 12, 1.1); a = int(i * n * SR); x[a:a + len(b)] += 0.33 * b
+    return st(x[:int(SR * sec)])
 def events(n, t, end):
+    if n == 13: return [(f("pub/whoosh"), 0.0, -12), *[(f("v2/thud"), 0.02 + i * 0.15, -17, 0.12) for i in range(7)], (f("v2/rustle"), 0.4, -12, 0.5), (f("pub/sting_surprise"), t(0, 13), -17, 1.0), (pop(), t(1, 4), -9), (f("v2/shimmer"), t(1, 11), -13, 2.2),
+        (f("pub/ding"), t(2, 3), -9), (pop(), t(2, 3), -10), (f("pub/whoosh"), t(3, 1), -16), (crash(), t(3, 1) + 0.47, -4), (f("pub/ding"), t(3, 4), -12), (f("v2/rustle"), t(3, 7), -8, 0.6), (f("pub/ding"), t(3, 12), -12),
+        (f("pub/whoosh"), t(4), -9), (bell(1047, 0.7), t(4, 5), -12), (bell(1319, 0.9), t(4, 5) + 0.14, -12), (f("pub/riser"), t(5, 5), -17, t(6) - t(5, 5)), (bell(659, 0.8), t(6, 1) - 0.25, -5), (bell(523, 1.3), t(6, 1) + 0.12, -5),
+        (f("v2/thud"), t(7) + 0.1, -9), (f("pub/sting_surprise"), t(7) + 0.1, -14, 1.1), *[(f("v2/rustle"), t(7, 3) + i * 0.33, -8, 0.3) for i in range(8)]]
+    if n == 14: return [(munch(), 0.3, -4), (pop(), t(0, 5) + 0.12, -6), (f("v2/shimmer"), t(0, 5) + 0.12, -15, 1.0), (munch(), t(0, 11), -5), (pop(), t(0, 13) + 0.2, -6), (f("pub/ding"), t(1, 2), -11), (bell(880, 0.8), t(1, 4), -11),
+        (munch(), t(2) + 0.1, -6), (pop(), t(2, 1) + 0.3, -7), (munch(), t(2, 8) + 0.1, -6), (pop(), t(2, 9) + 0.3, -6), (f("v2/thud"), t(2, 9) + 0.34, -8), (munch(), t(3), -6), (f("v2/thud"), t(3) + 0.14, -3), (f("v2/rumble"), t(3) + 0.14, -13, 2.4),
+        (f("pub/sting_surprise"), t(3, 6), -15, 1.0), (f("v6/heart_slow"), t(3, 2), -14, t(5, 5) - t(3, 2)), *[(f("v2/tick"), t(4) + i * 0.5, -8, 0.3) for i in range(5)], (f("v7/tagpop"), t(5, 6), -8), (f("v7/tagpop"), t(5, 8), -8),
+        *steps(t(6) - 0.3, 12, 0.11), *[(munch(), t(6, 2) - 0.2 + i * 0.1, -9) for i in range(11)], (f("pub/ding"), t(6, 4), -10), (f("pub/riser"), t(7, 5), -18, t(7, 10) + 0.25 - t(7, 5)), (pop(), t(7, 10) + 0.25, -6), (munch(), end - 0.25, -5)]
+    if n == 15: return [(f("pub/whoosh"), 0.16, -6), (slap(), 0.24, -9), (f("pub/whoosh"), 0.5, -14), (splash_(0.9), 1.09, -11), (f("pub/sting_surprise"), t(0, 5), -15, 1.2), (f("pub/breath_large"), t(1), -13, 1.4), (f("pub/breath_large"), t(1, 6), -15, 1.2),
+        (bell(330, 0.8), t(2, 7), -10), (creak(), t(3, 2), -12), (f("pub/riser"), t(3, 3), -15, t(3, 8) - t(3, 3)), (f("v2/thud"), t(3, 9), -8), *steps(t(4), 3, 0.28), (f("pub/ding"), t(4, 5), -11), *steps(t(5, 11), 5, 0.3),
+        (f("pub/whoosh"), t(6) - 0.5, -10), (splash_(1.5), t(6) - 0.12, -6), *[(pop(), t(7) + 0.1 + i * 0.21, -15) for i in range(5)], (f("v2/thud"), t(7, 4), -12)]
+    if n == 16: return [(f("pub/wind_pine"), 0.0, -25, end), *[(f("pub/step_snow"), 0.02 + i * 0.19, -8, 0.17) for i in range(17)], (pop(), t(0, 11), -12), (f("pub/whoosh"), t(1, 4) + 0.1, -8), (f("pub/whoosh"), t(1, 7) + 0.25, -8),
+        *[(f("pub/step_snow"), t(1, 11) + i * 0.2, -9, 0.18) for i in range(6)], (f("v2/rumble"), t(2), -17, t(3) - t(2)), (f("v6/heart_slow"), t(2), -16, t(4, 9) - t(2)), *[(f("v2/thud"), t(2) + i * 0.55, -12) for i in range(5)], (sniff(), t(2, 8), -9), (sniff(), t(2, 8) + 0.36, -9),
+        *[(sniff(0.18), t(3) + 0.2 + i * 0.45, -11) for i in range(4)], *[(f("v2/thud"), t(4) + i * 0.5, -13) for i in range(3)], (sniff(0.5), t(4, 8) + 0.05, -8), (f("pub/sting_surprise"), t(4, 8) + 0.5, -10, 1.0),
+        (f("pub/whoosh"), t(4, 9) - 0.1, -10), *[(f("pub/step_snow"), t(4, 9) + i * 0.09, -8, 0.09) for i in range(10)], (pop(), t(5, 1), -12), (bell(784, 0.5), t(6, 3), -12), (bell(988, 0.7), t(6, 3) + 0.15, -12), (bell(294, 0.6), t(6, 6), -9), (bell(233, 1.0), t(6, 6) + 0.3, -9)]
     """(sound, time, gain dB[, max seconds])"""
     if n == 1: return [(slap(), 0.20, -2), (f("pub/whoosh"), 0.05, -12), (f("v2/thud"), 1.05, -13), *[(f("v2/tick"), t(1, 7) + i * 0.45, -10, 0.4) for i in range(5)],
         (pop(), t(2, 4), -14), (f("v6/busengine"), t(3) - 0.2, -18, t(3, 5) - t(3)), (f("v6/busengine"), t(3, 10), -20, t(4) - t(3, 10)), (f("pub/sting_surprise"), t(4) - 0.1, -15, 1.2),
@@ -84,6 +106,10 @@ def events(n, t, end):
 
 def music(n, t, end):
     """(bed, source start, from, to, gain dB)"""
+    if n == 13: return [(sneaky(end), 0, 0, t(5, 5), -13), (sneaky(end, 138), 0, t(7, 3) - 0.1, end, -11)]
+    if n == 14: return [(sneaky(end), 0, 0, t(3) - 0.05, -13), (sneaky(end, 138), 0, t(5, 5), t(6, 4), -12), (sneaky(end), 0, t(7, 5), end, -12)]
+    if n == 15: return [(sneaky(end), 0, 0, t(1) - 0.1, -13), (warm(end), 0, t(1), t(5, 5), -13), (sneaky(end), 0, t(5, 5), t(6) - 0.45, -12), (sneaky(end), 0, t(7, 2), end, -12)]
+    if n == 16: return [(sneaky(end, 138), 0, 0, t(2) - 0.1, -13), (sneaky(end, 138), 0, t(4, 9), t(5), -12), (sneaky(end), 0, t(5), end, -12)]
     if n == 1: return [(f("v3/2_iceage_Standoff"), 8, 0, t(4), -15), (f("v3/6_end_A_Single_Step"), 4, t(4), end, -13)]
     if n == 2: return [(f("v3/3_camp_Scale_The_Mountain"), 12, 0, end, -15)]
     if n == 3: return [(sneaky(t(4) + 0.5), 0, 0, t(4), -13), (f("v3/6_end_A_Single_Step"), 4, t(4), end, -12)]

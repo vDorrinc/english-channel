@@ -19,6 +19,7 @@ import { getSet7 } from "../v07/world";
 import { SHORTS as BATCH1 } from "./shots";
 import { SHORTS2 } from "./shots2";
 import { SHORTS3, COVER9, COVER12 } from "./shots3";
+import { SHORTS4 } from "./shots4";
 import type { TFn, VActor, VDef, VProp } from "./kit";
 import s1 from "../../../public/episodes/vshorts/s1.json";
 import s2 from "../../../public/episodes/vshorts/s2.json";
@@ -32,9 +33,13 @@ import s9 from "../../../public/episodes/vshorts/s9.json";
 import s10 from "../../../public/episodes/vshorts/s10.json";
 import s11 from "../../../public/episodes/vshorts/s11.json";
 import s12 from "../../../public/episodes/vshorts/s12.json";
+import s13 from "../../../public/episodes/vshorts/s13.json";
+import s14 from "../../../public/episodes/vshorts/s14.json";
+import s15 from "../../../public/episodes/vshorts/s15.json";
+import s16 from "../../../public/episodes/vshorts/s16.json";
 
-const SHORTS = [...BATCH1, ...SHORTS2, ...SHORTS3];
-const DATA = [s1, s2, s3, s4, s5, s6, s7, s8, s9, s10, s11, s12] as { estimated: boolean; seconds: number; lines: Word[][] }[];
+const SHORTS = [...BATCH1, ...SHORTS2, ...SHORTS3, ...SHORTS4];
+const DATA = [s1, s2, s3, s4, s5, s6, s7, s8, s9, s10, s11, s12, s13, s14, s15, s16] as { estimated: boolean; seconds: number; lines: Word[][] }[];
 const FPS = 30;
 const KEYS = [
   ["ten seconds", "poison.", "four minutes", "bus.", "sandwich.", "Sixty years."],
@@ -49,6 +54,10 @@ const KEYS = [
   ["\"Duck\"?", "snowball", "one year from now.", "\"Step left.\"", "ceiling fan", "shrimp.\"", "\"Call Mom.\"", "What happens", "Three dots.", "\"Nothing", "tomorrow.", "first ring.", "\"Thanks.", "Now duck.\""],
   ["run more.\"", "stop?", "midnight.", "came true.", "a dog.\"", "forty.", "vegetables.\"", "broccoli.", "another state.", "socks.", "\"Give up.\"", "January first.", "best year", "never quits."],
   ["Three.", "Two.", "One.", "midnight?", "eleven fifty-nine.", "breath.", "homework", "no tomorrow.", "never comes up.", "coats.", "clock.", "minute hand.", "one more minute.\"", "hold it", "lets go.", "Happy New Year."],
+  ["fine,\"", "scared", "mud", "comes true.", "fine.", "plate.", "math test.", "fine.\"", "free.", "grandma", "doorbell", "never"],
+  ["bigger.", "stop?", "free pizza.", "Forever.", "box.", "table.", "holding you.", "ten minutes.", "everyone", "Forty people.", "Gone.", "hungry."],
+  ["one text.", "river?", "forty years", "out of breath.", "down.\"", "dock ends.", "saved your life.", "thank you.", "own phone,", "Splash.", "nothing."],
+  ["Ice Age,", "socks.", "shoes?", "eight.", "left,", "right,", "rock.", "huge", "Sniffing.", "a mile.", "left shoe.", "one sniff.", "runs.", "nose.", "saved your life.", "proud."],
 ];
 
 const FILMS = SHORTS.map((shots, n) => {
@@ -146,6 +155,10 @@ const COVERS: Cover[] = [
   { i: 0, t: 1.9, pos: [0.98, 1.5, 1.35], look: [0.98, 1.44, -0.5], fov: 48, top: "DUCK.", bottom: "NOW.", size: 210, size2: 230, y: 80 },
   { i: 0, t: 1.75, pos: [0.35, 1.25, 3.6], look: [0, 1.42, 1.0], fov: 46, top: "I SAID", bottom: "\"RUN MORE\"", size2: 145, y: 80, bright: 1.45 },
   { i: 0, t: 1, def: COVER12, pos: [0, 1.75, 2.35], look: [0, 1.9, -0.4], fov: 52, top: "WHO STOPPED", bottom: "THE CLOCK?", size: 125, size2: 145, y: 80 },
+  { i: 0, t: 1.95, pos: [1.92, 1.5, 2.55], look: [1.95, 1.3, 0.1], fov: 52, top: "SHE SAID", bottom: "\"I'M FINE\"", size2: 170, y: 70 },
+  { i: 1, t: 1.25, pos: [0.62, 1.45, 2.0], look: [0.62, 1.38, -0.4], fov: 46, top: "IT GREW", bottom: "BACK BIGGER", size2: 135, y: 70 },
+  { i: 0, t: 0.3, pos: [0.28, 2.09, 2.5], look: [0.22, 1.8, -0.4], fov: 48, top: "MY OWN", bottom: "FUTURE SELF", size2: 122, y: 70 },
+  { i: 0, t: 1.2, pos: [0, 1.2, 4.3], look: [0, 0.95, 1.2], fov: 50, top: "SHE STOLE", bottom: "MY SHOES", size2: 170, y: 70 },
 ];
 const bold = (size: number, color: string): React.CSSProperties => ({ font: `400 ${size}px 'Archivo Black'`, color, lineHeight: 0.98, whiteSpace: "nowrap", letterSpacing: 1,
   WebkitTextStroke: `${Math.round(size * 0.13)}px #111014`, paintOrder: "stroke fill", textShadow: `0 ${Math.round(size * 0.07)}px 0 #111014` });
