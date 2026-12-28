@@ -1,6 +1,6 @@
 # Vertical Shorts, batch 4: follow-ups to the winners (4 scripts)
 
-**Status:** scripts approved 28 Dec 2026 ("Haan, banao"). Voice-over made (1,690 ElevenLabs characters) and videos built the same day as Shorts 13-16 (`studio/episodes/vshorts`, shots in `studio/src/episodes/vshorts/shots4.tsx`). Not uploaded or scheduled yet: that needs its own OK.
+**Status:** scripts approved 28 Dec 2026 ("Haan, banao"). Voice-over made (1,690 ElevenLabs characters) and videos built the same day as Shorts 13-16 (`studio/episodes/vshorts`, shots in `studio/src/episodes/vshorts/shots4.tsx`). Uploaded and scheduled on YouTube with covers on 28 Dec ("Haan, schedule koro"): D1 `ZyyZmboQHkM` 1 Jan 5 PM, D2 `rGHH0zDuBXE` 1 Jan 10 PM, D3 `9_pNZkELsiU` 2 Jan 5 PM, D4 `--ETdPTKcL4` 2 Jan 10 PM (London). Pinned comments not posted: they need their own OK.
 
 Native 9:16, 1080x1920. Every script stands alone (no lore), opens on a physical action, and brings its first object back at the end.
 Voice: `Voice_MaxedOutWhatIf.md`. VO: "Aminmax", speed 0.90. The text to paste is in `VO_Vertical_Batch4.txt`.
