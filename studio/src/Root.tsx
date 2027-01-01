@@ -11,6 +11,7 @@ import { V09Sheet, V09_SHEET_FRAMES } from "./episodes/v09/Sheet";
 import { V09Loader, V09ShotSheet, V09Thumb, V09Thumb2, V09, V09_SHOT_COUNT } from "./episodes/v09/Episode";
 import { V07Loader, V07ShotSheet, V07Thumb, V07, V07_SHOT_COUNT } from "./episodes/v07/Episode";
 import { VShortKeys, OPENINGS } from "./episodes/vshorts/Vertical";
+import { BlenderTest, BLENDER_TEST_FRAMES } from "./episodes/vshorts/BlenderTest";
 import { VShort, VShortSheet, VShortCovers, VS_FRAMES, VS_SHOTS } from "./episodes/vshorts/Short";
 import { V08Loader, V08ShotSheet, V08Thumb, V08, V08_SHOT_COUNT } from "./episodes/v08/Episode";
 
@@ -48,6 +49,7 @@ export const RemotionRoot: React.FC = () => (
     <Composition id="V05" component={V05Loader} durationInFrames={Math.round(V05.fps * V05.seconds)} fps={V05.fps} width={V05.width} height={V05.height} />
     <Composition id="V05Clean" component={V05Loader} defaultProps={{ clean: true }} durationInFrames={Math.round(V05.fps * V05.seconds)} fps={V05.fps} width={V05.width} height={V05.height} />
     <Composition id="V05Sheet" component={V05Sheet} durationInFrames={V05_SHOT_COUNT} fps={30} width={1920} height={1080} />
+    <Composition id="BlenderTest" component={BlenderTest} durationInFrames={BLENDER_TEST_FRAMES} fps={30} width={1080} height={1920} />
     <Composition id="VShortKeys" component={VShortKeys} durationInFrames={OPENINGS.length} fps={30} width={1080} height={1920} />
     {[1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16].map((n) => <Composition key={"VS" + n} id={`VS${n}`} component={VShort} defaultProps={{ n }} durationInFrames={VS_FRAMES[n - 1]} fps={30} width={1080} height={1920} />)}
     <Composition id="VSCovers" component={VShortCovers} durationInFrames={16} fps={30} width={1080} height={1920} />

@@ -29,6 +29,18 @@ function equationTexture() {
   return lensTex;
 }
 
+/** the glowing "equation" lenses inside the glasses (IQ state); shared by the code-built and the Blender-built MAX */
+export function addLens(rig: Rig, glasses: THREE.Object3D) {
+  const tex = equationTexture();
+  rig.lens = [-1, 1].map((s) => {
+    const mat = new THREE.MeshBasicMaterial({ map: tex.clone(), transparent: true, opacity: 0, blending: THREE.AdditiveBlending, depthWrite: false });
+    (mat.map as THREE.Texture).needsUpdate = true;
+    const m = new THREE.Mesh(new THREE.PlaneGeometry(0.13, 0.094), mat);
+    m.position.set(0.095 * s, 0.032, 0.268); m.rotation.y = 0.12 * s; m.name = "lens";
+    glasses.add(m); return m;
+  });
+}
+
 export function buildMaxV4(): Rig {
   const rig = buildMaxV3() as Rig;
   // regroup the glasses (every ink-coloured mesh on the head is part of the glasses)
@@ -39,15 +51,7 @@ export function buildMaxV4(): Rig {
     if (m && (ch as THREE.Mesh).isMesh && m.color && m.color.equals(ink)) glasses.add(ch);
   });
   rig.head.add(glasses); rig.glasses = glasses;
-  // glowing lenses
-  const tex = equationTexture();
-  rig.lens = [-1, 1].map((s) => {
-    const mat = new THREE.MeshBasicMaterial({ map: tex.clone(), transparent: true, opacity: 0, blending: THREE.AdditiveBlending, depthWrite: false });
-    (mat.map as THREE.Texture).needsUpdate = true;
-    const m = new THREE.Mesh(new THREE.PlaneGeometry(0.13, 0.094), mat);
-    m.position.set(0.095 * s, 0.032, 0.268); m.rotation.y = 0.12 * s; m.name = "lens";
-    glasses.add(m); return m;
-  });
+  addLens(rig, glasses);
   return rig;
 }
 
